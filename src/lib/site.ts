@@ -49,13 +49,13 @@ export interface SocialLink {
   id: SocialId;
   /** Platform name (a brand proper noun, identical in all languages, so not in the i18n dictionary). */
   label: string;
-  /** How the account is displayed (e.g. @hoshivel, u/hoshivel). */
+  /** Displayed account or community name (e.g. @hoshivel, r/Hoshivel). */
   handle: string;
   url: string;
 }
 
 /**
- * Social entry points (single source of truth) -- all four use the hoshivel account.
+ * Social entry points (single source of truth), including official communities.
  * Add or remove a platform here; this order is the display order.
  */
 export const SOCIAL_LINKS: SocialLink[] = [
@@ -70,7 +70,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   {
     id: "reddit",
     label: "Reddit",
-    handle: "u/hoshivel",
-    url: "https://www.reddit.com/user/hoshivel",
+    handle: "r/Hoshivel",
+    url: "https://www.reddit.com/r/Hoshivel/",
   },
 ];
