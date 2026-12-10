@@ -5,6 +5,7 @@ import Footer from "@/components/Footer.astro";
 import Starfield from "@/components/sky/Starfield.astro";
 import PreferenceBootstrap from "@/components/PreferenceBootstrap.astro";
 import CookiePreferences from "@/components/CookiePreferences.astro";
+import LanguagePrompt from "@/components/LanguagePrompt.astro";
 import { newsFeedPath, newsFeedTitle } from "@/lib/rss";
 import { GITHUB_URL, SOCIAL_LINKS, SR_URL } from "@/lib/site";
 import {
@@ -176,6 +177,11 @@ const structuredData = {
     <Starfield />
 
     <Header locale={locale} path={chromePath} />
+    <LanguagePrompt
+      locale={locale}
+      path={logicalPath}
+      enabled={navigationPath === undefined}
+    />
     <slot />
     <Footer locale={locale} path={chromePath} />
     <CookiePreferences locale={locale} />
