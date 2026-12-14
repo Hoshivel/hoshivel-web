@@ -8,7 +8,7 @@ this script subsets down to "the characters the site actually shows" and emits
 four woff2 files (tens of KB each) into public/fonts/.
 
 The character set is drawn from every rendered string in the repository:
-  src/i18n/ui.ts (the four-language dictionary), news/*.md (news),
+  src/i18n/ui.ts (the four-language dictionary), src/i18n/policies.json, news/*.md (news),
   roles.config.ts (roles), src/lib/site.ts
 plus Latin letters, digits, common punctuation, a fallback table of frequent
 characters that "future news is likely to need", and the full kana set (for the
@@ -75,6 +75,7 @@ COMMON = (
 
 TEXT_GLOBS = [
     "src/i18n/ui.ts",
+    "src/i18n/policies.json",
     "src/lib/site.ts",
     # The two files edited most often live outside src (see README, "content maintenance")
     "news/*.md",

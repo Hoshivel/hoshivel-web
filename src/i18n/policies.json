@@ -1,0 +1,454 @@
+{
+  "zh-Hant": {
+    "usage": {
+      "title": "Hoshivel 使用政策",
+      "revision": "更新日期：2026 年 12 月 15 日",
+      "summary": "說明 Hoshivel 官網、說明支援頁面、Hoshi ID 與《碎界》Shattered Realms 的服務範圍、使用規則、違規處置與聯絡方式。",
+      "intro": "本政策適用於 Hoshivel（中文亦稱「星帆」，以下稱「我們」）官方網站與說明支援頁面、Hoshi ID 與《碎界》Shattered Realms（SR）。個人資料處理另見隱私政策。",
+      "sections": [
+        {
+          "heading": "一 服務地區",
+          "paragraphs": [
+            "我們的服務地區為臺灣、新加坡及日本。我們不向中國大陸地區提供服務。若您位於上述三個服務地區以外，請勿註冊。"
+          ]
+        },
+        {
+          "heading": "二 註冊與使用年齡",
+          "paragraphs": [
+            "公開註冊開放後，您可使用可收信的電子郵件地址完成驗證，建立 Hoshi ID。其他登入選項以頁面實際提供者為準。請妥善保管您的信箱與憑證。我們不會向您索取驗證碼或登入連結，請勿將兩者交給他人。如有疑慮，請寄信至 contact@hoshivel.com。",
+            "SR 限年滿十五歲者使用；依法需要法定代理人同意者，應先取得同意。SR 目前在臺灣的內容分級為輔十五級。具體適用規則請以相關頁面的說明為準。"
+          ]
+        },
+        {
+          "heading": "三 增值服務",
+          "paragraphs": [
+            "我們目前未提供任何增值服務，使用 Hoshivel 產品無需付費。未經您同意，我們不會就遊戲內購、儲值或訂閱向您收費。"
+          ]
+        },
+        {
+          "heading": "四 合理使用",
+          "paragraphs": [
+            "請尊重他人並合法使用服務及素材。不得詐騙、冒用、騷擾、公開他人私人資料、侵犯權利、未經授權存取帳戶、攻擊或竊取資料，亦不得濫用帳戶及請求規避限制、妨礙他人使用。",
+            "在 SR 中，請勿冒犯、辱罵其他玩家或干擾他人遊玩。禁止使用未經授權的自動操作，或利用遊戲漏洞取得不公平利益。在不影響他人的前提下，您可以適當使用合理的輔助工具。"
+          ]
+        },
+        {
+          "heading": "五 維護與違規處理",
+          "paragraphs": [
+            "重大服務變更或停止服務會依適用要求提前通知；測試版本如涉及資料重置，會在加入前明示。對於違反使用規則的帳戶，我們可能依違規情節給予警告、移除相關內容、限制功能存取，或永久停權。",
+            "我們會在不妨礙安全調查或他人權益的範圍內說明理由、受理申訴，並依適用期限處理。本政策不排除您依法享有的權利。"
+          ]
+        },
+        {
+          "heading": "六 不可抗力與責任範圍",
+          "paragraphs": [
+            "我們會採取合理措施維持服務及資料安全。對於超出我們合理控制，且採取合理措施後仍無法合理預見、避免或克服的事件，服務可能中斷、延遲或無法使用，資料亦可能遺失、毀損、外洩或無法存取。相關情形包括下列事件："
+          ],
+          "items": [
+            "上游服務、軟體、雲端設施或其供應商遭受駭客入侵、供應鏈攻擊，或遭利用尚未公開、尚無有效修補措施的零日漏洞，包括可導致遠端程式碼執行（RCE）的漏洞。",
+            "資料中心或實體機房遭未經授權進入、占領或破壞，或實體設備受損。",
+            "地震、山洪、海嘯、颱風等天然災害。",
+            "抗議、遊行、罷工或其他社會事件，導致人員無法進場、交通受阻或服務設施停擺。",
+            "網際網路、電信、網路骨幹或其他公共基礎設施癱瘓，或停電、供電不足等影響運作的情況。"
+          ],
+          "paragraphsAfter": [
+            "責任範圍須依事件原因、合理防護與應變措施及適用法律判定。在法律允許的範圍內，我們對前述事件造成且依法不可歸責於我們的損害不負賠償責任。我們仍會採取合理的應變、減損與恢復措施，並履行依法應有的資料保護與通知義務。",
+            "涉及我們故意、重大過失或其他依法應負的責任時，仍依適用法律處理。"
+          ]
+        },
+        {
+          "heading": "七 退出、更新與聯絡",
+          "paragraphs": [
+            "您可停止使用，或申請終止單一服務、刪除 Hoshi ID 及相關資料。當您移除登入方式、退出遊戲或刪除整個帳戶時，我們會說明該操作的影響。政策更新生效後，如您繼續使用本服務，即表示同意更新後的政策。重大變更將於生效前公布，並以適當方式通知您。依法須另行取得您的同意時，我們會另行確認。問題、申訴及退出申請請寄至 contact@hoshivel.com。"
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Hoshivel 隱私政策",
+      "revision": "更新日期：2026 年 12 月 15 日",
+      "summary": "說明 Hoshivel 官網、說明支援頁面、Hoshi ID 與《碎界》Shattered Realms 處理哪些資料、如何使用、保存與刪除方式及聯絡窗口。",
+      "intro": "本政策說明 Hoshivel（星帆）官方網站與說明支援頁面、Hoshi ID 與《碎界》Shattered Realms（SR）如何處理個人資料。聯絡窗口：contact@hoshivel.com。",
+      "sections": [
+        {
+          "heading": "一 我們處理哪些資料",
+          "paragraphs": [
+            "帳戶資料包括電子郵件、內部識別碼、顯示名稱及登入紀錄；其他驗證功能會處理相應憑證或第三方登入識別碼。SR 資料包括玩家名稱、角色、進度、道具、對局、積分及必要的違規紀錄。",
+            "我們亦處理提供網頁與保障安全所需的 IP、連線時間、瀏覽器基本資訊、錯誤紀錄及客服內容。資料來自您提供、使用服務產生，或選用的登入服務，限於實際使用的功能。"
+          ]
+        },
+        {
+          "heading": "二 資料如何使用",
+          "paragraphs": [
+            "資料用於建立及驗證帳戶、提供遊戲及保存進度、傳送登入與必要通知、客服、除錯、安全與公平管理，以及履行法律義務。不提供必要資料會影響相應功能；閱讀公開網站不必註冊。行銷、非必要追蹤或其他新用途會另行說明，依法取得必要同意並提供選擇。"
+          ]
+        },
+        {
+          "heading": "三 共用與公開範圍",
+          "paragraphs": [
+            "Hoshi ID 向 SR 提供登入及識別所需資訊。玩家名稱、積分等資料依介面說明的範圍顯示；電子郵件與驗證資料不作為公開玩家資料。必要的 Cookie 或瀏覽器儲存用於登入與安全，停用後可能影響相關功能；選用的偏好 Cookie 用於記住語言與外觀設定，您可隨時透過頁面的 Cookie 設定選擇只使用必要 Cookie。"
+          ]
+        },
+        {
+          "heading": "四 供應商與境外處理",
+          "paragraphs": [
+            "主機、網路防護、郵件及備份服務提供者會在必要範圍處理資料，我們會限制其存取及用途。資料可能在您所在地以外處理，並依適用要求安排保護。我們依法揭露資料時，會公告相關事項。當您使用第三方服務時，該服務提供者也會依其隱私政策處理您的資料。"
+          ]
+        },
+        {
+          "heading": "五 保存、刪除與安全",
+          "paragraphs": [
+            "資料在提供服務、處理具體爭議或履行法律義務所需期間保存，之後刪除或處理至無法識別個人。關閉帳戶後依法保留的紀錄會限制用途。備份最長保留 180 天。帳戶確認刪除後即永久刪除，無法復原。",
+            "我們會採取適當措施，在儲存、存取及傳輸時盡力保障您的資料安全，但無法保證完全避免安全事件。相關事件與責任範圍請見使用政策〈不可抗力與責任範圍〉。"
+          ]
+        },
+        {
+          "heading": "六 您的選擇與聯絡方式",
+          "paragraphs": [
+            "您可寄信至 contact@hoshivel.com，要求查詢、取得複本、更正、停止使用或刪除資料，亦可撤回以同意為依據的處理。我們核對必要身分資訊後，依適用期限回覆結果及依法不能刪除的範圍；無法登入仍可申請。",
+            "刪除 Hoshi ID 可能影響遊戲進度及相關服務，您可指定只處理某項服務。政策更新會公布日期；新增用途或擴大分享時，依法重新告知並取得必要同意。"
+          ]
+        }
+      ]
+    }
+  },
+  "zh-CN": {
+    "usage": {
+      "title": "Hoshivel 使用政策",
+      "revision": "更新日期：2026 年 12 月 15 日",
+      "summary": "说明 Hoshivel 官网、帮助与支持页面、Hoshi ID 与《碎界》Shattered Realms 的服务范围、使用规则、违规处置与联系方式。",
+      "intro": "本政策适用于 Hoshivel（中文亦称“星帆”，以下称“我们”）官方网站与帮助与支持页面、Hoshi ID 与《碎界》Shattered Realms（SR）。个人信息处理另见隐私政策。",
+      "sections": [
+        {
+          "heading": "一 服务地区",
+          "paragraphs": [
+            "我们的服务地区为台湾、新加坡及日本。我们不向中国大陆地区提供服务。若您位于上述三个服务地区以外，请勿注册。"
+          ]
+        },
+        {
+          "heading": "二 注册与使用年龄",
+          "paragraphs": [
+            "公开注册开放后，您可使用能接收邮件的电子邮箱地址完成验证，建立 Hoshi ID。其他登录选项以页面实际提供者为准。请妥善保管您的邮箱与凭证。我们不会向您索取验证码或登录链接，请勿将两者交给他人。如有疑虑，请发邮件至 contact@hoshivel.com。",
+            "SR 限年满十五岁者使用；依法需要法定代理人同意者，应先取得同意。SR 目前在台湾的内容分级为辅十五级。具体适用规则请以相关页面的说明为准。"
+          ]
+        },
+        {
+          "heading": "三 增值服务",
+          "paragraphs": [
+            "我们目前未提供任何增值服务，使用 Hoshivel 产品无需付费。未经您同意，我们不会就游戏内购、充值或订阅向您收费。"
+          ]
+        },
+        {
+          "heading": "四 合理使用",
+          "paragraphs": [
+            "请尊重他人并合法使用服务及素材。不得诈骗、冒用、骚扰、公开他人私人信息、侵犯权利、未经授权访问账户、攻击或窃取数据，也不得滥用账户及请求规避限制、妨碍他人使用。",
+            "在 SR 中，请勿冒犯、辱骂其他玩家或干扰他人游玩。禁止使用未经授权的自动操作，或利用游戏漏洞取得不公平利益。在不影响他人的前提下，您可以适当使用合理的辅助工具。"
+          ]
+        },
+        {
+          "heading": "五 维护与违规处理",
+          "paragraphs": [
+            "重大服务变更或停止服务会依适用要求提前通知；测试版本如涉及数据重置，会在加入前明确说明。对于违反使用规则的账户，我们可能依违规情节给予警告、移除相关内容、限制功能访问，或永久停权。",
+            "我们会在不妨碍安全调查或他人权益的范围内说明理由、受理申诉，并依适用期限处理。本政策不排除您依法享有的权利。"
+          ]
+        },
+        {
+          "heading": "六 不可抗力与责任范围",
+          "paragraphs": [
+            "我们会采取合理措施维持服务及数据安全。对于超出我们合理控制，且采取合理措施后仍无法合理预见、避免或克服的事件，服务可能中断、延迟或无法使用，数据亦可能遗失、毁损、泄露或无法访问。相关情形包括下列事件："
+          ],
+          "items": [
+            "上游服务、软件、云端设施或其供应商遭受黑客入侵、供应链攻击，或遭利用尚未公开、尚无有效修补措施的零日漏洞，包括可导致远程代码执行（RCE）的漏洞。",
+            "数据中心或实体机房遭未经授权进入、占领或破坏，或实体设备受损。",
+            "地震、山洪、海啸、台风等自然灾害。",
+            "抗议、游行、罢工或其他社会事件，导致人员无法进场、交通受阻或服务设施停摆。",
+            "互联网、电信、网络骨干或其他公共基础设施瘫痪，或停电、供电不足等影响运作的情况。"
+          ],
+          "paragraphsAfter": [
+            "责任范围须依事件原因、合理防护与应变措施及适用法律判定。在法律允许的范围内，我们对前述事件造成且依法不可归责于我们的损害不负赔偿责任。我们仍会采取合理的应变、减损与恢复措施，并履行依法应有的数据保护与通知义务。",
+            "涉及我们故意、重大过失或其他依法应负的责任时，仍依适用法律处理。"
+          ]
+        },
+        {
+          "heading": "七 退出、更新与联系",
+          "paragraphs": [
+            "您可停止使用，或申请终止单一服务、删除 Hoshi ID 及相关数据。当您移除登录方式、退出游戏或删除整个账户时，我们会说明该操作的影响。政策更新生效后，如您继续使用本服务，即表示同意更新后的政策。重大变更将于生效前公布，并以适当方式通知您。依法须另行取得您的同意时，我们会另行确认。问题、申诉及退出申请请发邮件至 contact@hoshivel.com。"
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Hoshivel 隐私政策",
+      "revision": "更新日期：2026 年 12 月 15 日",
+      "summary": "说明 Hoshivel 官网、帮助与支持页面、Hoshi ID 与《碎界》Shattered Realms 处理哪些信息、如何使用、保存与删除方式及联系窗口。",
+      "intro": "本政策说明 Hoshivel（星帆）官方网站与帮助与支持页面、Hoshi ID 与《碎界》Shattered Realms（SR）如何处理个人信息。联系窗口：contact@hoshivel.com。",
+      "sections": [
+        {
+          "heading": "一 我们处理哪些信息",
+          "paragraphs": [
+            "账户信息包括电子邮箱、内部标识符、显示名称及登录记录；其他验证功能会处理相应凭证或第三方登录标识符。SR 数据包括玩家名称、角色、进度、道具、对局、积分及必要的违规记录。",
+            "我们也会处理提供网页与保障安全所需的 IP、连接时间、浏览器基本信息、错误记录及客服内容。信息来自您提供、使用服务产生，或选用的登录服务，限于实际使用的功能。"
+          ]
+        },
+        {
+          "heading": "二 信息如何使用",
+          "paragraphs": [
+            "信息用于建立及验证账户、提供游戏及保存进度、发送登录与必要通知、客服、排错、安全与公平管理，以及履行法律义务。不提供必要信息会影响相应功能；阅读公开网站不必注册。营销、非必要追踪或其他新用途会另行说明，依法取得必要同意并提供选择。"
+          ]
+        },
+        {
+          "heading": "三 共享与公开范围",
+          "paragraphs": [
+            "Hoshi ID 向 SR 提供登录及识别所需信息。玩家名称、积分等数据依界面说明的范围显示；电子邮箱与验证信息不作为公开玩家数据。必要的 Cookie 或浏览器存储用于登录与安全，停用后可能影响相关功能；可选的偏好 Cookie 用于记住语言与外观设置，您可随时通过页面的 Cookie 设置选择仅使用必要 Cookie。"
+          ]
+        },
+        {
+          "heading": "四 供应商与境外处理",
+          "paragraphs": [
+            "主机、网络防护、邮件及备份服务提供商会在必要范围处理信息，我们会限制其访问及用途。信息可能在您所在地以外处理，并依适用要求安排保护。我们依法披露信息时，会公告相关事项。当您使用第三方服务时，该服务提供商也会依其隐私政策处理您的信息。"
+          ]
+        },
+        {
+          "heading": "五 保存、删除与安全",
+          "paragraphs": [
+            "信息在提供服务、处理具体争议或履行法律义务所需期间保存，之后删除或处理至无法识别个人。关闭账户后依法保留的记录会限制用途。备份最长保留 180 天。账户确认删除后即永久删除，无法复原。",
+            "我们会采取适当措施，在存储、访问及传输时尽力保障您的信息安全，但无法保证完全避免安全事件。相关事件与责任范围请见使用政策“不可抗力与责任范围”。"
+          ]
+        },
+        {
+          "heading": "六 您的选择与联系方式",
+          "paragraphs": [
+            "您可发邮件至 contact@hoshivel.com，要求查询、取得副本、更正、停止使用或删除信息，也可撤回以同意为依据的处理。我们核对必要身份信息后，依适用期限回复结果及依法不能删除的范围；无法登录仍可申请。",
+            "删除 Hoshi ID 可能影响游戏进度及相关服务，您可指定只处理某项服务。政策更新会公布日期；新增用途或扩大共享时，依法重新告知并取得必要同意。"
+          ]
+        }
+      ]
+    }
+  },
+  "ja": {
+    "usage": {
+      "title": "Hoshivel 利用ポリシー",
+      "revision": "更新日：2026年12月15日",
+      "summary": "Hoshivel の公式サイト、ヘルプページ、Hoshi ID、および『砕界 Shattered Realms』の対象地域、利用ルール、違反対応、お問い合わせ先をご案内します。",
+      "intro": "本ポリシーは、Hoshivel（中国語では「星帆」とも表記し、以下「私たち」といいます）の公式ウェブサイトおよびヘルプ・サポートページ、Hoshi ID、ならびに『砕界 Shattered Realms』（SR）に適用されます。個人データの取り扱いについては、プライバシーポリシーをご覧ください。",
+      "sections": [
+        {
+          "heading": "1 サービス対象地域",
+          "paragraphs": [
+            "私たちのサービス対象地域は、台湾、シンガポール、日本です。中国本土向けのサービス提供は行いません。現在、これら3つの対象地域外にいる方は、アカウント登録を行わないでください。"
+          ]
+        },
+        {
+          "heading": "2 登録と利用年齢",
+          "paragraphs": [
+            "一般登録の受付開始後、メールを受信できるメールアドレスを認証して Hoshi ID を作成できます。その他のログイン方法については、ページ上に実際に表示されている選択肢をご確認ください。メールアカウントおよび認証情報は適切に管理してください。私たちが確認コードやログイン用リンクをお尋ねすることはありませんので、他人に渡さないでください。ご不明な点や不審な点があれば、contact@hoshivel.com までご連絡ください。",
+            "SR を利用できるのは満15歳以上の方です。法令により法定代理人の同意が必要な場合は、事前に同意を得てください。SR の台湾における現在のコンテンツ区分は「輔十五級」です。具体的な適用ルールは各関連ページの案内をご確認ください。"
+          ]
+        },
+        {
+          "heading": "3 有料・付加サービス",
+          "paragraphs": [
+            "現在、有料の付加サービスは一切提供しておらず、Hoshivel の製品は無料でご利用いただけます。ご本人の同意なく、ゲーム内課金、チャージ、サブスクリプションの料金を請求することはありません。"
+          ]
+        },
+        {
+          "heading": "4 適切な利用",
+          "paragraphs": [
+            "他の方を尊重し、サービスおよび素材を法令に従ってご利用ください。詐欺、なりすまし、嫌がらせ、他人の私的な情報の公開、権利侵害、アカウントへの不正アクセス、攻撃、データの窃取、ならびに制限を回避したり他の方の利用を妨害したりするためのアカウントやリクエストの濫用を禁止します。",
+            "SR において、他のプレイヤーへの侮辱・誹謗中傷やプレイの妨害を行わないでください。許可されていない自動操作や、ゲームの不具合を悪用して不公平な利益を得る行為は禁止します。他の方に影響を与えない範囲で、合理的な補助ツールを適切にご利用いただけます。"
+          ]
+        },
+        {
+          "heading": "5 メンテナンスと違反への対応",
+          "paragraphs": [
+            "サービスの重大な変更や終了は、適用される要件に従って事前にお知らせします。テスト版でデータのリセットを伴う場合は、参加前に明示します。利用ルールに違反したアカウントに対しては、違反の程度に応じて、警告、関連コンテンツの削除、機能の利用制限、または永久停止などの措置を講じる場合があります。",
+            "安全上の調査や他の方の権利・利益を妨げない範囲で理由を説明し、異議申し立てを受け付け、適用される期限内に対応します。本ポリシーは、利用者が法令に基づいて有する権利を排除するものではありません。"
+          ]
+        },
+        {
+          "heading": "6 不可抗力と責任の範囲",
+          "paragraphs": [
+            "私たちは、サービスおよびデータの安全を維持するため合理的な措置を講じます。私たちの合理的な管理を超えており、合理的な措置を講じても予見・回避・克服できない事象が発生した場合、サービスの中断・遅延・利用不能や、データの消失・破損・漏えい・アクセス不能が生じる可能性があります。該当する事象には次のようなものが含まれます。"
+          ],
+          "items": [
+            "上流サービス、ソフトウェア、クラウド基盤またはその提供事業者に対する不正侵入・サプライチェーン攻撃、あるいは未公開で有効な修正手段が存在しないゼロデイ脆弱性（リモートコード実行（RCE）を引き起こす脆弱性を含む）の悪用。",
+            "データセンターや物理的なサーバールームへの無断侵入・占拠・破壊、または物理機器の損傷。",
+            "地震、土石流・鉄砲水、津波、台風などの自然災害。",
+            "抗議活動、デモ、ストライキその他の社会的事象による、担当者の立入不能、交通遮断、またはサービス設備の停止。",
+            "インターネット、通信網、バックボーンその他の公共インフラの麻痺、または停電・電力不足など運用に影響を及ぼす事態。"
+          ],
+          "paragraphsAfter": [
+            "責任の範囲は、事象の原因、合理的な保護・対応措置、および適用法令に基づいて判断されます。法令で認められる範囲において、前述の事象によって生じ、かつ法令上私たちに帰責できない損害について賠償責任を負いません。その場合でも、合理的な対応・被害軽減・復旧措置を講じ、法令上求められるデータ保護および通知義務を履行します。",
+            "私たちの故意、重過失、その他法令上負うべき責任に関わる場合は、引き続き適用法令に従って対応します。"
+          ]
+        },
+        {
+          "heading": "7 利用の終了・更新・お問い合わせ",
+          "paragraphs": [
+            "利用を停止することや、個別サービスの終了、Hoshi ID および関連データの削除を申請できます。ログイン方法の削除、ゲームの退会、アカウント全体の削除を行う際は、その影響を事前にご案内します。本ポリシーの更新が発効した後も本サービスを引き続き利用される場合、更新後のポリシーに同意したものとみなされます。重大な変更は発効前に公表し、適切な方法でお知らせします。法令上改めて同意が必要な場合は別途確認いたします。ご質問、異議申し立て、利用終了の申請は contact@hoshivel.com までお送りください。"
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Hoshivel プライバシーポリシー",
+      "revision": "更新日：2026年12月15日",
+      "summary": "Hoshivel の公式サイト、ヘルプページ、Hoshi ID、および『砕界 Shattered Realms』が扱うデータ、利用目的、保存・削除方針、お問い合わせ先をご案内します。",
+      "intro": "本ポリシーでは、Hoshivel（中国語表記：「星帆」）の公式ウェブサイトおよびヘルプ・サポートページ、Hoshi ID、ならびに『砕界 Shattered Realms』（SR）における個人データの取り扱いについて説明します。お問い合わせ窓口：contact@hoshivel.com。",
+      "sections": [
+        {
+          "heading": "1 取り扱うデータ",
+          "paragraphs": [
+            "アカウントデータには、メールアドレス、内部識別子、表示名、ログイン履歴が含まれます。その他の認証機能では、対応する認証情報や外部ログインの識別子を取り扱います。SR のデータには、プレイヤー名、キャラクター、進行状況、アイテム、対戦、スコア、および必要な違反記録が含まれます。",
+            "また、ウェブページの提供と安全確保に必要な IP アドレス、接続日時、ブラウザの基本情報、エラー記録、サポート対応内容を取り扱います。データは利用者からの提供、サービス利用に伴う生成、または利用者が選択したログインサービスから取得し、実際に利用する機能の範囲に限られます。"
+          ]
+        },
+        {
+          "heading": "2 データの利用目的",
+          "paragraphs": [
+            "データは、アカウントの作成と認証、ゲームの提供と進行状況の保存、ログインおよび必要な通知の送信、サポート、不具合調査、安全と公平性の管理、ならびに法的義務の履行に利用します。必要なデータをご提供いただけない場合は関連機能に影響することがありますが、公開サイトの閲覧にアカウント登録は不要です。マーケティング、必須ではない追跡、その他の新たな用途については別途説明し、法令に従い必要な同意を取得するとともに選択肢を提供します。"
+          ]
+        },
+        {
+          "heading": "3 共有と公開の範囲",
+          "paragraphs": [
+            "Hoshi ID は、ログインおよび識別に必要な情報を SR に提供します。プレイヤー名やスコアなどのデータは、画面上で案内される範囲で表示されます。メールアドレスや認証情報は公開のプレイヤーデータには含まれません。ログインと安全確保には必須の Cookie やブラウザストレージを使用しており、無効にすると関連機能に影響する場合があります。言語や外観を記憶する設定 Cookie は任意であり、ページの Cookie 設定からいつでも必須 Cookie のみに切り替えられます。"
+          ]
+        },
+        {
+          "heading": "4 委託先事業者と国外での処理",
+          "paragraphs": [
+            "ホスティング、ネットワーク保護、メール、バックアップの各提供事業者は、必要な範囲でデータを処理します。私たちは事業者によるアクセスと利用目的を制限します。データは利用者の居住地域外で処理される場合があり、適用要件に従って保護措置を講じます。法令に基づきデータを開示する場合は関連事項を公表します。第三者サービスをご利用になる場合、当該事業者も独自のプライバシーポリシーに従ってデータを取り扱います。"
+          ]
+        },
+        {
+          "heading": "5 保存・削除・安全管理",
+          "paragraphs": [
+            "データは、サービスの提供、具体的な紛争対応、または法的義務の履行に必要な期間保存し、その後削除するか個人を識別できない状態にします。アカウント閉鎖後に法令上保存が必要な記録については利用目的を制限します。バックアップは最長 180 日間保存されます。アカウントの削除が確定すると完全に削除され、復元することはできません。",
+            "私たちは、保存・アクセス・通信の各段階で利用者のデータ安全を守るため適切な措置を講じますが、セキュリティ事象を完全に防ぐことは保証できません。関連する事象および責任の範囲については、利用ポリシーの「不可抗力と責任の範囲」をご確認ください。"
+          ]
+        },
+        {
+          "heading": "6 利用者の選択とお問い合わせ先",
+          "paragraphs": [
+            "contact@hoshivel.com 宛てのメールにより、データの照会、写しの取得、訂正、利用停止、削除を請求でき、同意に基づく処理について同意を撤回することもできます。必要な本人確認のうえ、適用期限内に結果および法令上削除できない範囲を回答します。ログインできない場合でも申請可能です。",
+            "Hoshi ID の削除はゲームの進行状況や関連サービスに影響する場合があり、特定のサービスのみを対象とすることもできます。ポリシー更新時は更新日を公表し、用途の追加や共有範囲の拡大を行う場合は法令に従い改めて通知のうえ必要な同意を取得します。"
+          ]
+        }
+      ]
+    }
+  },
+  "en": {
+    "usage": {
+      "title": "Hoshivel Usage Policy",
+      "revision": "Updated December 15, 2026",
+      "summary": "Service scope, usage rules, enforcement, liability scope, and contact details for Hoshivel websites, Hoshi ID, and Shattered Realms.",
+      "intro": "This policy applies to the official websites and help pages of Hoshivel (also known in Chinese as 星帆 and referred to here as “we”), Hoshi ID, and Shattered Realms (SR). See the Privacy Policy for how we handle personal data.",
+      "sections": [
+        {
+          "heading": "1. Service regions",
+          "paragraphs": [
+            "Our service regions are Taiwan, Singapore, and Japan. We do not offer services to mainland China. If you are located outside these three service regions, please do not register."
+          ]
+        },
+        {
+          "heading": "2. Registration and age requirements",
+          "paragraphs": [
+            "Once public registration opens, you can verify an email address that can receive mail to create a Hoshi ID. Other sign-in options depend on what is offered on the page. Please keep your email account and credentials secure. We will never ask you for verification codes or sign-in links — do not share them with anyone. If you have any concerns, email contact@hoshivel.com.",
+            "You must be at least 15 years old to use SR. Where the law requires consent from a legal guardian, please obtain it first. SR is currently rated Guidance 15 (輔十五級) in Taiwan. Please check the relevant pages for the rules that apply to you."
+          ]
+        },
+        {
+          "heading": "3. Paid add-on services",
+          "paragraphs": [
+            "We currently do not offer any paid add-on services, and Hoshivel products are free to use. We will never charge you for in-game purchases, top-ups, or subscriptions without your consent."
+          ]
+        },
+        {
+          "heading": "4. Acceptable use",
+          "paragraphs": [
+            "Please respect others and use our services and materials lawfully. You must not commit fraud, impersonate others, harass others, disclose anyone’s private information, infringe rights, access accounts without authorization, attack the services or steal data, or misuse accounts or requests to bypass limits or disrupt others.",
+            "In SR, please do not insult or harass other players or disrupt their gameplay. Unauthorized automation and exploiting game bugs for an unfair advantage are prohibited. You may use reasonable assistive tools as long as they do not affect other players."
+          ]
+        },
+        {
+          "heading": "5. Maintenance and handling violations",
+          "paragraphs": [
+            "We will give advance notice of major service changes or shutdowns as required; if a test version involves a data reset, we will state that clearly before you join. For accounts that violate usage rules, we may issue a warning, remove relevant content, restrict feature access, or permanently suspend the account depending on severity.",
+            "To the extent it does not interfere with security investigations or others’ rights, we will explain our reasons, accept appeals, and handle them within applicable timeframes. This policy does not limit any rights you have under law."
+          ]
+        },
+        {
+          "heading": "6. Force majeure and scope of liability",
+          "paragraphs": [
+            "We take reasonable measures to keep our services and data secure. If an event occurs that is beyond our reasonable control and cannot reasonably be foreseen, avoided, or overcome despite reasonable measures, services may be interrupted, delayed, or unavailable, and data may be lost, corrupted, disclosed, or inaccessible. Such circumstances include:"
+          ],
+          "items": [
+            "Cyberattacks or supply-chain attacks against upstream services, software, cloud infrastructure, or their providers, or exploitation of undisclosed zero-day vulnerabilities without an available fix, including remote code execution (RCE) vulnerabilities.",
+            "Unauthorized entry into, occupation of, or damage to data centers or physical server rooms, or physical hardware damage.",
+            "Natural disasters such as earthquakes, flash floods, tsunamis, and typhoons.",
+            "Protests, demonstrations, strikes, or other social events that prevent staff access, block transport, or halt service facilities.",
+            "Outages of the internet, telecommunications, network backbones, or other public infrastructure, as well as power outages or power shortages affecting operations."
+          ],
+          "paragraphsAfter": [
+            "Liability is determined based on the cause of the incident, reasonable safeguards and response measures, and applicable law. To the extent permitted by law, we are not liable for damages caused by the events above that are not legally attributable to us. We will still take reasonable response, mitigation, and recovery steps and fulfill our legal data-protection and notification obligations.",
+            "Where intentional misconduct, gross negligence, or other legally mandated liability applies to us, applicable law continues to govern."
+          ]
+        },
+        {
+          "heading": "7. Leaving, updates, and contact",
+          "paragraphs": [
+            "You may stop using our services at any time, or ask us to end an individual service or delete your Hoshi ID and related data. When you remove a sign-in method, leave the game, or delete your entire account, we will explain what that action affects. Continuing to use the services after an updated policy takes effect means you accept the updated policy. Material changes will be published before taking effect and communicated appropriately; where law requires separate consent, we will confirm with you separately. For questions, appeals, or exit requests, email contact@hoshivel.com."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Hoshivel Privacy Policy",
+      "revision": "Updated December 15, 2026",
+      "summary": "What data Hoshivel websites, Hoshi ID, and Shattered Realms handle, how it is used, how long it is kept, and how to contact us.",
+      "intro": "This policy explains how the official websites and help pages of Hoshivel (also known in Chinese as 星帆), Hoshi ID, and Shattered Realms (SR) handle personal data. Contact: contact@hoshivel.com.",
+      "sections": [
+        {
+          "heading": "1. Data we handle",
+          "paragraphs": [
+            "Account data includes your email address, internal identifiers, display name, and sign-in records; other authentication features process the corresponding credentials or third-party sign-in identifiers. SR data includes player name, characters, progress, items, matches, ratings, and necessary moderation or violation records.",
+            "We also process IP addresses, connection times, basic browser information, error logs, and support messages needed to serve web pages and maintain security. Data comes from what you provide, what is generated through your use of the services, or sign-in services you choose to use, and is limited to the features you actually use."
+          ]
+        },
+        {
+          "heading": "2. How we use data",
+          "paragraphs": [
+            "We use data to create and verify accounts, provide the game and save progress, send sign-in and necessary notices, provide support, debug issues, manage security and fair play, and meet legal obligations. Not providing required data may affect the corresponding features; browsing public websites requires no registration. Marketing, non-essential tracking, or other new uses will be explained separately, and we will obtain any consent required by law and provide choices."
+          ]
+        },
+        {
+          "heading": "3. Sharing and public visibility",
+          "paragraphs": [
+            "Hoshi ID provides SR with the information needed for sign-in and identification. Player names, ratings, and similar information are displayed within the scope shown in the interface; email addresses and authentication credentials are never public player data. Essential cookies or browser storage support sign-in and security, and disabling them may affect related features. Optional preference cookies remember your language and appearance settings, and you can switch to essential cookies only at any time via Cookie settings."
+          ]
+        },
+        {
+          "heading": "4. Providers and cross-border processing",
+          "paragraphs": [
+            "Hosting, network-protection, email, and backup providers process data only as necessary, and we restrict their access and purposes. Data may be processed outside your region with appropriate safeguards under applicable requirements. If we disclose data as required by law, we will announce relevant details. When you use third-party services, those providers also handle your data under their own privacy policies."
+          ]
+        },
+        {
+          "heading": "5. Retention, deletion, and security",
+          "paragraphs": [
+            "We retain data only as long as needed to provide services, resolve specific disputes, or fulfill legal obligations, after which we delete it or render it non-identifiable. Records retained by law after account closure are restricted in use. Backups are retained for at most 180 days. Once account deletion is confirmed, the account is permanently deleted and cannot be recovered.",
+            "We take appropriate measures to protect your data during storage, access, and transmission, though we cannot guarantee complete immunity from security incidents. Please see “Force majeure and scope of liability” in the Usage Policy for related incidents and liability scope."
+          ]
+        },
+        {
+          "heading": "6. Your choices and how to contact us",
+          "paragraphs": [
+            "You may email contact@hoshivel.com to request access, a copy, correction, restriction, or deletion of your data, or to withdraw consent for consent-based processing. After verifying necessary identity details, we will respond within applicable timeframes with the outcome and any data that cannot be deleted by law; you may still submit a request even if you cannot sign in.",
+            "Deleting your Hoshi ID may affect game progress and related services, and you may specify that a request applies only to a particular service. Policy updates will display the update date; if we add new uses or broaden sharing, we will notify you again and obtain required consent under law."
+          ]
+        }
+      ]
+    }
+  }
+}
