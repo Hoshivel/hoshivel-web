@@ -11,7 +11,7 @@ import { getNewsForLocale } from "@/lib/news";
 export const prerender = true;
 
 // Logical pages (locale-independent); add a new subpage here.
-const LOGICAL_PAGES = ["/", "/works", "/about", "/join", "/news"];
+const LOGICAL_PAGES = ["/", "/works", "/about", "/join", "/news", "/usage-policy", "/privacy-policy"];
 
 export const GET: APIRoute = async ({ site }) => {
   const origin = (site?.href ?? "https://hoshivel.com/").replace(/\/$/, "");

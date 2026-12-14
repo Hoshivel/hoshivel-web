@@ -245,6 +245,22 @@ const isCurrent = (p: string) => path === p || path.startsWith(`${p}/`);
       color: var(--hv-gold);
     }
   }
+
+  /* Compact wordmark and header gaps below 360px so wordmark + 4-locale switcher + menu toggle fit 320px viewports without overflow. */
+  @media (max-width: 360px) {
+    .hv-header__inner,
+    .hv-header__actions,
+    .hv-header__brand :global(.hv-wordmark) {
+      gap: 0.25rem;
+    }
+    .hv-header__brand :global(svg) {
+      width: 20px;
+      height: 20px;
+    }
+    .hv-header__brand :global(.hv-wordmark__name) {
+      font-size: 1.05rem;
+    }
+  }
 </style>
 
 <script>

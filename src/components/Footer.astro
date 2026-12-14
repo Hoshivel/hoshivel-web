@@ -111,6 +111,10 @@ const org = [
 
   <div class="hv-container hv-footer__base">
     <p class="hv-footer__rights">© {year} {t("footer.rights")}</p>
+    <nav class="hv-footer__policies" aria-label={t("policy.nav")}>
+      <a class="hv-footer__link" href={localizedPath(locale, "/usage-policy")}>{t("policy.usage")}</a>
+      <a class="hv-footer__link" href={localizedPath(locale, "/privacy-policy")}>{t("policy.privacy")}</a>
+    </nav>
     <p class="hv-catalog">HOSHIVEL.COM</p>
   </div>
 </footer>
@@ -207,6 +211,20 @@ const org = [
     color: var(--hv-text-faint);
     font-size: var(--hv-text-xs);
     letter-spacing: 0.06em;
+  }
+  .hv-footer__policies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--hv-space-2) var(--hv-space-4);
+  }
+  .hv-footer__policies a {
+    font-size: var(--hv-text-xs);
+    color: var(--hv-text-soft);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .hv-footer__policies a:hover {
+    color: var(--hv-gold);
   }
 
   @media (max-width: 760px) {

@@ -1,0 +1,154 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import policies from "@/i18n/policies.json";
+import { localizedPath, useTranslations, type Locale } from "@/i18n/utils";
+import { CONTACT_EMAIL } from "@/lib/site";
+
+interface PolicySection {
+  heading: string;
+  paragraphs: string[];
+  items?: string[];
+  paragraphsAfter?: string[];
+}
+
+interface PolicyDoc {
+  title: string;
+  revision: string;
+  summary: string;
+  intro: string;
+  sections: PolicySection[];
+}
+
+interface Props {
+  locale: Locale;
+  kind: "usage" | "privacy";
+}
+
+const { locale, kind } = Astro.props;
+const t = useTranslations(locale);
+const policy = policies[locale][kind] as PolicyDoc;
+const other = kind === "usage" ? "privacy" : "usage";
+---
+
+<Layout locale={locale} title={t(`policy.${kind}`)} description={policy.summary}>
+  <main id="main" class="hv-container">
+    <article class="hv-policy">
+      <header class="hv-policy__header">
+        <h1 class="hv-display">{policy.title}</h1>
+        <p class="hv-policy__revision">{policy.revision}</p>
+        <a class="hv-policy__switch" href={localizedPath(locale, `/${other}-policy`)}>
+          {t(`policy.${other}`)} <span aria-hidden="true">→</span>
+        </a>
+      </header>
+      <p>
+        {policy.intro.split(CONTACT_EMAIL).map((part, i) => (
+          <>{i > 0 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}{part}</>
+        ))}
+      </p>
+      {policy.sections.map(({ heading, paragraphs, items, paragraphsAfter }) => (
+        <section>
+          <h2 class="hv-display">{heading}</h2>
+          {paragraphs.map((paragraph) => (
+            <p>
+              {paragraph.split(CONTACT_EMAIL).map((part, i) => (
+                <>{i > 0 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}{part}</>
+              ))}
+            </p>
+          ))}
+          {items && items.length > 0 && (
+            <ul class="hv-policy__list">
+              {items.map((item) => (
+                <li>
+                  {item.split(CONTACT_EMAIL).map((part, i) => (
+                    <>{i > 0 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}{part}</>
+                  ))}
+                </li>
+              ))}
+            </ul>
+          )}
+          {paragraphsAfter && paragraphsAfter.map((paragraph) => (
+            <p>
+              {paragraph.split(CONTACT_EMAIL).map((part, i) => (
+                <>{i > 0 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}{part}</>
+              ))}
+            </p>
+          ))}
+        </section>
+      ))}
+    </article>
+  </main>
+</Layout>
+
+<style>
+  .hv-policy {
+    max-width: 44rem;
+    margin-inline: auto;
+    padding-block: clamp(3.5rem, 8vw, 6rem) var(--hv-space-16);
+    color: var(--hv-text);
+    font-size: var(--hv-text-base);
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+
+  .hv-policy__header {
+    padding-bottom: var(--hv-space-6);
+    border-bottom: 1px solid var(--hv-line-gold);
+    margin-bottom: var(--hv-space-6);
+  }
+
+  .hv-policy h1 {
+    font-size: var(--hv-text-2xl);
+  }
+
+  .hv-policy__revision {
+    margin-block: var(--hv-space-3);
+    color: var(--hv-text-soft);
+    font-size: var(--hv-text-sm);
+  }
+
+  .hv-policy__switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: var(--hv-text-sm);
+  }
+
+  .hv-policy section {
+    margin-top: var(--hv-space-8);
+  }
+
+  .hv-policy h2 {
+    margin-bottom: var(--hv-space-3);
+    font-size: var(--hv-text-lg);
+  }
+
+  .hv-policy p + p,
+  .hv-policy__list + p {
+    margin-top: var(--hv-space-3);
+  }
+
+  .hv-policy__list {
+    margin-top: var(--hv-space-3);
+    padding-left: 1.35rem;
+    list-style: disc;
+  }
+
+  .hv-policy__list li::marker {
+    color: var(--hv-gold);
+  }
+
+  .hv-policy__list li + li {
+    margin-top: var(--hv-space-2);
+  }
+
+  .hv-policy a {
+    color: var(--hv-gold);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    transition: opacity var(--hv-dur-fast) var(--hv-ease-out);
+  }
+
+  .hv-policy a:hover {
+    opacity: 0.8;
+  }
+</style>

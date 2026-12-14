@@ -28,7 +28,7 @@ import {
 } from "../src/i18n/utils.ts";
 
 // The pathnames the host actually serves (the directory shape of `dist/`).
-const SERVED = ["/", "/about/", "/works/", "/join/", "/news/", "/news/shattered-realms-site/"];
+const SERVED = ["/", "/about/", "/works/", "/join/", "/news/", "/news/shattered-realms-site/", "/usage-policy/", "/privacy-policy/"];
 
 test("偏好轉址的目標永遠不是讀者已經在的那一頁", () => {
   for (const locale of LOCALES) {

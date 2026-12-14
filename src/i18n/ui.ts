@@ -158,6 +158,9 @@ const zhHant = {
   "langPrompt.dismiss": "保持目前語言",
   "footer.github": "GitHub",
   "footer.rights": "Hoshivel",
+  "policy.nav": "服務政策",
+  "policy.usage": "使用政策",
+  "policy.privacy": "隱私政策",
 
   // Home hero
   "home.hero.eyebrow": "獨立遊戲與世界創作團隊",
@@ -373,6 +376,9 @@ const zhCN: Record<UIKey, string> = {
   "langPrompt.dismiss": "保持当前语言",
   "footer.github": "GitHub",
   "footer.rights": "Hoshivel",
+  "policy.nav": "服务政策",
+  "policy.usage": "使用政策",
+  "policy.privacy": "隐私政策",
 
   "home.hero.eyebrow": "独立游戏与世界创作团队",
   "home.hero.creed": "只做真正值得玩的世界",
@@ -571,6 +577,9 @@ const ja: Record<UIKey, string> = {
   "langPrompt.dismiss": "このままにする",
   "footer.github": "GitHub",
   "footer.rights": "Hoshivel",
+  "policy.nav": "サービスポリシー",
+  "policy.usage": "利用ポリシー",
+  "policy.privacy": "プライバシーポリシー",
 
   "home.hero.eyebrow": "ゲームと世界観をつくるインディーチーム",
   "home.hero.creed": "本当に遊ぶ価値のある世界だけを作る",
@@ -762,6 +771,9 @@ const en: Record<UIKey, string> = {
   "langPrompt.dismiss": "Stay in current language",
   "footer.github": "GitHub",
   "footer.rights": "Hoshivel",
+  "policy.nav": "Service policies",
+  "policy.usage": "Usage Policy",
+  "policy.privacy": "Privacy Policy",
 
   "home.hero.eyebrow": "Independent games & world-building",
   "home.hero.creed": "Only worlds worth playing",
