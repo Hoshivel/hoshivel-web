@@ -1,0 +1,26 @@
+---
+import { linkifyPolicyLines } from "@/lib/policyLinks";
+
+interface Props {
+  text: string;
+}
+
+const lines = linkifyPolicyLines(Astro.props.text);
+---
+
+{lines.map((segments, lineIdx) => (
+  <>
+    {lineIdx > 0 && <br />}
+    {segments.map((seg) =>
+      seg.href ? (
+        <a
+          href={seg.href}
+          target={seg.external ? "_blank" : undefined}
+          rel={seg.external ? "noopener noreferrer" : undefined}
+        >{seg.text}</a>
+      ) : (
+        seg.text
+      )
+    )}
+  </>
+))}

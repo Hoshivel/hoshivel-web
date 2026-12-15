@@ -39,3 +39,11 @@ export function linkifyPolicyText(text: string): PolicyTextSegment[] {
   }
   return segments;
 }
+
+/**
+ * Split multi-line policy paragraphs on explicit newlines and linkify each line
+ * so templates can insert <br /> tags without raw HTML in JSON copy.
+ */
+export function linkifyPolicyLines(text: string): PolicyTextSegment[][] {
+  return text.split(/\r?\n/).map((line) => linkifyPolicyText(line));
+}

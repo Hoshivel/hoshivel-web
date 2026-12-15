@@ -1,8 +1,8 @@
 ---
 import Layout from "@/layouts/Layout.astro";
+import PolicyRichText from "@/components/pages/PolicyRichText.astro";
 import policies from "@/i18n/policies.json";
 import { localizedPath, useTranslations, type Locale } from "@/i18n/utils";
-import { linkifyPolicyText } from "@/lib/policyLinks";
 
 interface PolicyTable {
   caption?: string;
@@ -47,36 +47,12 @@ const other = kind === "usage" ? "privacy" : "usage";
           {t(`policy.${other}`)} <span aria-hidden="true">→</span>
         </a>
       </header>
-      <p>
-        {linkifyPolicyText(policy.intro).map((seg) =>
-          seg.href ? (
-            <a
-              href={seg.href}
-              target={seg.external ? "_blank" : undefined}
-              rel={seg.external ? "noopener noreferrer" : undefined}
-            >{seg.text}</a>
-          ) : (
-            seg.text
-          )
-        )}
-      </p>
+      <p><PolicyRichText text={policy.intro} /></p>
       {policy.sections.map(({ heading, paragraphs, table, items, paragraphsAfter }) => (
         <section>
           <h2 class="hv-display">{heading}</h2>
           {paragraphs.map((paragraph) => (
-            <p>
-              {linkifyPolicyText(paragraph).map((seg) =>
-                seg.href ? (
-                  <a
-                    href={seg.href}
-                    target={seg.external ? "_blank" : undefined}
-                    rel={seg.external ? "noopener noreferrer" : undefined}
-                  >{seg.text}</a>
-                ) : (
-                  seg.text
-                )
-              )}
-            </p>
+            <p><PolicyRichText text={paragraph} /></p>
           ))}
           {table && table.rows.length > 0 && (
             <div class="hv-policy__table-wrap" tabindex="0" role="region" aria-label={table.caption || heading}>
@@ -108,36 +84,12 @@ const other = kind === "usage" ? "privacy" : "usage";
           {items && items.length > 0 && (
             <ul class="hv-policy__list">
               {items.map((item) => (
-                <li>
-                  {linkifyPolicyText(item).map((seg) =>
-                    seg.href ? (
-                      <a
-                        href={seg.href}
-                        target={seg.external ? "_blank" : undefined}
-                        rel={seg.external ? "noopener noreferrer" : undefined}
-                      >{seg.text}</a>
-                    ) : (
-                      seg.text
-                    )
-                  )}
-                </li>
+                <li><PolicyRichText text={item} /></li>
               ))}
             </ul>
           )}
           {paragraphsAfter && paragraphsAfter.map((paragraph) => (
-            <p>
-              {linkifyPolicyText(paragraph).map((seg) =>
-                seg.href ? (
-                  <a
-                    href={seg.href}
-                    target={seg.external ? "_blank" : undefined}
-                    rel={seg.external ? "noopener noreferrer" : undefined}
-                  >{seg.text}</a>
-                ) : (
-                  seg.text
-                )
-              )}
-            </p>
+            <p><PolicyRichText text={paragraph} /></p>
           ))}
         </section>
       ))}
@@ -338,14 +290,14 @@ const other = kind === "usage" ? "privacy" : "usage";
     margin-top: var(--hv-space-2);
   }
 
-  .hv-policy a {
+  .hv-policy :global(a) {
     color: var(--hv-gold);
     text-decoration: underline;
     text-underline-offset: 0.2em;
     transition: opacity var(--hv-dur-fast) var(--hv-ease-out);
   }
 
-  .hv-policy a:hover {
+  .hv-policy :global(a:hover) {
     opacity: 0.8;
   }
 </style>
