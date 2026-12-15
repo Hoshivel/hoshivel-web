@@ -22,8 +22,12 @@ export const SR_URL = "https://sr.hoshivel.com/";
  */
 export const HOSHI_ID_URL: string | null = "https://id.hoshivel.com";
 
+/** Help and support center. */
+export const HELP_HOST = "help.hoshivel.com";
+export const HELP_URL = `https://${HELP_HOST}`;
+
 /*
-  Public mailboxes, split by what the sender wants. All three live on the main
+  Public mailboxes, split by what the sender wants. All live on the main
   domain. The split is by purpose, not by page: whoever reads careers@ is not
   the same person who answers a publisher, and a general enquiry should not
   land in either pile.
@@ -38,6 +42,12 @@ export const CAREERS_EMAIL = "careers@hoshivel.com";
 
 /** Business: the `[Business]` mail from the Join page's publishing section. */
 export const PRESS_EMAIL = "press@hoshivel.com";
+
+/** User support mailbox referenced in policies and help flows. */
+export const SUPPORT_EMAIL = "support@hoshivel.com";
+
+/** Privacy and data-rights mailbox referenced in the Privacy Policy. */
+export const PRIVACY_EMAIL = "privacy@hoshivel.com";
 
 /** Everything else -- the About page and any new general-purpose contact point. */
 export const CONTACT_EMAIL = "contact@hoshivel.com";

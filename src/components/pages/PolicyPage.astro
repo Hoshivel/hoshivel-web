@@ -2,11 +2,18 @@
 import Layout from "@/layouts/Layout.astro";
 import policies from "@/i18n/policies.json";
 import { localizedPath, useTranslations, type Locale } from "@/i18n/utils";
-import { CONTACT_EMAIL } from "@/lib/site";
+import { linkifyPolicyText } from "@/lib/policyLinks";
+
+interface PolicyTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
 
 interface PolicySection {
   heading: string;
   paragraphs: string[];
+  table?: PolicyTable;
   items?: string[];
   paragraphsAfter?: string[];
 }
@@ -41,36 +48,95 @@ const other = kind === "usage" ? "privacy" : "usage";
         </a>
       </header>
       <p>
-        {policy.intro.split(CONTACT_EMAIL).map((part, i) => (
-          <>{i > 0 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}{part}</>
-        ))}
+        {linkifyPolicyText(policy.intro).map((seg) =>
+          seg.href ? (
+            <a
+              href={seg.href}
+              target={seg.external ? "_blank" : undefined}
+              rel={seg.external ? "noopener noreferrer" : undefined}
+            >{seg.text}</a>
+          ) : (
+            seg.text
+          )
+        )}
       </p>
-      {policy.sections.map(({ heading, paragraphs, items, paragraphsAfter }) => (
+      {policy.sections.map(({ heading, paragraphs, table, items, paragraphsAfter }) => (
         <section>
           <h2 class="hv-display">{heading}</h2>
           {paragraphs.map((paragraph) => (
             <p>
-              {paragraph.split(CONTACT_EMAIL).map((part, i) => (
-                <>{i > 0 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}{part}</>
-              ))}
+              {linkifyPolicyText(paragraph).map((seg) =>
+                seg.href ? (
+                  <a
+                    href={seg.href}
+                    target={seg.external ? "_blank" : undefined}
+                    rel={seg.external ? "noopener noreferrer" : undefined}
+                  >{seg.text}</a>
+                ) : (
+                  seg.text
+                )
+              )}
             </p>
           ))}
+          {table && table.rows.length > 0 && (
+            <div class="hv-policy__table-wrap" tabindex="0" role="region" aria-label={table.caption || heading}>
+              <table class="hv-policy__table">
+                {table.caption && <caption class="hv-visually-hidden">{table.caption}</caption>}
+                <thead>
+                  <tr>
+                    {table.headers.map((header) => (
+                      <th scope="col">{header}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {table.rows.map((row) => (
+                    <tr>
+                      {row.map((cell, cellIdx) =>
+                        cellIdx === 0 ? (
+                          <th scope="row">{cell}</th>
+                        ) : (
+                          <td data-label={table.headers[cellIdx]}>{cell}</td>
+                        )
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
           {items && items.length > 0 && (
             <ul class="hv-policy__list">
               {items.map((item) => (
                 <li>
-                  {item.split(CONTACT_EMAIL).map((part, i) => (
-                    <>{i > 0 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}{part}</>
-                  ))}
+                  {linkifyPolicyText(item).map((seg) =>
+                    seg.href ? (
+                      <a
+                        href={seg.href}
+                        target={seg.external ? "_blank" : undefined}
+                        rel={seg.external ? "noopener noreferrer" : undefined}
+                      >{seg.text}</a>
+                    ) : (
+                      seg.text
+                    )
+                  )}
                 </li>
               ))}
             </ul>
           )}
           {paragraphsAfter && paragraphsAfter.map((paragraph) => (
             <p>
-              {paragraph.split(CONTACT_EMAIL).map((part, i) => (
-                <>{i > 0 && <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>}{part}</>
-              ))}
+              {linkifyPolicyText(paragraph).map((seg) =>
+                seg.href ? (
+                  <a
+                    href={seg.href}
+                    target={seg.external ? "_blank" : undefined}
+                    rel={seg.external ? "noopener noreferrer" : undefined}
+                  >{seg.text}</a>
+                ) : (
+                  seg.text
+                )
+              )}
             </p>
           ))}
         </section>
@@ -81,7 +147,7 @@ const other = kind === "usage" ? "privacy" : "usage";
 
 <style>
   .hv-policy {
-    max-width: 44rem;
+    max-width: 50rem;
     margin-inline: auto;
     padding-block: clamp(3.5rem, 8vw, 6rem) var(--hv-space-16);
     color: var(--hv-text);
@@ -123,8 +189,139 @@ const other = kind === "usage" ? "privacy" : "usage";
   }
 
   .hv-policy p + p,
-  .hv-policy__list + p {
+  .hv-policy__list + p,
+  .hv-policy__table-wrap + p {
     margin-top: var(--hv-space-3);
+  }
+
+  .hv-policy__table-wrap {
+    margin-top: var(--hv-space-4);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    background: var(--hv-surface);
+    border: 1px solid var(--hv-line);
+    border-radius: var(--hv-radius);
+  }
+
+  .hv-policy__table-wrap:focus-visible {
+    outline: 2px solid var(--hv-gold);
+    outline-offset: 2px;
+  }
+
+  .hv-policy__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--hv-text-sm);
+    line-height: 1.65;
+    text-align: left;
+    overflow-wrap: break-word;
+  }
+
+  .hv-policy__table thead th {
+    padding: var(--hv-space-3);
+    color: var(--hv-gold);
+    font-size: var(--hv-text-xs);
+    font-weight: 600;
+    letter-spacing: var(--hv-tracking);
+    border-bottom: 1px solid var(--hv-line-gold);
+    white-space: nowrap;
+  }
+
+  .hv-policy__table tbody th,
+  .hv-policy__table tbody td {
+    padding: var(--hv-space-3);
+    vertical-align: top;
+    border-bottom: 1px solid var(--hv-line);
+  }
+
+  .hv-policy__table tbody tr:last-child th,
+  .hv-policy__table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .hv-policy__table tbody th {
+    color: var(--hv-starlight);
+    font-weight: 500;
+    min-width: 11.5rem;
+  }
+
+  .hv-policy__table tbody td:nth-child(2) {
+    color: var(--hv-starlight);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .hv-policy__table tbody td:nth-child(4) {
+    color: var(--hv-text-soft);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 640px) {
+    .hv-policy__table-wrap {
+      overflow-x: visible;
+    }
+
+    .hv-policy__table {
+      min-width: 0;
+    }
+
+    .hv-policy__table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .hv-policy__table tbody,
+    .hv-policy__table tr,
+    .hv-policy__table tbody th,
+    .hv-policy__table tbody td {
+      display: block;
+      width: 100%;
+    }
+
+    .hv-policy__table tbody tr {
+      padding: var(--hv-space-3) var(--hv-space-4);
+      border-bottom: 1px solid var(--hv-line);
+    }
+
+    .hv-policy__table tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    .hv-policy__table tbody th,
+    .hv-policy__table tbody td {
+      padding: 0;
+      min-width: 0;
+      border-bottom: none;
+      white-space: normal;
+    }
+
+    .hv-policy__table tbody th {
+      color: var(--hv-gold);
+      font-weight: 600;
+      margin-bottom: var(--hv-space-1);
+    }
+
+    .hv-policy__table tbody td + td {
+      margin-top: var(--hv-space-1);
+    }
+
+    .hv-policy__table tbody td::before {
+      content: attr(data-label) "：";
+      color: var(--hv-text-soft);
+      font-weight: 400;
+      margin-right: 0.25rem;
+    }
+
+    :global(html[lang="en"]) .hv-policy__table tbody td::before {
+      content: attr(data-label) ": ";
+    }
   }
 
   .hv-policy__list {
