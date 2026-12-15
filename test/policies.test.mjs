@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import { LOCALES } from "../src/i18n/utils.ts";
 import { CONTACT_EMAIL, HELP_HOST, HELP_URL, PRIVACY_EMAIL, SUPPORT_EMAIL } from "../src/lib/site.ts";
-import { linkifyPolicyText } from "../src/lib/policyLinks.ts";
+import { linkifyPolicyLines, linkifyPolicyText } from "../src/lib/policyLinks.ts";
 
 const policies = JSON.parse(
   readFileSync(new URL("../src/i18n/policies.json", import.meta.url), "utf8"),
@@ -29,8 +29,27 @@ test("all locales define usage and privacy policies with matching section counts
         baselineCounts[kind],
         `${locale}.${kind} section count must match zh-Hant`,
       );
+      const baselineDoc = policies["zh-Hant"][kind];
+      assert.equal(
+        doc.intro.split("\n").length,
+        baselineDoc.intro.split("\n").length,
+        `${locale}.${kind}.intro line count must match zh-Hant`,
+      );
 
-      for (const section of doc.sections) {
+      for (const [idx, section] of doc.sections.entries()) {
+        const baselineSection = baselineDoc.sections[idx];
+        assert.equal(
+          section.paragraphs.length,
+          baselineSection.paragraphs.length,
+          `${locale}.${kind} section ${idx + 1} paragraph count must match zh-Hant`,
+        );
+        for (const [pIdx, paragraph] of section.paragraphs.entries()) {
+          assert.equal(
+            paragraph.split("\n").length,
+            baselineSection.paragraphs[pIdx].split("\n").length,
+            `${locale}.${kind} section ${idx + 1} paragraph ${pIdx + 1} line count must match zh-Hant`,
+          );
+        }
         if (section.table) {
           assert.ok(section.table.headers.length > 0, `${locale}.${kind} table headers must not be empty`);
           for (const row of section.table.rows) {
@@ -76,7 +95,12 @@ test("all locales define usage and privacy policies with matching section counts
         assert.ok(allText.includes(SUPPORT_EMAIL), `${locale}.privacy must include support email`);
         assert.ok(allText.includes(HELP_HOST), `${locale}.privacy must include help center host`);
         assert.ok(!allText.includes(CONTACT_EMAIL), `${locale}.privacy must use privacy@/support@ instead of contact@`);
-        assert.doesNotMatch(allText, /180\s*(天|日間|days)/i, `${locale}.privacy must reflect rolling count-based backups instead of legacy 180-day window`);
+        assert.doesNotMatch(allText, /180\s*(天|日間|days)/i, `${locale}.privacy must not claim legacy 180-day backups`);
+        assert.doesNotMatch(
+          allText,
+          /先清舊份|先清旧份|滾動份數|滚动份数|ローリング世代数|prune-before-backup/i,
+          `${locale}.privacy must keep backup wording concise without exposing internal rotation mechanics`,
+        );
       }
     }
   }
@@ -131,4 +155,30 @@ test("linkifyPolicyText turns privacy/support/contact emails and help host into 
   ]) {
     assert.deepEqual(linkifyPolicyText(plain), [{ text: plain }], `must stay plain text: ${plain}`);
   }
+});
+
+test("linkifyPolicyLines splits explicit newlines and linkifies each line independently", () => {
+  const sample = `說明。\n隱私：${PRIVACY_EMAIL}；\n支援：${HELP_HOST} 或 ${SUPPORT_EMAIL}。`;
+  assert.deepEqual(linkifyPolicyLines(sample), [
+    [{ text: "說明。" }],
+    [
+      { text: "隱私：" },
+      { text: PRIVACY_EMAIL, href: `mailto:${PRIVACY_EMAIL}`, external: false },
+      { text: "；" },
+    ],
+    [
+      { text: "支援：" },
+      { text: HELP_HOST, href: HELP_URL, external: true },
+      { text: " 或 " },
+      { text: SUPPORT_EMAIL, href: `mailto:${SUPPORT_EMAIL}`, external: false },
+      { text: "。" },
+    ],
+  ]);
+
+  assert.deepEqual(linkifyPolicyLines("單行純文字"), [[{ text: "單行純文字" }]]);
+  assert.deepEqual(linkifyPolicyLines(`${PRIVACY_EMAIL}\r\n\r\n${HELP_HOST}`), [
+    [{ text: PRIVACY_EMAIL, href: `mailto:${PRIVACY_EMAIL}`, external: false }],
+    [],
+    [{ text: HELP_HOST, href: HELP_URL, external: true }],
+  ]);
 });

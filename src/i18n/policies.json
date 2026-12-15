@@ -101,7 +101,7 @@
       "title": "Hoshivel 隱私政策",
       "revision": "更新日期：2026 年 12 月 15 日",
       "summary": "說明 Hoshivel 官網、說明支援頁面、Hoshi ID 與《碎界》Shattered Realms 收集與處理哪些資料、如何使用、保存、備份與刪除機制及聯絡窗口。",
-      "intro": "本政策說明 Hoshivel（中文亦稱「星帆」，以下稱「我們」）官方網站與說明支援頁面、Hoshi ID 與《碎界》Shattered Realms（SR）如何收集、使用、保存與刪除您的個人資料。隱私與資料權利相關申請請寄至 privacy@hoshivel.com；一般使用支援請前往 help.hoshivel.com 或聯絡 support@hoshivel.com。",
+      "intro": "本政策說明 Hoshivel（中文亦稱「星帆」，以下稱「我們」）官方網站與說明支援頁面、Hoshi ID 與《碎界》Shattered Realms（SR）如何收集、使用、保存與刪除您的個人資料。\n隱私與資料權利相關申請請寄至 privacy@hoshivel.com；\n一般使用支援請前往 help.hoshivel.com 或聯絡 support@hoshivel.com。",
       "sections": [
         {
           "heading": "一 我們收集與處理的資料",
@@ -109,7 +109,7 @@
             "我們僅在您實際使用的功能範圍內處理必要資料，來源包括您主動提供、使用服務過程中產生，以及您自行選擇連結的第三方登入服務："
           ],
           "items": [
-            "帳戶與驗證資料（Hoshi ID）：電子郵件地址（若使用未提供信箱的第三方登入帳戶，僅於您後續主動新增時收集）、內部識別碼、顯示名稱、登入與安全稽核紀錄，以及您選用的驗證方式（如 Passkey、認證器 App、復原碼）或第三方登入識別碼（如 Google、Microsoft）。",
+            "帳戶與驗證資料（Hoshi ID）：電子郵件地址、內部識別碼、顯示名稱、登入與安全稽核紀錄，以及您選用的驗證方式（如 Passkey、認證器 App、復原碼）或第三方登入識別碼（如 Google、Microsoft）。",
             "遊戲資料（SR）：玩家名稱、頭像選擇、角色、進度、背包與道具、經濟流水帳、對局紀錄、積分，以及維護公平與社群安全所需的封鎖名單、舉報與違規處置紀錄。SR 本身不保存您的電子郵件地址；僅在您主動開啟 Gravatar 頭像時，SR 會保存您 Hoshi ID 信箱的單向 SHA-256 雜湊並透過伺服器中繼讀取頭像，關閉該功能即立即刪除雜湊。",
             "技術與支援資料：提供網頁、連線與安全防護（含登入處之 Cloudflare Turnstile 反機器人驗證）所需的 IP 位址、連線時間、瀏覽器基本資訊、錯誤紀錄，以及您主動提交給支援或隱私信箱的訊息內容。"
           ]
@@ -124,8 +124,8 @@
         {
           "heading": "三 資料共用、公開範圍與 Cookie",
           "paragraphs": [
-            "跨服務驗證：Hoshi ID 僅向 SR 等旗下服務提供登入驗證與帳戶識別所需之最小必要資訊，不會傳送您的驗證私鑰或復原碼。",
-            "公開顯示範圍：玩家名稱、頭像與積分等遊戲資料僅依介面實際說明的範圍公開顯示；您的電子郵件地址、第三方登入識別碼與驗證憑證絕不作為公開玩家資料。",
+            "跨服務驗證：您的 Hoshi ID 首次向某個服務提供資料時，會經過您的明確授權，僅會傳送必要資訊。",
+            "公開顯示範圍：玩家名稱、頭像與積分等遊戲資料僅依介面實際說明的範圍公開顯示；您的電子郵件地址、第三方登入識別碼與驗證憑證不會作為公開玩家資料。",
             "Cookie 與瀏覽器本機儲存：必要 Cookie 與工作階段儲存用於維持登入狀態、防範跨站偽造攻擊與記住單次工作階段介面狀態（例如關閉首訪語言提示），停用後可能影響登入或相關功能；選用的偏好 Cookie 與本機儲存僅用於記住語言、外觀及遊戲畫質音效設定，您可隨時透過頁面的 Cookie 設定切換為只使用必要 Cookie。"
           ]
         },
@@ -134,7 +134,7 @@
           "paragraphs": [
             "雲端主機、邊緣網路防護與反機器人驗證（如 Cloudflare）、交易型郵件發送（如 AWS SES）及加密雲端備份儲存等基礎設施供應商，僅於提供服務之必要範圍內處理資料，我們透過權限控管與加密限制其存取與用途。",
             "您的資料可能於您所在國家或地區以外之伺服器處理（例如日本、新加坡、香港等營運節點），我們會依適用要求採取合理保護措施。依法須向主管機關揭露資料時，我們會於法律允許範圍內公告相關事項。",
-            "若您主動選用第三方登入（如 Google、Microsoft）或啟用 Gravatar 頭像，相關供應商亦將依其自身隱私政策處理您的資料。"
+            "如您使用第三方服務（如 Google、Microsoft、Gravatar 頭像等），相關供應商亦將依其自身隱私政策處理您的資料。"
           ]
         },
         {
@@ -143,7 +143,7 @@
             "我們僅於提供服務、處理爭議、維護安全或履行法律義務所需期間保存您的資料（例如 SR 經濟流水帳僅於限定期間內滾動留存並定期清理）；無須繼續保存時，將予以刪除或去識別化處理。",
             "刪除 Hoshi ID 時，您在其他服務中的資料不會自動移除。提交刪除申請後，帳戶會立即進入刪除保留狀態並撤銷全部登入工作階段、權杖與 OAuth 授權，同時鎖定原信箱與第三方綁定以防止他人冒用或重複註冊；出於安全考量，我們將繼續保留您的資料最長 30 天，用於防範帳戶盜用，以及因應法律與相關主管機關的審計要求。保留期內如屬遭盜用或誤刪，您可聯絡支援核實復原；期滿後系統將永久清除帳戶資料並釋放原信箱與第三方綁定，僅保留最小必要之稽核紀錄。",
             "刪除 SR 資料時，您的帳戶與專屬遊戲資料將於短時間內進入銷毀、匿名化流程（歷史對局等共享紀錄僅保留去識別化結果，不再指向您個人）；當資料徹底移除後，將無法恢復。",
-            "為防範硬體故障或重大事故，我們會定期建立加密的本機與雲端災難復原備份，並採「先清舊份、再建新份」的滾動份數留存機制（僅保留近期數份備份與最近數個備份日代表），不以固定長期時間窗累積。備份僅供系統災難復原使用，不用於重新啟用已刪除的帳戶；已刪除資料會隨後續備份滾動輪替自動淘汰清除。",
+            "為防範硬體故障或重大事故，我們會定期於本機與雲端建立備份，僅供系統災難復原使用。",
             "我們於儲存、存取及傳輸各階段採取適當安全措施，盡力保障您的資料安全，但無法保證完全避免安全事件。相關事件與責任範圍請見使用政策〈不可抗力與責任範圍〉。"
           ]
         },
@@ -151,7 +151,8 @@
           "heading": "六 您的選擇與聯絡方式",
           "paragraphs": [
             "您可隨時寄信至 privacy@hoshivel.com，申請查詢、取得複本、更正、限制處理、停止使用或刪除個人資料，亦可撤回以同意為依據的處理；即使目前無法登入帳戶，仍可提出申請。",
-            "我們核對必要身分資訊後，會依適用期限回覆處理結果，並說明依法不能刪除的範圍。您可指定僅針對單一服務提出處理或刪除申請；一般帳號使用協助或刪除保留期內之誤刪核實，請前往 help.hoshivel.com 或聯絡 support@hoshivel.com。",
+            "我們核對必要身分資訊後，會依適用規則回覆處理結果。\n您可僅針對單一服務提出處理或刪除申請。",
+            "一般帳戶使用協助或於刪除保留期內盜用、誤刪核實，請前往 help.hoshivel.com 或聯絡 support@hoshivel.com。",
             "本政策更新時會公布更新日期；當發生重大變更、新增資料用途或擴大共用範圍時，我們會於生效前提前公告並以適當方式通知您，依法須另行取得同意時將重新確認。"
           ]
         }
@@ -260,7 +261,7 @@
       "title": "Hoshivel 隐私政策",
       "revision": "更新日期：2026 年 12 月 15 日",
       "summary": "说明 Hoshivel 官网、帮助与支持页面、Hoshi ID 与《碎界》Shattered Realms 收集与处理哪些信息、如何使用、保存、备份与删除机制及联系窗口。",
-      "intro": "本政策说明 Hoshivel（中文亦称“星帆”，以下称“我们”）官方网站与帮助与支持页面、Hoshi ID 与《碎界》Shattered Realms（SR）如何收集、使用、保存与删除您的个人信息。隐私与数据权利相关申请请发邮件至 privacy@hoshivel.com；一般使用支持请前往 help.hoshivel.com 或联系 support@hoshivel.com。",
+      "intro": "本政策说明 Hoshivel（中文亦称“星帆”，以下称“我们”）官方网站与帮助与支持页面、Hoshi ID 与《碎界》Shattered Realms（SR）如何收集、使用、保存与删除您的个人信息。\n隐私与数据权利相关申请请发邮件至 privacy@hoshivel.com；\n一般使用支持请前往 help.hoshivel.com 或联系 support@hoshivel.com。",
       "sections": [
         {
           "heading": "一 我们收集与处理的信息",
@@ -268,7 +269,7 @@
             "我们仅在您实际使用的功能范围内处理必要信息，来源包括您主动提供、使用服务过程中产生，以及您自行选择连接的第三方登录服务："
           ],
           "items": [
-            "账户与验证信息（Hoshi ID）：电子邮箱地址（若使用未提供邮箱的第三方登录账户，仅于您后续主动添加时收集）、内部标识符、显示名称、登录与安全审计记录，以及您选用的验证方式（如 Passkey、认证器 App、恢复码）或第三方登录标识符（如 Google、Microsoft）。",
+            "账户与验证信息（Hoshi ID）：电子邮箱地址、内部标识符、显示名称、登录与安全审计记录，以及您选用的验证方式（如 Passkey、认证器 App、恢复码）或第三方登录标识符（如 Google、Microsoft）。",
             "游戏数据（SR）：玩家名称、头像选择、角色、进度、背包与道具、经济流水账、对局记录、积分，以及维护公平与社区安全所需的屏蔽名单、举报与违规处置记录。SR 本身不保存您的电子邮箱地址；仅在您主动开启 Gravatar 头像时，SR 会保存您 Hoshi ID 邮箱的单向 SHA-256 哈希并通过服务器中继读取头像，关闭该功能即立即删除哈希。",
             "技术与支持信息：提供网页、连接与安全防护（含登录处的 Cloudflare Turnstile 反机器人验证）所需的 IP 地址、连接时间、浏览器基本信息、错误记录，以及您主动提交给支持或隐私邮箱的消息内容。"
           ]
@@ -283,8 +284,8 @@
         {
           "heading": "三 信息共享、公开范围与 Cookie",
           "paragraphs": [
-            "跨服务验证：Hoshi ID 仅向 SR 等旗下服务提供登录验证与账户识别所需的最小必要信息，不会传送您的验证私钥或恢复码。",
-            "公开显示范围：玩家名称、头像与积分等游戏数据仅依界面实际说明的范围公开显示；您的电子邮箱地址、第三方登录标识符与验证凭证绝不作为公开玩家数据。",
+            "跨服务验证：您的 Hoshi ID 首次向某个服务提供信息时，会经过您的明确授权，仅会传送必要信息。",
+            "公开显示范围：玩家名称、头像与积分等游戏数据仅依界面实际说明的范围公开显示；您的电子邮箱地址、第三方登录标识符与验证凭证不会作为公开玩家数据。",
             "Cookie 与浏览器本地存储：必要 Cookie 与会话存储用于维持登录状态、防范跨站伪造攻击与记住单次会话界面状态（例如关闭首访语言提示），停用后可能影响登录或相关功能；可选的偏好 Cookie 与本地存储仅用于记住语言、外观及游戏画质音效设置，您可随时通过页面的 Cookie 设置切换为仅使用必要 Cookie。"
           ]
         },
@@ -293,7 +294,7 @@
           "paragraphs": [
             "云端主机、边缘网络防护与反机器人验证（如 Cloudflare）、交易型邮件发送（如 AWS SES）及加密云端备份存储等基础设施提供商，仅于提供服务的必要范围内处理信息，我们通过权限管控与加密限制其访问与用途。",
             "您的信息可能于您所在国家或地区以外的服务器处理（例如日本、新加坡、香港等运营节点），我们会依适用要求采取合理保护措施。依法须向主管部门披露信息时，我们会在法律允许范围内公告相关事项。",
-            "若您主动选用第三方登录（如 Google、Microsoft）或启用 Gravatar 头像，相关提供商亦将依其自身隐私政策处理您的信息。"
+            "如您使用第三方服务（如 Google、Microsoft、Gravatar 头像等），相关提供商亦将依其自身隐私政策处理您的信息。"
           ]
         },
         {
@@ -302,7 +303,7 @@
             "我们仅在提供服务、处理争议、维护安全或履行法律义务所需期间保存您的信息（例如 SR 经济流水账仅在限定期间内滚动留存并定期清理）；无须继续保存时，将予以删除或去标识化处理。",
             "删除 Hoshi ID 时，您在其他服务中的数据不会自动移除。提交删除申请后，账户会立即进入删除保留状态并撤销全部登录会话、令牌与 OAuth 授权，同时锁定原邮箱与第三方绑定以防止他人冒用或重复注册；出于安全考虑，我们将继续保留您的数据最长 30 天，用于防范账户盗用，以及配合法律与相关部门的审计要求。保留期内如属遭盗用或误删，您可联系支持核实恢复；期满后系统将永久清除账户数据并释放原邮箱与第三方绑定，仅保留最小必要的审计记录。",
             "删除 SR 数据时，您的账户与专属游戏数据将会在短时间内进入销毁、匿名化流程（历史对局等共享记录仅保留去标识化结果，不再指向您个人）；当数据彻底移除后，将无法恢复。",
-            "为防范硬件故障或重大事故，我们会定期建立加密的本地与云端灾难恢复备份，并采用“先清旧份、再建新份”的滚动份数留存机制（仅保留近期数份备份与最近数个备份日代表），不以固定长期时间窗累积。备份仅供系统灾难恢复使用，不用于重新启用已删除的账户；已删除数据会随后续备份滚动轮替自动淘汰清除。",
+            "为防范硬件故障或重大事故，我们会定期在本地与云端建立备份，仅供系统灾难恢复使用。",
             "我们在存储、访问及传输各阶段采取适当安全措施，尽力保障您的信息安全，但无法保证完全避免安全事件。相关事件与责任范围请见使用政策“不可抗力与责任范围”。"
           ]
         },
@@ -310,7 +311,8 @@
           "heading": "六 您的选择与联系方式",
           "paragraphs": [
             "您可随时发邮件至 privacy@hoshivel.com，申请查询、取得副本、更正、限制处理、停止使用或删除个人信息，亦可撤回以同意为依据的处理；即使目前无法登录账户，仍可提出申请。",
-            "我们核对必要身份信息后，会依适用期限回复处理结果，并说明依法不能删除的范围。您可指定仅针对单一服务提出处理或删除申请；一般账号使用协助或删除保留期内的误删核实，请前往 help.hoshivel.com 或联系 support@hoshivel.com。",
+            "我们核对必要身份信息后，会依适用规则回复处理结果。\n您可仅针对单一服务提出处理或删除申请。",
+            "一般账户使用协助或于删除保留期内盗用、误删核实，请前往 help.hoshivel.com 或联系 support@hoshivel.com。",
             "本政策更新时会公布更新日期；当发生重大变更、新增信息用途或扩大共享范围时，我们会于生效前提前公告并以适当方式通知您，依法须另行取得同意时将重新确认。"
           ]
         }
@@ -419,7 +421,7 @@
       "title": "Hoshivel プライバシーポリシー",
       "revision": "更新日：2026年12月15日",
       "summary": "Hoshivel の公式サイト、ヘルプページ、Hoshi ID、および『砕界 Shattered Realms』が収集・処理するデータ、利用目的、保存・削除・バックアップ方針、お問い合わせ先をご案内します。",
-      "intro": "本ポリシーでは、Hoshivel（中国語では「星帆」とも表記し、以下「私たち」といいます）の公式ウェブサイトおよびヘルプ・サポートページ、Hoshi ID、ならびに『砕界 Shattered Realms』（SR）における個人データの収集・利用・保存・削除について説明します。プライバシーおよびデータに関するご請求は privacy@hoshivel.com まで、一般的なご利用サポートは help.hoshivel.com または support@hoshivel.com までご連絡ください。",
+      "intro": "本ポリシーでは、Hoshivel（中国語では「星帆」とも表記し、以下「私たち」といいます）の公式ウェブサイトおよびヘルプ・サポートページ、Hoshi ID、ならびに『砕界 Shattered Realms』（SR）における個人データの収集・利用・保存・削除について説明します。\nプライバシーおよびデータに関するご請求は privacy@hoshivel.com までご連絡ください。\n一般的なご利用サポートは help.hoshivel.com をご覧いただくか、support@hoshivel.com までご連絡ください。",
       "sections": [
         {
           "heading": "1 収集・処理するデータ",
@@ -427,7 +429,7 @@
             "私たちは、利用者が実際に使用する機能に必要な範囲でのみデータを取り扱います。データは利用者からの直接提供、サービス利用に伴う生成、および利用者が選択して連携した外部ログインサービスから取得します。"
           ],
           "items": [
-            "アカウント・認証データ（Hoshi ID）：メールアドレス（メールアドレスを提供しない外部ログインアカウントの場合は、後日ご自身で追加された際にのみ収集）、内部識別子、表示名、ログインおよびセキュリティ監査履歴、ならびに利用者が選択した認証手段（Passkey、認証アプリ、リカバリーコードなど）または外部ログイン識別子（Google、Microsoft など）。",
+            "アカウント・認証データ（Hoshi ID）：メールアドレス、内部識別子、表示名、ログインおよびセキュリティ監査履歴、ならびに利用者が選択した認証手段（Passkey、認証アプリ、リカバリーコードなど）または外部ログイン識別子（Google、Microsoft など）。",
             "ゲームデータ（SR）：プレイヤー名、アイコン設定、キャラクター、進行状況、所持品、経済履歴、対戦履歴、スコア、ならびに公平性とコミュニティの安全を維持するために必要なブロックリスト、通報、違反対応記録。SR 自体はメールアドレスを保存しません。Gravatar アイコンを任意で有効化した場合に限り、Hoshi ID のメールアドレスの一方向 SHA-256 ハッシュのみを保存しサーバー経由で中継取得します（無効化するとハッシュは直ちに削除されます）。",
             "技術・サポートデータ：ウェブページの提供、接続およびセキュリティ保護（ログイン画面の Cloudflare Turnstile によるボット対策を含む）に必要な IP アドレス、接続日時、ブラウザの基本情報、エラー記録、およびサポート窓口・プライバシー窓口へお送りいただいたお問い合わせ内容。"
           ]
@@ -442,7 +444,7 @@
         {
           "heading": "3 共有・公開の範囲と Cookie",
           "paragraphs": [
-            "サービス間の認証：Hoshi ID は、SR を含む関連サービスに対し、ログイン認証およびアカウント識別に必要な最小限の情報のみを提供し、認証用秘密鍵やリカバリーコードを共有することはありません。",
+            "サービス間の認証：利用者の Hoshi ID が初めて特定のサービスへデータを提供する際は、ご本人の明示的な承認を経たうえで、必要な情報のみを送信します。",
             "公開される範囲：プレイヤー名、アイコン、スコアなどのゲームデータは、画面上で案内される範囲に限り公開されます。メールアドレス、外部ログイン識別子、認証情報が公開のプレイヤーデータとして表示されることはありません。",
             "Cookie とブラウザストレージ：必須の Cookie およびセッションストレージは、ログイン状態の維持、CSRF 等の不正防止、単一セッション内の表示状態保持（初回訪問時の言語切替案内を閉じた状態など）に使用し、無効にするとログインや関連機能に影響する場合があります。任意の環境設定 Cookie・ローカルストレージは言語、外観、ゲームの画質・音量設定の記憶にのみ使用し、ページの Cookie 設定からいつでも必須 Cookie のみに切り替えられます。"
           ]
@@ -452,7 +454,7 @@
           "paragraphs": [
             "クラウドホスティング、エッジネットワーク保護およびボット対策（Cloudflare など）、トランザクションメール送信（AWS SES など）、暗号化クラウドバックアップ保管の各基盤提供事業者は、サービス提供に必要な範囲でのみデータを処理します。私たちは権限管理と暗号化によりアクセスおよび利用目的を制限します。",
             "データは利用者の居住国・地域外のサーバー（日本、シンガポール、香港などの運用拠点）で処理される場合があり、適用要件に従って合理的な保護措置を講じます。法令に基づき公的機関へ開示が必要な場合は、法的に認められる範囲で関連事項を公表します。",
-            "外部ログイン（Google、Microsoft など）や Gravatar アイコンを任意でご利用になる場合、各事業者も独自のプライバシーポリシーに従ってデータを取り扱います。"
+            "外部サービス（Google、Microsoft、Gravatar アイコンなど）をご利用になる場合、各事業者も独自のプライバシーポリシーに従ってデータを取り扱います。"
           ]
         },
         {
@@ -461,7 +463,7 @@
             "データは、サービスの提供、紛争対応、安全維持、または法的義務の履行に必要な期間のみ保存し（SR の経済履歴など一部の履歴は一定期間ごとに定期整理します）、保存の必要がなくなった後は削除するか個人を識別できない状態にします。",
             "Hoshi ID を削除しても、他のサービス上のデータは自動的には削除されません。削除申請後、アカウントは直ちに削除保留状態へ移行し、すべてのログインセッション、トークン、OAuth 認可が失効するとともに、なりすましや再登録を防ぐため元のメールアドレスおよび外部ログイン連携がロックされます。安全確保のため、アカウントの不正乗っ取り防止および法令・関係当局による監査要件への対応を目的として、最長 30 日間データを保持します。保持期間中に不正乗っ取りや誤操作による削除があった場合は、サポートにて本人確認のうえ復旧できます。期間満了後はアカウントデータを永久に消去し、元のメールアドレスおよび外部連携を解放のうえ、必要最小限の監査記録のみを残します。",
             "SR のデータを削除する場合、アカウントおよび固有のゲームデータは短期間のうちに破棄・匿名化処理へ移行します（対戦履歴などの共有記録には個人を特定しない結果のみが残ります）。完全に削除された後のデータは復元できません。",
-            "ハードウェア障害や重大事故に備え、暗号化されたローカルおよびクラウドの災害復旧用バックアップを定期的に作成しています。バックアップは固定の長期日数を蓄積する方式ではなく、「古い世代を先に整理してから新しい世代を作成する」ローリング世代数管理（直近の数世代および直近数日分の代表世代のみ保持）を採用しています。バックアップはシステム災害復旧のみを目的としており、削除済みアカウントの再有効化には使用しません。削除済みデータは後続のバックアップ世代交代に伴って自動的に消去されます。",
+            "ハードウェア障害や重大事故に備え、私たちはローカルおよびクラウドに定期的にバックアップを作成しており、システムの災害復旧のみを目的として使用します。",
             "私たちは保存・アクセス・通信の各段階で適切な安全管理措置を講じますが、セキュリティ事象を完全に防ぐことは保証できません。関連する事象および責任の範囲については、利用ポリシーの「不可抗力と責任の範囲」をご確認ください。"
           ]
         },
@@ -469,7 +471,8 @@
           "heading": "6 利用者の選択とお問い合わせ先",
           "paragraphs": [
             "privacy@hoshivel.com 宛てにメールをお送りいただくことで、いつでもデータの照会、写しの取得、訂正、処理制限、利用停止、削除を請求でき、同意に基づく処理の同意撤回も可能です。現在アカウントにログインできない状態でも申請できます。",
-            "必要な本人確認のうえ、適用期限内に処理結果および法令上削除できない範囲を回答します。特定の個別サービスのみを対象とした削除や処理をご指定いただくことも可能です。一般的なアカウント利用サポートや削除保留期間中の誤削除に関するご相談は、help.hoshivel.com または support@hoshivel.com までご連絡ください。",
+            "必要な本人確認のうえ、適用されるルールに従って処理結果を回答します。\n特定の個別サービスのみを対象として処理または削除を申請することも可能です。",
+            "一般的なアカウント利用サポートや、削除保留期間中の不正乗っ取り・誤削除に関する確認は、help.hoshivel.com をご覧いただくか、support@hoshivel.com までご連絡ください。",
             "本ポリシーを更新する際は更新日を公表します。重大な変更、新たな利用目的の追加、または共有範囲の拡大が生じる場合は、発効前に事前告知のうえ適切な方法でお知らせし、法令上改めて同意が必要な場合は別途確認いたします。"
           ]
         }
@@ -578,7 +581,7 @@
       "title": "Hoshivel Privacy Policy",
       "revision": "Updated December 15, 2026",
       "summary": "What personal data Hoshivel websites, Hoshi ID, and Shattered Realms collect and process, how it is used, how retention, deletion, and backups work, and how to contact us.",
-      "intro": "This policy explains how the official websites and help pages of Hoshivel (also known in Chinese as 星帆 and referred to here as “we”), Hoshi ID, and Shattered Realms (SR) collect, use, retain, and delete your personal data. For privacy and data-rights requests, email privacy@hoshivel.com; for general support, visit help.hoshivel.com or contact support@hoshivel.com.",
+      "intro": "This policy explains how the official websites and help pages of Hoshivel (also known in Chinese as 星帆 and referred to here as “we”), Hoshi ID, and Shattered Realms (SR) collect, use, retain, and delete your personal data.\nFor privacy and data-rights requests, email privacy@hoshivel.com.\nFor general support, visit help.hoshivel.com or contact support@hoshivel.com.",
       "sections": [
         {
           "heading": "1. Data we collect and process",
@@ -586,7 +589,7 @@
             "We process only the data necessary for the features you actually use, drawn from what you provide, what is generated through your use of our services, and third-party sign-in providers you choose to connect:"
           ],
           "items": [
-            "Account and authentication data (Hoshi ID): email address (for third-party accounts without an email, collected only if you later add one), internal identifiers, display name, sign-in and security audit logs, and the authentication methods (such as passkeys, authenticator apps, or recovery codes) or third-party sign-in identifiers (such as Google or Microsoft) you choose to use.",
+            "Account and authentication data (Hoshi ID): email address, internal identifiers, display name, sign-in and security audit logs, and the authentication methods (such as passkeys, authenticator apps, or recovery codes) or third-party sign-in identifiers (such as Google or Microsoft) you choose to use.",
             "Gameplay data (SR): player name, avatar choice, characters, progress, inventory and items, economy ledger entries, match history, ratings, and block lists, reports, or moderation records needed to keep gameplay fair and safe. SR itself does not store your email address; only if you explicitly enable Gravatar does SR store a one-way SHA-256 hash of your Hoshi ID email to fetch your avatar through a server relay, and turning Gravatar off deletes that hash immediately.",
             "Technical and support data: IP addresses, connection timestamps, basic browser information, error logs needed to serve pages and protect security (including Cloudflare Turnstile anti-bot checks on sign-in), and messages you send to our support or privacy mailboxes."
           ]
@@ -601,8 +604,8 @@
         {
           "heading": "3. Sharing, public visibility, and cookies",
           "paragraphs": [
-            "Cross-service sign-in: Hoshi ID shares with SR and our other services only the minimum information required for authentication and account identification; it never shares your private authentication keys or recovery codes.",
-            "Public visibility: player names, avatars, ratings, and similar game data appear only within the scope shown in the interface; your email address, third-party sign-in identifiers, and authentication credentials are never exposed as public player data.",
+            "Cross-service sign-in: the first time your Hoshi ID shares data with a service, it requires your explicit authorization and transmits only the necessary information.",
+            "Public visibility: player names, avatars, ratings, and similar game data appear only within the scope shown in the interface; your email address, third-party sign-in identifiers, and authentication credentials are not shown as public player data.",
             "Cookies and browser storage: essential cookies and session storage maintain sign-in sessions, protect against CSRF and abuse, and remember single-session UI state (such as dismissing a first-visit language prompt); disabling them may prevent sign-in or break related features. Optional preference cookies and local storage remember only your language, theme, and in-game graphics or audio preferences, and you can switch to essential cookies only at any time via Cookie settings."
           ]
         },
@@ -611,7 +614,7 @@
           "paragraphs": [
             "Cloud hosting, edge network protection and anti-bot checks (such as Cloudflare), transactional email delivery (such as AWS SES), and encrypted cloud backup storage providers process data only as necessary to deliver those services, and we restrict their access and purposes through access controls and encryption.",
             "Your data may be processed on servers outside your country or region (including operating regions such as Japan, Singapore, and Hong Kong) with appropriate safeguards under applicable requirements. Where law requires disclosure to authorities, we publish relevant notices as permitted by law.",
-            "When you choose to use third-party sign-in (such as Google or Microsoft) or enable Gravatar, those providers also handle your data under their own privacy policies."
+            "If you use third-party services (such as Google, Microsoft, or Gravatar avatars), those providers also handle your data under their own privacy policies."
           ]
         },
         {
@@ -620,7 +623,7 @@
             "We retain your data only for as long as needed to provide our services, resolve disputes, maintain security, or fulfill legal obligations (for example, SR economy ledger entries are retained on a rolling window and periodically pruned), after which we delete or de-identify it.",
             "Deleting your Hoshi ID does not automatically remove your data in other services. After you submit a deletion request, your account immediately enters a pending-deletion hold: all active sessions, tokens, and OAuth grants are revoked at once, and your email address and third-party bindings remain locked to prevent impersonation or re-registration. For security reasons, we retain your data for up to 30 days to prevent account hijacking and to meet legal and regulatory audit requirements. During that hold window, you may contact support to verify your identity and restore a hijacked or mistakenly deleted account; once the period expires, the account is permanently purged, releasing the email and third-party bindings and keeping only minimal audit records.",
             "When you delete your SR data, your account and player-specific data enter destruction and anonymization within a short period (shared records such as match history retain only de-identified results no longer linked to you). Once permanently removed, your data cannot be recovered.",
-            "To guard against hardware failure or major incidents, we create periodic encrypted local and cloud disaster-recovery backups using a rolling count-based prune-before-backup policy (keeping only a small number of recent snapshots and recent daily checkpoints rather than accumulating over a long fixed window). Backups are used strictly for disaster recovery — never to re-enable deleted accounts — and deleted data is naturally purged as rolling backups rotate out.",
+            "To guard against hardware failure or major incidents, we create periodic local and cloud backups solely for system disaster recovery.",
             "We apply appropriate safeguards during storage, access, and transmission to protect your data, though no system can guarantee complete immunity from security incidents. See “Force majeure and scope of liability” in the Usage Policy for related incidents and liability scope."
           ]
         },
@@ -628,7 +631,8 @@
           "heading": "6. Your choices and how to contact us",
           "paragraphs": [
             "You may email privacy@hoshivel.com at any time to request access, a copy, correction, restriction, cessation of use, or deletion of your personal data, or to withdraw consent for consent-based processing. You may submit a request even if you can no longer sign in.",
-            "After verifying necessary identity details, we will respond within applicable timeframes with the outcome and any data that cannot be deleted by law. You may specify that a request applies only to a particular service. For general account support or assistance verifying a mistaken deletion during the hold window, visit help.hoshivel.com or contact support@hoshivel.com.",
+            "After verifying necessary identity details, we will respond with the outcome in accordance with applicable rules.\nYou may limit your processing or deletion request to a single service.",
+            "For general account support, or to verify unauthorized access or a mistaken deletion during the hold window, visit help.hoshivel.com or contact support@hoshivel.com.",
             "We publish the update date whenever this policy changes. For material changes, new data uses, or broadened sharing, we will announce them in advance and notify you appropriately, and re-confirm consent whenever required by law."
           ]
         }
