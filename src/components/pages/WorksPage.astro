@@ -21,14 +21,13 @@ const { locale } = Astro.props;
 const t = useTranslations(locale);
 
 /** The entry layout shared by both sections (a work is rays plus a number; a service is a ring plus the "service" label). */
-const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title: string; lead: string } }[] = [
+const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title: string } }[] = [
   { entries: WORKS, head: null },
   {
     entries: SERVICES,
     head: {
       eyebrow: t("home.services.eyebrow"),
       title: t("home.services.title"),
-      lead: t("home.services.lead"),
     },
   },
 ];
@@ -55,7 +54,6 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
                     {head.eyebrow}
                   </p>
                   <h2 data-reveal>{head.title}</h2>
-                  <p class="hv-lead" data-reveal>{head.lead}</p>
                 </div>
               </div>
             )}

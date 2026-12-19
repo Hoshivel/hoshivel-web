@@ -15,8 +15,8 @@
     more take them. Headings, labels and buttons never take one. The official
     English tagline keeps the period from the finalized brand copy, and is the
     only exception.
-    A hard line break (`\n`) does not affect the count -- `home.hero.lead` is set
-    over three lines and is still one sentence, so it takes none.
+    A hard line break (`\n`) does not affect the count: a sentence set over
+    three lines is still one sentence, so it takes none.
     Semicolons, colons and dashes do not end a sentence. `astro check` cannot
     verify punctuation, so check it yourself when editing copy.
   - What a user holds is an 「帳號」 (account); the interface that manages it is
@@ -149,7 +149,7 @@ const zhHant = {
   "footer.langLabel": "語言",
   "cookie.settings": "Cookie 設定",
   "cookie.title": "記住你的顯示偏好",
-  "cookie.body": "偏好 Cookie 會在 Hoshivel 各網站間記住你的語言，並在支援的頁面套用外觀設定，不用於分析或追蹤。登入與安全所需的 Cookie 一律啟用。",
+  "cookie.body": "偏好 Cookie 在 Hoshivel 各站記住語言與外觀，不用於分析或追蹤；必要 Cookie 一律啟用。",
   "cookie.essential": "只使用必要 Cookie",
   "cookie.remember": "記住偏好",
   "langPrompt.label": "語言建議",
@@ -166,28 +166,14 @@ const zhHant = {
   "home.hero.eyebrow": "獨立遊戲與世界創作團隊",
   /** Concise homepage positioning; the full statement remains in the brand docs and About values. */
   "home.hero.creed": "只做真正值得玩的世界",
-  /*
-    The lead's line breaks are **specified by hand** (`\n`, realized by
-    `white-space: pre-line` on `.hv-hero__lead`). Han text may break between any
-    two characters, so leaving it to the browser cuts 《碎界 Shattered Realms》 in
-    half; the three lines break after the genre, after the full work title, and
-    before the closing clause, giving the full title a line of its own.
-    Only the Han-script locales need this -- English breaks cleanly at spaces, so
-    en inserts no `\n`.
-  */
-  "home.hero.lead":
-    "Hoshivel 正在打造\n《碎界 Shattered Realms》——\n一個持續展開、值得反覆探索的架空世界",
 
   // Home works (alpha)
   "home.works.eyebrow": "作品",
   "home.works.title": "從第一個世界開始，把每一寸做好",
-  "home.works.lead":
-    "《碎界》是我們的第一個世界：從六角戰場到每一段旅途，都要讓玩家願意再次回來",
 
   // Home services (no chapter letter: its own section, marked by a ring)
   "home.services.eyebrow": "服務",
   "home.services.title": "讓作品專注於世界本身",
-  "home.services.lead": "Hoshi ID 讓玩家用一個帳號往返旗下世界，作品則專注於遊玩本身",
 
   // Home star chart (the hero plate)
   "home.chart.title": "HOSHIVEL 星圖",
@@ -195,8 +181,6 @@ const zhHant = {
   // Home development news (beta)
   "home.news.eyebrow": "新聞",
   "home.news.title": "最新消息",
-  "home.news.lead":
-    "追蹤《碎界》的開發進度、世界觀內容與 Hoshivel 最新消息",
 
   // Home collaboration (delta)
   "home.join.title": "與我們協作",
@@ -221,7 +205,7 @@ const zhHant = {
   // Shattered Realms / Hoshivel): it sits directly above the link out to
   // sr.hoshivel.com and is this site's fullest statement about that work.
   "p.sr.desc":
-    "《碎界》（Shattered Realms）是 Hoshivel 旗下的 2D 六角格回合制策略遊戲。踏上漂浮於虛空的碎片大地，在六角棋盤上調度角色、運用地形，探索隨篇章展開的架空世界。點擊即玩，不必下載",
+    "《碎界》（Shattered Realms）是 Hoshivel 旗下的回合制策略遊戲。踏上漂浮於虛空的碎片大地，探索隨篇章展開的架空世界。",
   "p.sr.f1": "行動點、地形高低與戰爭迷霧，構成每一步選擇",
   "p.sr.f2": "角色成長與英雄技能，組合自己的戰術",
 
@@ -232,8 +216,8 @@ const zhHant = {
   "p.id.status": "已上線 · 可用於《碎界》",
   "p.id.short": "一個帳號，連接所有 Hoshivel 世界",
   "p.id.desc":
-    "一個帳號，連接所有 Hoshivel 世界。登入、帳號安全與已連結的服務，都能在同一處管理。",
-  "p.id.f1": "一次註冊，即可登入旗下作品",
+    "一個帳號，連接所有 Hoshivel 世界",
+  "p.id.f1": "不用密碼，以 passkey 或信箱登入",
   "p.id.f2": "在帳戶中心管理個人檔案、登入紀錄與已連結的服務",
 
   // About page
@@ -253,7 +237,6 @@ const zhHant = {
   "about.v1.name": "遊戲首先應該是遊戲",
   "about.v1.p1": "我們做遊戲，是因為遊戲本身值得被做得有趣。",
   "about.v1.p2": "營收、每日活躍人數、留存率與遊玩時間可以衡量一款遊戲，卻不應決定它要成為什麼。",
-  "about.v1.p3": "我們不以讓玩家登入得更頻繁、停留得更久、付得更多為設計目的。",
   "about.v1.quote": "不要設計玩家。設計遊戲。",
   "about.v2.name": "遊戲不是第二份工作",
   "about.v2.p1": "我們不靠每日任務、簽到、體力與錯過焦慮維持活躍，也不希望進度上限替玩家決定今天該玩多久。",
@@ -263,7 +246,6 @@ const zhHant = {
   "about.v3.p1": "玩家選擇配對，期待遇見的就應該是另一個玩家。",
   "about.v3.p2": "我們不會為了控制勝率、挫敗感或留存率，在 PVP 中悄悄加入 AI 對手；也不會根據近期勝負、付費傾向或其他隱藏狀態，安排你下一場應該贏還是輸。",
   "about.v3.quote": "配對服務於競技，而不是服務於操控玩家。",
-  "about.v3.p3": "勝負應該屬於你和對手，而不是演算法安排好的體驗曲線。",
   "about.v4.name": "我們不賣「人權」",
   "about.v4.p1": "角色可以強，可以有特色，也可以改變玩法。",
   "about.v4.p2": "但我們不會刻意推出強度明顯超標的「必抽角色」，等完成銷售後再削弱，然後重複出售下一個「人權」。",
@@ -273,8 +255,7 @@ const zhHant = {
   "about.v4.p4": "我們希望你選擇一個角色，是因為喜歡它、理解它，或者覺得它有趣，而不是因為沒有它就不能玩。",
   "about.v5.name": "做值得留下的遊戲",
   "about.v5.p1": "獲利讓作品得以存在，但獲利不是作品存在的理由。",
-  "about.v5.p2": "我們不想研究如何把玩家綁得更久。",
-  "about.v5.p3": "我們更願意研究，如何讓下一局更有趣，讓一個角色值得喜歡，讓一個世界值得回來。",
+  "about.v5.p3": "我們想研究的是，如何讓下一局更有趣，讓一個角色值得喜歡，讓一個世界值得回來。",
   "about.v5.quote1": "因為留下玩家最好的方式，不是把玩家綁住。",
   "about.v5.quote2": "而是讓遊戲值得留下。",
   "about.values.closing": "始於星帆，盛於繁星",
@@ -367,7 +348,7 @@ const zhCN: Record<UIKey, string> = {
   "footer.langLabel": "语言",
   "cookie.settings": "Cookie 设置",
   "cookie.title": "记住你的显示偏好",
-  "cookie.body": "偏好 Cookie 会在 Hoshivel 各网站间记住你的语言，并在支持的页面应用外观设置，不用于分析或跟踪。登录与安全所需的 Cookie 始终启用。",
+  "cookie.body": "偏好 Cookie 在 Hoshivel 各站记住语言与外观，不用于分析或跟踪；必要 Cookie 始终启用。",
   "cookie.essential": "仅使用必要 Cookie",
   "cookie.remember": "记住偏好",
   "langPrompt.label": "语言建议",
@@ -382,24 +363,17 @@ const zhCN: Record<UIKey, string> = {
 
   "home.hero.eyebrow": "独立游戏与世界创作团队",
   "home.hero.creed": "只做真正值得玩的世界",
-  "home.hero.lead":
-    "Hoshivel 正在打造\n《碎界 Shattered Realms》——\n一个持续展开、值得反复探索的架空世界",
 
   "home.works.eyebrow": "作品",
   "home.works.title": "从第一个世界开始，把每一寸做好",
-  "home.works.lead":
-    "《碎界》是我们的第一个世界：从六角战场到每一段旅途，都要让玩家愿意再次回来",
 
   "home.services.eyebrow": "服务",
   "home.services.title": "让作品专注于世界本身",
-  "home.services.lead": "Hoshi ID 让玩家用一个账号往返旗下世界，作品则专注于游玩本身",
 
   "home.chart.title": "HOSHIVEL 星图",
 
   "home.news.eyebrow": "新闻",
   "home.news.title": "最新消息",
-  "home.news.lead":
-    "追踪《碎界》的开发进度、世界观内容与 Hoshivel 最新消息",
 
   "home.join.title": "与我们协作",
   "home.join.lead":
@@ -417,7 +391,7 @@ const zhCN: Record<UIKey, string> = {
   "p.sr.status": "开发中 · 浏览器可玩",
   "p.sr.short": "在六角棋盘上调度角色，探索随篇章展开的架空世界",
   "p.sr.desc":
-    "《碎界》（Shattered Realms）是 Hoshivel 旗下的 2D 六角格回合制策略游戏。踏上漂浮于虚空的碎片大地，在六角棋盘上调度角色、运用地形，探索随篇章展开的架空世界。点击即玩，无需下载",
+    "《碎界》（Shattered Realms）是 Hoshivel 旗下的回合制策略游戏。踏上漂浮于虚空的碎片大地，探索随篇章展开的架空世界。",
   "p.sr.f1": "行动点、地形高低与战争迷雾，构成每一步选择",
   "p.sr.f2": "角色成长与英雄技能，组合自己的战术",
 
@@ -427,8 +401,8 @@ const zhCN: Record<UIKey, string> = {
   "p.id.status": "已上线 · 可用于《碎界》",
   "p.id.short": "一个账号，连接所有 Hoshivel 世界",
   "p.id.desc":
-    "一个账号，连接所有 Hoshivel 世界。登录、账号安全与已连接服务，都能在同一处管理。",
-  "p.id.f1": "一次注册，即可登录旗下作品",
+    "一个账号，连接所有 Hoshivel 世界",
+  "p.id.f1": "无需密码，用 passkey 或邮箱登录",
   "p.id.f2": "在账户中心管理个人资料、登录记录与已连接服务",
 
   "about.eyebrow": "关于",
@@ -447,7 +421,6 @@ const zhCN: Record<UIKey, string> = {
   "about.v1.name": "游戏首先应当是游戏",
   "about.v1.p1": "我们做游戏，是因为游戏本身值得被做得有趣。",
   "about.v1.p2": "营收、日活、留存与游玩时长可以衡量一款游戏，却不应决定它要成为什么。",
-  "about.v1.p3": "我们不以让玩家登录得更频繁、停留得更久、付得更多为设计目的。",
   "about.v1.quote": "不要设计玩家。设计游戏。",
   "about.v2.name": "游戏不是第二份工作",
   "about.v2.p1": "我们不靠每日任务、签到、体力与错过焦虑维持活跃，也不希望进度上限替玩家决定今天该玩多久。",
@@ -457,7 +430,6 @@ const zhCN: Record<UIKey, string> = {
   "about.v3.p1": "玩家选择匹配，期待遇见的就应该是另一个玩家。",
   "about.v3.p2": "我们不会为了控制胜率、挫败感或留存，在 PVP 中悄悄加入人机；也不会根据近期胜负、付费倾向或其他隐藏状态，安排你下一场应该赢还是输。",
   "about.v3.quote": "匹配服务于竞技，而不是服务于操控玩家。",
-  "about.v3.p3": "胜负应该属于你和对手，而不是算法安排好的体验曲线。",
   "about.v4.name": "我们不卖「人权」",
   "about.v4.p1": "角色可以强，可以有特色，也可以改变玩法。",
   "about.v4.p2": "但我们不会刻意制造明显超模的「必抽角色」，等完成销售后再削弱，然后重复出售下一个「人权」。",
@@ -467,8 +439,7 @@ const zhCN: Record<UIKey, string> = {
   "about.v4.p4": "我们希望你选择一个角色，是因为喜欢它、理解它，或者觉得它有趣，而不是因为没有它就不能玩。",
   "about.v5.name": "做值得留下的游戏",
   "about.v5.p1": "盈利让作品得以存在，但盈利不是作品存在的理由。",
-  "about.v5.p2": "我们不想研究怎样把玩家绑得更久。",
-  "about.v5.p3": "我们更愿意研究，怎样让下一局更有趣，让一个角色值得喜欢，让一个世界值得回来。",
+  "about.v5.p3": "我们想研究的是，怎样让下一局更有趣，让一个角色值得喜欢，让一个世界值得回来。",
   "about.v5.quote1": "因为留下玩家最好的方式，不是把玩家绑住。",
   "about.v5.quote2": "而是让游戏值得留下。",
   "about.values.closing": "始于星帆，盛于繁星",
@@ -568,7 +539,7 @@ const ja: Record<UIKey, string> = {
   "footer.langLabel": "言語",
   "cookie.settings": "Cookie 設定",
   "cookie.title": "表示設定を記憶する",
-  "cookie.body": "設定 Cookie は、Hoshivel の各サイトで言語を記憶し、対応ページで外観の設定を反映するために使います。分析や追跡には使用しません。ログインとセキュリティに必要な Cookie は常に有効です。",
+  "cookie.body": "設定 Cookie は Hoshivel の各サイトで言語と外観を記憶します。分析や追跡には使いません。必須 Cookie は常に有効です。",
   "cookie.essential": "必須 Cookie のみ",
   "cookie.remember": "設定を記憶",
   "langPrompt.label": "言語の切り替え",
@@ -583,33 +554,17 @@ const ja: Record<UIKey, string> = {
 
   "home.hero.eyebrow": "ゲームと世界観をつくるインディーチーム",
   "home.hero.creed": "本当に遊ぶ価値のある世界だけを作る",
-  /*
-    Both kanji and kana may break between any two characters, so the line
-    breaks are specified by hand just as in Traditional Chinese (to keep the work
-    title from being cut in the middle). The third line has a narrower column
-    because the star chart sits beside the hero on the right -- make it longer
-    and a single trailing character drops to a fourth line, so treat roughly 25
-    characters as the ceiling here.
-  */
-  "home.hero.lead":
-    "Hoshivel がつくっているのは\n『砕界 Shattered Realms』——\n何度でも探索したくなる、章ごとに広がる架空世界",
 
   "home.works.eyebrow": "作品",
   "home.works.title": "最初の世界を、隅々まで丁寧に作る",
-  "home.works.lead":
-    "『砕界』は私たちの最初の世界——ヘクスの戦場から一つ一つの旅まで、また戻りたくなる体験を目指します",
 
   "home.services.eyebrow": "サービス",
   "home.services.title": "世界づくりに集中するために",
-  "home.services.lead":
-    "Hoshi ID がひとつのアカウントで世界をつなぎ、ゲームは遊びそのものに集中できるようにします",
 
   "home.chart.title": "HOSHIVEL 星図",
 
   "home.news.eyebrow": "ニュース",
   "home.news.title": "最新情報",
-  "home.news.lead":
-    "『砕界』の開発状況、世界設定、Hoshivel の最新情報をお届けします",
 
   "home.join.title": "一緒に作る",
   "home.join.lead":
@@ -628,7 +583,7 @@ const ja: Record<UIKey, string> = {
   "p.sr.status": "開発中 · ブラウザでプレイ可能",
   "p.sr.short": "ヘクスボードで仲間を動かし、章ごとに広がる架空世界を探索します",
   "p.sr.desc":
-    "『砕界』（Shattered Realms）は Hoshivel が手がける 2D ヘックス制ターンベース・ストラテジーです。虚空に浮かぶ砕けた大地を舞台に、ヘクスボードで仲間を動かし、地形を生かして、章ごとに広がる世界を探索します。クリックしてすぐに遊べ、ダウンロードは不要です。",
+    "『砕界』（Shattered Realms）は Hoshivel が手がけるターンベース・ストラテジーです。虚空に浮かぶ砕けた大地を舞台に、章ごとに広がる世界を探索します。",
   "p.sr.f1": "行動ポイント、地形の高低、戦場の霧が一手ごとの判断を形づくります",
   "p.sr.f2": "キャラクターの成長とスキルを組み合わせ、自分の戦術をつくります",
 
@@ -638,8 +593,8 @@ const ja: Record<UIKey, string> = {
   "p.id.status": "公開中 · 『砕界』で利用可能",
   "p.id.short": "ひとつのアカウントで、すべての Hoshivel の世界へ",
   "p.id.desc":
-    "ひとつのアカウントで、すべての Hoshivel の世界へ。ログイン、セキュリティ、連携済みサービスを一か所で管理できます。",
-  "p.id.f1": "一度の登録で Hoshivel のゲームにログインできます",
+    "ひとつのアカウントで、すべての Hoshivel の世界へ",
+  "p.id.f1": "パスワード不要、パスキーかメールでログイン",
   "p.id.f2": "プロフィール、ログイン履歴、連携済みサービスをアカウントセンターで管理できます",
 
   "about.eyebrow": "私たちについて",
@@ -659,7 +614,6 @@ const ja: Record<UIKey, string> = {
   "about.v1.name": "ゲームは、まずゲームであるべき",
   "about.v1.p1": "私たちがゲームを作るのは、ゲームそのものが面白く作られる価値を持つからです。",
   "about.v1.p2": "売上、DAU、継続率、プレイ時間はゲームを測ることはできても、そのゲームが何になるべきかを決めるものではありません。",
-  "about.v1.p3": "より頻繁にログインさせ、より長く滞在させ、より多く支払わせることを設計目的にはしません。",
   "about.v1.quote": "プレイヤーを設計しない。ゲームを設計する。",
   "about.v2.name": "ゲームは第二の仕事ではない",
   "about.v2.p1": "デイリー任務、ログインボーナス、スタミナ、取り逃す不安でアクティブ率を保たず、進行上限に今日のプレイ時間を決めさせることもしません。",
@@ -669,7 +623,6 @@ const ja: Record<UIKey, string> = {
   "about.v3.p1": "マッチングを選んだプレイヤーが出会うべき相手は、別のプレイヤーです。",
   "about.v3.p2": "勝率、挫折感、継続率を操作するために PVP へ密かに BOT を混ぜることはありません。直近の勝敗、課金傾向、その他の隠れた状態から、次の一戦で勝つべきか負けるべきかを決めることもしません。",
   "about.v3.quote": "マッチングは競技のためにある。プレイヤーを操作するためではない。",
-  "about.v3.p3": "勝敗はあなたと対戦相手のものであり、アルゴリズムが用意した体験曲線のものではありません。",
   "about.v4.name": "私たちは「人権キャラ」を売らない",
   "about.v4.p1": "キャラクターは強くても、個性的でも、遊び方を変える存在でもかまいません。",
   "about.v4.p2": "しかし、明らかに性能が突出した「必須キャラ」を意図的に作り、売り切った後で弱体化し、次の「人権キャラ」を繰り返し売ることはありません。",
@@ -679,7 +632,6 @@ const ja: Record<UIKey, string> = {
   "about.v4.p4": "キャラクターを選ぶ理由は、好きだから、理解できたから、面白そうだからであって、そのキャラクターがいなければ遊べないからではないことを願っています。",
   "about.v5.name": "残る価値のあるゲームを作る",
   "about.v5.p1": "利益は作品を存続させますが、利益が作品の存在理由ではありません。",
-  "about.v5.p2": "どうすればプレイヤーをより長く縛れるかを研究したいとは思いません。",
   "about.v5.p3": "次の一戦をもっと面白くする方法、好きになれるキャラクター、戻る価値のある世界を研究したいと考えています。",
   "about.v5.quote1": "プレイヤーに残ってもらう最良の方法は、縛りつけることではありません。",
   "about.v5.quote2": "ゲームそのものを、残る価値のあるものにすることです。",
@@ -762,7 +714,7 @@ const en: Record<UIKey, string> = {
   "footer.langLabel": "Language",
   "cookie.settings": "Cookie settings",
   "cookie.title": "Remember your display preferences",
-  "cookie.body": "Preference cookies remember your language across Hoshivel sites and your appearance settings on supported pages. We do not use them for analytics or tracking. Cookies needed for sign-in and security are always enabled.",
+  "cookie.body": "Preference cookies remember your language and appearance across Hoshivel sites. No analytics or tracking. Essential cookies are always on.",
   "cookie.essential": "Essential cookies only",
   "cookie.remember": "Remember preferences",
   "langPrompt.label": "Language suggestion",
@@ -777,25 +729,17 @@ const en: Record<UIKey, string> = {
 
   "home.hero.eyebrow": "Independent games & world-building",
   "home.hero.creed": "Only worlds worth playing",
-  "home.hero.lead":
-    "Hoshivel is building Shattered Realms — an original world that unfolds chapter by chapter and rewards returning to explore",
 
   "home.works.eyebrow": "Works",
   "home.works.title": "Start with one world, and get every inch of it right",
-  "home.works.lead":
-    "Shattered Realms is our first world: from its hex battlefields to every journey within it, each part should make players want to return",
 
   "home.services.eyebrow": "Service",
   "home.services.title": "So every game can focus on its world",
-  "home.services.lead":
-    "Hoshi ID connects our worlds with one account, leaving each game to focus on play",
 
   "home.chart.title": "THE HOSHIVEL CHART",
 
   "home.news.eyebrow": "News",
   "home.news.title": "Latest news",
-  "home.news.lead":
-    "Follow the development of Shattered Realms, stories from its world and the latest from Hoshivel",
 
   "home.join.title": "Work with us",
   "home.join.lead":
@@ -814,7 +758,7 @@ const en: Record<UIKey, string> = {
   "p.sr.status": "In development · playable in browser",
   "p.sr.short": "Position your cast on a hex board and explore an original world that unfolds chapter by chapter",
   "p.sr.desc":
-    "Shattered Realms (碎界) is a 2D turn-based strategy game on a hex grid, made by Hoshivel. Cross fragmented lands adrift in the void, position your cast on a hex board and use the terrain as an original world unfolds chapter by chapter. Click to play, no download required.",
+    "Shattered Realms (碎界) is a turn-based strategy game by Hoshivel. Cross fragmented lands adrift in the void and explore an original world that unfolds chapter by chapter.",
   "p.sr.f1": "Action points, elevation and fog of war make every move a choice",
   "p.sr.f2": "Combine character growth and hero skills into your own tactics",
 
@@ -824,8 +768,8 @@ const en: Record<UIKey, string> = {
   "p.id.status": "Live · Available in Shattered Realms",
   "p.id.short": "One account for every Hoshivel world",
   "p.id.desc":
-    "One Hoshi ID. Every Hoshivel world. Manage sign-in, account security and connected services in one place.",
-  "p.id.f1": "Register once, then sign in to every Hoshivel game",
+    "One Hoshi ID for every Hoshivel world",
+  "p.id.f1": "No passwords: sign in with a passkey or email",
   "p.id.f2": "Manage your profile, sign-in history and connected services in the account center",
 
   "about.eyebrow": "About",
@@ -845,7 +789,6 @@ const en: Record<UIKey, string> = {
   "about.v1.name": "Games should be games first",
   "about.v1.p1": "We make games because games themselves are worth making fun.",
   "about.v1.p2": "Revenue, daily active users, retention and playtime can measure a game, but they should not decide what it becomes.",
-  "about.v1.p3": "We do not design around making players log in more often, stay longer or pay more.",
   "about.v1.quote": "Don't design players. Design games.",
   "about.v2.name": "A game is not a second job",
   "about.v2.p1": "We do not rely on daily quests, check-ins, energy systems or fear of missing out to sustain activity, nor do we want progression caps deciding how long someone should play today.",
@@ -855,7 +798,6 @@ const en: Record<UIKey, string> = {
   "about.v3.p1": "When players choose matchmaking, they should expect to meet another player.",
   "about.v3.p2": "We will not quietly add bots to PVP to control win rates, frustration or retention. Nor will recent results, spending tendencies or other hidden states decide whether you should win or lose your next match.",
   "about.v3.quote": "Matchmaking serves competition, not the manipulation of players.",
-  "about.v3.p3": "The outcome should belong to you and your opponent, not to an experience curve arranged by an algorithm.",
   "about.v4.name": "We don't sell “must-pulls”",
   "about.v4.p1": "Characters can be powerful, distinctive and capable of changing how the game is played.",
   "about.v4.p2": "But we will not deliberately create an obviously overpowered must-pull, weaken it after the sale is made, then repeat the cycle with the next one.",
@@ -865,8 +807,7 @@ const en: Record<UIKey, string> = {
   "about.v4.p4": "We want you to choose a character because you like them, understand them or find them interesting—not because the game is unplayable without them.",
   "about.v5.name": "Make games worth staying for",
   "about.v5.p1": "Profit allows a work to exist, but profit is not the reason it exists.",
-  "about.v5.p2": "We do not want to study how to bind players to a game for longer.",
-  "about.v5.p3": "We would rather study how to make the next match more interesting, a character worth caring about and a world worth returning to.",
+  "about.v5.p3": "What we want to study is how to make the next match more interesting, a character worth caring about and a world worth returning to.",
   "about.v5.quote1": "The best way to keep players is not to hold them captive.",
   "about.v5.quote2": "It is to make a game worth staying for.",
   "about.values.closing": "From a Star-Sail to a Sea of Stars.",
