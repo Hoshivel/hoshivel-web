@@ -47,7 +47,6 @@ const latestNews = (await getNewsForLocale(locale)).slice(0, 3);
             )
           }
           <p class="hv-hero__creed hv-display" data-reveal>{t("home.hero.creed")}</p>
-          <p class="hv-lead hv-hero__lead" data-reveal>{t("home.hero.lead")}</p>
           <div class="hv-hero__cta" data-reveal>
             <a class="hv-btn hv-btn--primary" href={localizedPath(locale, "/works#shattered-realms")}>
               {t("cta.sr")}
@@ -76,7 +75,6 @@ const latestNews = (await getNewsForLocale(locale)).slice(0, 3);
             {t("home.works.eyebrow")}
           </p>
           <h2 data-reveal>{t("home.works.title")}</h2>
-          <p class="hv-lead" data-reveal>{t("home.works.lead")}</p>
         </div>
         <div class="hv-home-works">
           {WORKS.map((w) => <EntryCard locale={locale} entry={w} />)}
@@ -93,7 +91,6 @@ const latestNews = (await getNewsForLocale(locale)).slice(0, 3);
             {t("home.services.eyebrow")}
           </p>
           <h2 data-reveal>{t("home.services.title")}</h2>
-          <p class="hv-lead" data-reveal>{t("home.services.lead")}</p>
         </div>
         <div class="hv-home-works">
           {SERVICES.map((e) => <EntryCard locale={locale} entry={e} />)}
@@ -111,7 +108,6 @@ const latestNews = (await getNewsForLocale(locale)).slice(0, 3);
               {t("home.news.eyebrow")}
             </p>
             <h2 data-reveal>{t("home.news.title")}</h2>
-            <p class="hv-lead" data-reveal>{t("home.news.lead")}</p>
           </div>
           <a class="hv-more" href={localizedPath(locale, "/news")} data-reveal>
             {t("cta.allNews")}
@@ -193,25 +189,6 @@ const latestNews = (await getNewsForLocale(locale)).slice(0, 3);
     height: 1px;
     margin-bottom: var(--hv-space-4);
     background: var(--hv-line-gold);
-  }
-  /*
-    The lead's line breaks come from the `\n` in the dictionary (see
-    `home.hero.lead` in `i18n/ui.ts`): Han text may break between any two
-    characters, so leaving it to the browser cuts 《碎界 Shattered Realms》 in half.
-    `pre-line` only honors those explicit breaks; the lines still reflow normally,
-    so a narrow screen wraps further on its own.
-  */
-  .hv-hero__lead {
-    margin-top: var(--hv-space-6);
-    max-width: 46ch;
-    white-space: pre-line;
-    /*
-      On a narrow screen the first paragraph still wraps again, and without
-      balancing it drops a three-character orphan line such as 「略遊戲」.
-      On desktop all three paragraphs fit one line each and balance has nothing
-      to do -- it only acts when it is needed.
-    */
-    text-wrap: balance;
   }
   .hv-hero__cta {
     display: flex;
