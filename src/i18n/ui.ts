@@ -173,7 +173,7 @@ const zhHant = {
 
   // Home services (no chapter letter: its own section, marked by a ring)
   "home.services.eyebrow": "服務",
-  "home.services.title": "讓作品專注於世界本身",
+  "home.services.title": "讓每部作品，專注於世界本身",
 
   // Home star chart (the hero plate)
   "home.chart.title": "HOSHIVEL 星圖",
@@ -186,7 +186,7 @@ const zhHant = {
   "home.join.title": "與我們協作",
   // Do not enumerate disciplines: the open directions are adjusted in roles.config.ts, and the home page should not carry a second list that goes stale.
   "home.join.lead":
-    "我們以按件、短期專案或彈性兼職展開合作，也期待遇見願意一起把作品做完整、長期同行的夥伴",
+    "開放按件、短期與兼職協作，期待與願意把世界做完整的夥伴同行",
 
   // Works page
   "works.eyebrow": "作品",
@@ -216,8 +216,8 @@ const zhHant = {
   "p.id.status": "已上線 · 可用於《碎界》",
   "p.id.short": "一個帳號，連接所有 Hoshivel 世界",
   "p.id.desc":
-    "一個帳號，連接所有 Hoshivel 世界",
-  "p.id.f1": "不用密碼，以 passkey 或信箱登入",
+    "Hoshi ID 是 Hoshivel 的通用帳號服務。一個帳號即可免密碼往返《碎界》與後續作品，不必重複註冊。",
+  "p.id.f1": "免密碼，支援 passkey、信箱與第三方帳號登入",
   "p.id.f2": "在帳戶中心管理個人檔案、登入紀錄與已連結的服務",
 
   // About page
@@ -368,7 +368,7 @@ const zhCN: Record<UIKey, string> = {
   "home.works.title": "从第一个世界开始，把每一寸做好",
 
   "home.services.eyebrow": "服务",
-  "home.services.title": "让作品专注于世界本身",
+  "home.services.title": "让每部作品，专注于世界本身",
 
   "home.chart.title": "HOSHIVEL 星图",
 
@@ -377,7 +377,7 @@ const zhCN: Record<UIKey, string> = {
 
   "home.join.title": "与我们协作",
   "home.join.lead":
-    "我们以按件、短期项目或弹性兼职展开合作，也期待遇见愿意一起把作品做完整、长期同行的伙伴",
+    "开放按件、短期与兼职协作，期待与愿意把世界做完整的伙伴同行",
 
   "works.eyebrow": "作品",
   "works.title": "正在成形的世界",
@@ -401,8 +401,8 @@ const zhCN: Record<UIKey, string> = {
   "p.id.status": "已上线 · 可用于《碎界》",
   "p.id.short": "一个账号，连接所有 Hoshivel 世界",
   "p.id.desc":
-    "一个账号，连接所有 Hoshivel 世界",
-  "p.id.f1": "无需密码，用 passkey 或邮箱登录",
+    "Hoshi ID 是 Hoshivel 的通用账号服务。一个账号即可免密码往返《碎界》与后续作品，不必重复注册。",
+  "p.id.f1": "免密码，支持 passkey、邮箱与第三方账号登录",
   "p.id.f2": "在账户中心管理个人资料、登录记录与已连接服务",
 
   "about.eyebrow": "关于",
@@ -553,13 +553,13 @@ const ja: Record<UIKey, string> = {
   "policy.privacy": "プライバシーポリシー",
 
   "home.hero.eyebrow": "ゲームと世界観をつくるインディーチーム",
-  "home.hero.creed": "本当に遊ぶ価値のある世界だけを作る",
+  "home.hero.creed": "遊ぶ価値のある世界だけを",
 
   "home.works.eyebrow": "作品",
   "home.works.title": "最初の世界を、隅々まで丁寧に作る",
 
   "home.services.eyebrow": "サービス",
-  "home.services.title": "世界づくりに集中するために",
+  "home.services.title": "世界づくりに専念できる基盤",
 
   "home.chart.title": "HOSHIVEL 星図",
 
@@ -568,7 +568,7 @@ const ja: Record<UIKey, string> = {
 
   "home.join.title": "一緒に作る",
   "home.join.lead":
-    "案件単位や短期プロジェクト、柔軟なパートタイムなど、さまざまな形で一緒に制作できます。作品を完成させ、その先も長く歩める仲間との出会いも待っています。",
+    "案件単位・短期・パートタイムで協業でき、世界を丁寧に仕上げていく仲間を待っています",
 
   "works.eyebrow": "作品",
   "works.title": "形になりつつある世界",
@@ -583,7 +583,7 @@ const ja: Record<UIKey, string> = {
   "p.sr.status": "開発中 · ブラウザでプレイ可能",
   "p.sr.short": "ヘクスボードで仲間を動かし、章ごとに広がる架空世界を探索します",
   "p.sr.desc":
-    "『砕界』（Shattered Realms）は Hoshivel が手がけるターンベース・ストラテジーです。虚空に浮かぶ砕けた大地を舞台に、章ごとに広がる世界を探索します。",
+    "『砕界』（Shattered Realms）は Hoshivel が手がけるターン制ストラテジーです。虚空に浮かぶ砕けた大地を舞台に、章ごとに広がる世界を探索します。",
   "p.sr.f1": "行動ポイント、地形の高低、戦場の霧が一手ごとの判断を形づくります",
   "p.sr.f2": "キャラクターの成長とスキルを組み合わせ、自分の戦術をつくります",
 
@@ -593,8 +593,8 @@ const ja: Record<UIKey, string> = {
   "p.id.status": "公開中 · 『砕界』で利用可能",
   "p.id.short": "ひとつのアカウントで、すべての Hoshivel の世界へ",
   "p.id.desc":
-    "ひとつのアカウントで、すべての Hoshivel の世界へ",
-  "p.id.f1": "パスワード不要、パスキーかメールでログイン",
+    "Hoshi ID は Hoshivel の共通アカウントサービスです。ひとつのアカウントで『砕界』をはじめとする各世界をパスワード不要で行き来できます。",
+  "p.id.f1": "パスワード不要、パスキー・メール・外部アカウントでログイン",
   "p.id.f2": "プロフィール、ログイン履歴、連携済みサービスをアカウントセンターで管理できます",
 
   "about.eyebrow": "私たちについて",
@@ -734,7 +734,7 @@ const en: Record<UIKey, string> = {
   "home.works.title": "Start with one world, and get every inch of it right",
 
   "home.services.eyebrow": "Service",
-  "home.services.title": "So every game can focus on its world",
+  "home.services.title": "Built so every game can focus on its world",
 
   "home.chart.title": "THE HOSHIVEL CHART",
 
@@ -743,7 +743,7 @@ const en: Record<UIKey, string> = {
 
   "home.join.title": "Work with us",
   "home.join.lead":
-    "We collaborate per project, for short stretches or through flexible part-time work, and hope to meet people who want to finish great games and stay for the long road",
+    "Project-based, short-term or part-time—for collaborators who care about finishing worlds well",
 
   "works.eyebrow": "Works",
   "works.title": "A world taking shape",
@@ -768,8 +768,8 @@ const en: Record<UIKey, string> = {
   "p.id.status": "Live · Available in Shattered Realms",
   "p.id.short": "One account for every Hoshivel world",
   "p.id.desc":
-    "One Hoshi ID for every Hoshivel world",
-  "p.id.f1": "No passwords: sign in with a passkey or email",
+    "Hoshi ID is Hoshivel's universal account. Sign in once without passwords to move between Shattered Realms and future worlds.",
+  "p.id.f1": "No passwords: sign in with a passkey, email or third-party account",
   "p.id.f2": "Manage your profile, sign-in history and connected services in the account center",
 
   "about.eyebrow": "About",
