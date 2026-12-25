@@ -23,6 +23,10 @@ test("normalizes the locale vocabularies used by the four public surfaces", () =
   assert.equal(normalizeGlobalLanguage("zh-Hans"), "zh-CN");
   assert.equal(normalizeGlobalLanguage("ja"), "ja");
   assert.equal(normalizeGlobalLanguage("de"), null);
+  for (const key of ["constructor", "toString", "__proto__", "valueOf", "hasOwnProperty"]) {
+    assert.equal(normalizeGlobalLanguage(key), null);
+    assert.equal(globalLanguageForLocale(key), "zh-TW");
+  }
 });
 
 test("parses encoded cookie values without losing equals signs", () => {
@@ -68,6 +72,10 @@ test("detects whether a visitor already saved a language preference", () => {
   );
   assert.equal(
     hasSavedLanguagePreference(`hoshi_cookie_consent=${CONSENT_PREFERENCES}; hoshi_lang=fr`),
+    false,
+  );
+  assert.equal(
+    hasSavedLanguagePreference(`hoshi_cookie_consent=${CONSENT_PREFERENCES}; hoshi_lang=constructor`),
     false,
   );
 });
