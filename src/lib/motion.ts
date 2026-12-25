@@ -66,12 +66,50 @@ export function initScrollReveal(options: ScrollRevealOptions = {}): () => void 
       }
     },
     {
-      threshold: options.threshold ?? 0.15,
-      rootMargin: options.rootMargin ?? "0px 0px -10% 0px",
+      // Keep the bottom margin positive to offset the 18px downward translateY
+      // from [data-reveal] (tokens.css --hv-reveal-shift). A negative margin or
+      // high ratio threshold leaves in-viewport controls invisible on short
+      // viewports (e.g. 1080p at 150% DPI or iPhone SE Safari) until the user
+      // scrolls further down.
+      threshold: options.threshold ?? 0.01,
+      rootMargin: options.rootMargin ?? "0px 0px 24px 0px",
     },
   );
   for (const el of els) io.observe(el);
-  return () => io.disconnect();
+
+  // Hash navigation lands directly on a specific entry or section; reveal that
+  // section immediately so its primary action is never stuck waiting for a
+  // second scroll event.
+  const revealEl = (el: HTMLElement | null) => {
+    if (!el) return;
+    el.classList.add("is-visible", "is-visible-instant");
+    io.unobserve(el);
+  };
+  const revealHashTarget = () => {
+    const raw = window.location.hash.slice(1);
+    if (!raw) return;
+    let id = raw;
+    try {
+      id = decodeURIComponent(raw);
+    } catch {
+      // Malformed percent-encoding falls back to matching the literal hash.
+    }
+    const target = document.getElementById(id);
+    if (!target || target.tagName === "MAIN") return;
+    const scope = target.closest("section, article") ?? target;
+    if (scope.matches(selector)) revealEl(scope as HTMLElement);
+    revealEl(target.closest<HTMLElement>(selector));
+    for (const el of scope.querySelectorAll<HTMLElement>(selector)) {
+      revealEl(el);
+    }
+  };
+  revealHashTarget();
+  window.addEventListener("hashchange", revealHashTarget);
+
+  return () => {
+    window.removeEventListener("hashchange", revealHashTarget);
+    io.disconnect();
+  };
 }
 
 /**
