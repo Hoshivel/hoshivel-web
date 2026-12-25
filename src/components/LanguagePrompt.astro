@@ -46,15 +46,14 @@ const targets = Object.fromEntries(
 
 <style>
   .hv-lang-prompt {
-    position: fixed;
-    top: calc(66px + 0.85rem);
-    right: max(var(--hv-gutter), calc((100% - var(--hv-maxw)) / 2 + var(--hv-gutter)));
-    z-index: calc(var(--hv-z-header) - 10);
+    position: relative;
+    z-index: 2;
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     align-items: start;
     gap: 0.75rem 0.7rem;
     width: min(26rem, calc(100vw - 2 * var(--hv-gutter)));
+    margin: 0.85rem max(var(--hv-gutter), calc((100% - var(--hv-maxw)) / 2 + var(--hv-gutter))) 0 auto;
     padding: 0.95rem 1.05rem;
     border: 1px solid var(--hv-line-gold);
     border-radius: var(--hv-radius-lg);
@@ -154,9 +153,10 @@ const targets = Object.fromEntries(
 
   @media (max-width: 640px) {
     .hv-lang-prompt {
-      left: var(--hv-gutter);
-      right: var(--hv-gutter);
-      width: auto;
+      left: auto;
+      right: auto;
+      width: calc(100% - 2 * var(--hv-gutter));
+      margin: 0.75rem auto 0;
       padding: 0.85rem 0.9rem;
     }
     .hv-lang-prompt :global(.hv-lang-prompt__actions) {
