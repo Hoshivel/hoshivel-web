@@ -47,7 +47,7 @@ const targets = Object.fromEntries(
 <style>
   .hv-lang-prompt {
     position: relative;
-    z-index: 2;
+    z-index: var(--hv-z-content);
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     align-items: start;
@@ -70,6 +70,28 @@ const targets = Object.fromEntries(
   .hv-lang-prompt[hidden] {
     display: none;
   }
+  /*
+    Keep normal top-of-page landings in flow so the hero star chart on `/` is
+    never covered. Float only on hash/scrolled landings before unhiding to avoid
+    leaving the card scrolled above the viewport or shifting anchored sections.
+    Qualify with :not([hidden]) so .is-floating never overrides [hidden].
+  */
+  .hv-lang-prompt.is-floating:not([hidden]) {
+    position: fixed;
+    top: calc(var(--hv-lang-header-h, 67px) + 0.35rem);
+    right: max(var(--hv-gutter), calc((100% - var(--hv-maxw)) / 2 + var(--hv-gutter)));
+    z-index: calc(var(--hv-z-header) - 10);
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.6rem;
+    width: auto;
+    max-width: min(calc(var(--hv-maxw) - 2 * var(--hv-gutter)), calc(100% - 2 * var(--hv-gutter)));
+    margin: 0;
+    padding: 0.28rem 0.5rem 0.28rem 0.8rem;
+    font-size: 0.8125rem;
+    line-height: 1.3;
+  }
   .hv-lang-prompt:lang(ja) {
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans JP",
       "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
@@ -85,6 +107,11 @@ const targets = Object.fromEntries(
     margin-top: 0.15rem;
     color: var(--hv-gold);
   }
+  .hv-lang-prompt.is-floating :global(.hv-lang-prompt__icon) {
+    width: 15px;
+    height: 15px;
+    margin-top: 0;
+  }
   .hv-lang-prompt :global(.hv-lang-prompt__text) {
     margin: 0;
     color: var(--hv-starlight);
@@ -98,12 +125,20 @@ const targets = Object.fromEntries(
     align-items: center;
     gap: 0.5rem;
   }
+  .hv-lang-prompt.is-floating :global(.hv-lang-prompt__actions) {
+    grid-column: auto;
+    flex: none;
+    flex-wrap: nowrap;
+    margin-left: 0.12rem;
+    gap: 0.35rem;
+  }
   .hv-lang-prompt :global(.hv-lang-prompt__switch) {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     min-height: 2.15rem;
     padding: 0.38rem 0.95rem;
+    border: 1px solid transparent;
     border-radius: var(--hv-radius-sm);
     background: var(--hv-gold);
     color: #14171f;
@@ -139,11 +174,38 @@ const targets = Object.fromEntries(
     border-color: var(--hv-line-gold);
     background: rgba(176, 198, 240, 0.08);
   }
+  .hv-lang-prompt.is-floating :global(.hv-lang-prompt__switch),
+  .hv-lang-prompt.is-floating :global(.hv-lang-prompt__dismiss) {
+    min-height: 1.72rem;
+    padding: 0.16rem 0.68rem;
+    font-size: 0.78rem;
+  }
 
   @keyframes hv-lang-prompt-in {
     from {
       opacity: 0;
       transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* On tablet and mobile (<=980px), anchored sections start close to the sticky
+     header; docking above Cookie 設定 keeps the jumped-to heading and badge clear. */
+  @media (max-width: 980px) {
+    .hv-lang-prompt.is-floating:not([hidden]) {
+      top: auto;
+      bottom: calc(3.85rem + env(safe-area-inset-bottom));
+      animation-name: hv-lang-prompt-up;
+    }
+  }
+
+  @keyframes hv-lang-prompt-up {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
     }
     to {
       opacity: 1;
@@ -159,19 +221,57 @@ const targets = Object.fromEntries(
       margin: 0.75rem auto 0;
       padding: 0.85rem 0.9rem;
     }
+    .hv-lang-prompt.is-floating:not([hidden]) {
+      top: auto;
+      bottom: calc(3.85rem + env(safe-area-inset-bottom));
+      left: var(--hv-gutter);
+      right: var(--hv-gutter);
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: center;
+      gap: 0.34rem 0.5rem;
+      width: auto;
+      max-width: none;
+      margin: 0;
+      padding: 0.44rem 0.65rem;
+      font-size: 0.78rem;
+      line-height: 1.25;
+    }
     .hv-lang-prompt :global(.hv-lang-prompt__actions) {
       grid-column: 1 / -1;
       width: 100%;
+    }
+    .hv-lang-prompt.is-floating :global(.hv-lang-prompt__actions) {
+      grid-column: 1 / -1;
+      width: 100%;
+      margin-left: 0;
+      flex-wrap: wrap;
+      gap: 0.4rem;
     }
     .hv-lang-prompt :global(.hv-lang-prompt__switch),
     .hv-lang-prompt :global(.hv-lang-prompt__dismiss) {
       flex: 1 1 auto;
       min-height: 2.35rem;
     }
+    .hv-lang-prompt.is-floating :global(.hv-lang-prompt__switch),
+    .hv-lang-prompt.is-floating :global(.hv-lang-prompt__dismiss) {
+      flex: 1 1 auto;
+      min-height: 1.85rem;
+      padding: 0.18rem 0.65rem;
+      font-size: 0.76rem;
+    }
+  }
+
+  /* Match CookiePreferences.astro's <=520px compact offset (3.0rem height). */
+  @media (max-width: 520px) {
+    .hv-lang-prompt.is-floating:not([hidden]) {
+      bottom: calc(3.6rem + env(safe-area-inset-bottom));
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .hv-lang-prompt {
+    .hv-lang-prompt,
+    .hv-lang-prompt.is-floating:not([hidden]) {
       animation: none;
     }
   }
@@ -198,6 +298,28 @@ const targets = Object.fromEntries(
     dismissLabel: string;
   }
 
+  function hasScrolledHashTarget(): boolean {
+    if (location.hash.length <= 1) return false;
+    const raw = location.hash.slice(1);
+    let id = raw;
+    try {
+      id = decodeURIComponent(raw);
+    } catch {
+      id = raw;
+    }
+    if (!id || id === "main") return false;
+    const target = document.getElementById(id);
+    if (!target) return false;
+    return target.getBoundingClientRect().top + window.scrollY > 120;
+  }
+
+  function currentHeaderBottom(): number {
+    const header = document.querySelector<HTMLElement>(".hv-header");
+    if (!header) return 67;
+    const rect = header.getBoundingClientRect();
+    return rect.height > 0 ? Math.ceil(rect.height) : 67;
+  }
+
   const prompt = document.querySelector<HTMLElement>("[data-lang-prompt]");
   if (prompt) {
     const current = normalizeGlobalLanguage(prompt.dataset.current ?? null);
@@ -219,7 +341,10 @@ const targets = Object.fromEntries(
         })
       : null;
 
-    const entry = target && Object.hasOwn(targets, target) ? targets[target] : undefined;
+    const entry =
+      target && Object.prototype.hasOwnProperty.call(targets, target)
+        ? targets[target]
+        : undefined;
     if (target && entry) {
       const targetUrl = new URL(entry.href, location.href);
       const href = targetUrl.pathname + location.search + location.hash;
@@ -273,18 +398,52 @@ const targets = Object.fromEntries(
       dismissBtn.textContent = entry.dismissLabel;
 
       const hide = () => {
+        const hadFocus = prompt.contains(document.activeElement);
         dismissLanguagePrompt();
         prompt.hidden = true;
+        prompt.classList.remove("is-floating");
         prompt.replaceChildren();
+        if (hadFocus) {
+          const main = document.querySelector<HTMLElement>("main");
+          if (main) {
+            if (!main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
+            main.focus({ preventScroll: true });
+          }
+        }
       };
       dismissBtn.addEventListener("click", hide);
       prompt.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") hide();
+        if (event.key === "Escape") {
+          event.stopPropagation();
+          hide();
+        }
       });
+
+      // Decide floating placement before unhiding so deep-linked sections never shift.
+      const headerHeight = currentHeaderBottom();
+      prompt.style.setProperty("--hv-lang-header-h", `${headerHeight}px`);
+      const shouldFloat = window.scrollY > 40 || hasScrolledHashTarget();
+      if (shouldFloat) {
+        prompt.classList.add("is-floating");
+      }
 
       actions.append(switchLink, dismissBtn);
       prompt.replaceChildren(globe, text, actions);
       prompt.hidden = false;
+
+      // Fallback when the browser performs its initial scroll restoration or hash jump after script execution.
+      if (!shouldFloat) {
+        requestAnimationFrame(() => {
+          if (
+            !prompt.hidden &&
+            (hasScrolledHashTarget() || window.scrollY > 40) &&
+            prompt.getBoundingClientRect().bottom <= currentHeaderBottom()
+          ) {
+            prompt.style.setProperty("--hv-lang-header-h", `${currentHeaderBottom()}px`);
+            prompt.classList.add("is-floating");
+          }
+        });
+      }
     }
   }
 </script>
