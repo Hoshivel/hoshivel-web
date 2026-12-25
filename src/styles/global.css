@@ -356,6 +356,13 @@ html.hv-js [data-reveal].is-visible {
   opacity: 1;
   transform: none;
 }
+/* Used on hash navigation landings so the target section's action button is
+   readable on frame 0 instead of waiting through stagger delay and fade-in. */
+html.hv-js [data-reveal].is-visible-instant {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
 
 /* Site-wide reduced-motion baseline: turn off every decorative animation and show the final state directly */
 @media (prefers-reduced-motion: reduce) {

@@ -57,7 +57,13 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
                 </div>
               </div>
             )}
-            {entries.map((p) => (
+            {entries.map((p) => {
+              const showLatin =
+                t(p.latinKey).toLowerCase() !== t(p.nameKey).toLowerCase();
+              const visitLabel = t(
+                p.kind === "work" ? "cta.visitWork" : "cta.visitService",
+              );
+              return (
           <section
             id={p.id}
             class="hv-work"
@@ -83,15 +89,32 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
               <div>
                 <h2 id={`${p.id}-title`} class="hv-work__name hv-display">
                   {t(p.nameKey)}{" "}
-                  {t(p.latinKey).toLowerCase() !== t(p.nameKey).toLowerCase() && (
+                  {showLatin && (
                     <span class="hv-work__latin">{t(p.latinKey)}</span>
                   )}
                 </h2>
                 <p class="hv-work__kind">{t(p.kindKey)}</p>
               </div>
-              <span class="hv-badge hv-work__status" class:list={{ "hv-badge--live": p.live }}>
-                {t(p.statusKey)}
-              </span>
+              {p.url ? (
+                <a
+                  class="hv-badge hv-work__status hv-work__status--link"
+                  class:list={{ "hv-badge--live": p.live }}
+                  href={p.url}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <span>{t(p.statusKey)}</span>
+                  <span class="hv-work__status-arrow" aria-hidden="true">↗</span>
+                  <span class="hv-visually-hidden">
+                    {" — "}
+                    {visitLabel} {t("a11y.external")}
+                  </span>
+                </a>
+              ) : (
+                <span class="hv-badge hv-work__status" class:list={{ "hv-badge--live": p.live }}>
+                  {t(p.statusKey)}
+                </span>
+              )}
             </div>
 
             <p class="hv-work__desc" data-reveal>
@@ -126,14 +149,14 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
                   target="_blank"
                   rel="noopener"
                 >
-                  {t(p.kind === "work" ? "cta.visitWork" : "cta.visitService")}
-                  <span aria-hidden="true">↗</span>
-                  <span class="hv-visually-hidden">{t("a11y.external")}</span>
+                  {visitLabel}{"\u00a0"}<span aria-hidden="true">↗</span>
+                  <span class="hv-visually-hidden"> {t("a11y.external")}</span>
                 </a>
               </div>
             ) : null}
           </section>
-            ))}
+              );
+            })}
           </>
         ))
       }
@@ -143,9 +166,13 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
 
 <style>
   .hv-work {
-    padding-block: clamp(3.5rem, 7vw, 6rem);
-    /* Where an anchor lands, allowing for the sticky header */
-    scroll-margin-top: 90px;
+    /* Reserve 70px for the 67px sticky header so the PageHero rule tucks beneath
+       it instead of leaving a double divider, with slight slack for zoom.
+       Compact vertical padding keeps the entry header, description, highlights
+       and primary CTA inside short laptop viewports (e.g. 1080p at 150% DPI)
+       immediately after hash navigation. */
+    padding-block: clamp(2rem, 4.4vw, 3.5rem);
+    scroll-margin-top: 70px;
   }
   .hv-work + .hv-work {
     border-top: 1px solid var(--hv-line);
@@ -181,8 +208,8 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
 
   /* Heading group of the services section: a star-chart rule sets it apart from the section above */
   .hv-work-sep {
-    margin-top: clamp(2rem, 5vw, 3.5rem);
-    padding-top: clamp(3rem, 7vw, 5rem);
+    margin-top: clamp(1.5rem, 4vw, 2.5rem);
+    padding-top: clamp(2.25rem, 5vw, 3.75rem);
     border-top: 1px solid var(--hv-line);
   }
   .hv-work__name {
@@ -212,9 +239,27 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
     margin-left: auto;
     flex-shrink: 0;
   }
+  .hv-work__status--link {
+    transition:
+      border-color var(--hv-dur-fast) var(--hv-ease-out),
+      color var(--hv-dur-fast) var(--hv-ease-out);
+  }
+  .hv-work__status--link:hover,
+  .hv-work__status--link:focus-visible {
+    border-color: var(--hv-line-gold);
+    color: var(--hv-gold);
+  }
+  .hv-work__status-arrow {
+    color: var(--hv-gold);
+    transition: transform var(--hv-dur-fast) var(--hv-ease-out);
+  }
+  .hv-work__status--link:hover .hv-work__status-arrow,
+  .hv-work__status--link:focus-visible .hv-work__status-arrow {
+    transform: translate(1px, -1px);
+  }
 
   .hv-work__desc {
-    margin-top: var(--hv-space-6);
+    margin-top: var(--hv-space-4);
     max-width: 62ch;
     color: var(--hv-text-soft);
     font-size: var(--hv-text-base);
@@ -224,14 +269,14 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
   .hv-work__features {
     list-style: none;
     padding: 0;
-    margin-top: var(--hv-space-8);
+    margin-top: var(--hv-space-6);
     max-width: 720px;
   }
   .hv-work__feature {
     display: flex;
     gap: var(--hv-space-6);
     align-items: baseline;
-    padding-block: var(--hv-space-4);
+    padding-block: var(--hv-space-3);
     border-top: 1px solid var(--hv-line);
     color: var(--hv-text);
     font-size: var(--hv-text-sm);
@@ -260,10 +305,27 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
     flex-wrap: wrap;
     align-items: center;
     gap: var(--hv-space-6);
-    margin-top: var(--hv-space-8);
+    margin-top: var(--hv-space-6);
+  }
+  /* Inline block keeps the trailing arrow attached to the final word when long
+     localized labels (e.g. Japanese) wrap on narrow phone viewports instead of
+     floating vertically centered at the far right edge. */
+  .hv-work__foot .hv-btn {
+    display: inline-block;
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.35;
+    text-align: center;
+    text-wrap: balance;
   }
 
   @media (max-width: 860px) {
+    .hv-work {
+      padding-block: clamp(1.5rem, 4vw, 2.25rem);
+    }
+    .hv-work__head {
+      gap: 0.85rem 1rem;
+    }
     .hv-work__mark {
       flex-direction: row;
       gap: 0.6rem;
@@ -271,6 +333,62 @@ const sections: { entries: CatalogEntry[]; head: null | { eyebrow: string; title
     }
     .hv-work__status {
       margin-left: 0;
+    }
+    .hv-work__desc {
+      margin-top: var(--hv-space-3);
+      line-height: 1.65;
+    }
+    .hv-work__features {
+      margin-top: var(--hv-space-4);
+    }
+    .hv-work__feature {
+      gap: var(--hv-space-4);
+      padding-block: 0.6rem;
+      line-height: 1.6;
+    }
+    .hv-work__foot {
+      margin-top: var(--hv-space-4);
+    }
+  }
+
+  /* Tighter rhythm on small phones (e.g. iPhone SE 375x554) so the primary CTA
+     clears both the bottom fold and the fixed Cookie settings button. */
+  @media (max-width: 520px) and (max-height: 640px) {
+    .hv-work {
+      padding-top: 1.1rem;
+    }
+    .hv-work__head {
+      gap: 0.5rem 0.75rem;
+    }
+    .hv-work__name {
+      font-size: clamp(1.45rem, 6vw, 1.75rem);
+    }
+    .hv-work__desc {
+      margin-top: 0.6rem;
+      font-size: var(--hv-text-sm);
+      line-height: 1.55;
+    }
+    .hv-work__features {
+      margin-top: 0.75rem;
+    }
+    .hv-work__feature {
+      padding-block: 0.45rem;
+      font-size: var(--hv-text-xs);
+      line-height: 1.5;
+    }
+    .hv-work__foot {
+      margin-top: 0.8rem;
+    }
+    .hv-work__foot .hv-btn {
+      padding: 0.62rem 1rem;
+      font-size: var(--hv-text-xs);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hv-work__status--link:hover .hv-work__status-arrow,
+    .hv-work__status--link:focus-visible .hv-work__status-arrow {
+      transform: none;
     }
   }
 </style>
