@@ -20,13 +20,13 @@ import {
 
 test("normalizes the locale vocabularies used by the four public surfaces", () => {
   assert.equal(globalLanguageForLocale("zh-Hant"), "zh-TW");
-  assert.equal(globalLanguageForLocale("__proto__"), "zh-TW");
-  assert.equal(globalLanguageForLocale("constructor"), "zh-TW");
   assert.equal(normalizeGlobalLanguage("zh-Hans"), "zh-CN");
-  assert.equal(normalizeGlobalLanguage("__proto__"), null);
-  assert.equal(normalizeGlobalLanguage("constructor"), null);
   assert.equal(normalizeGlobalLanguage("ja"), "ja");
   assert.equal(normalizeGlobalLanguage("de"), null);
+  for (const key of ["constructor", "toString", "__proto__", "valueOf", "hasOwnProperty"]) {
+    assert.equal(normalizeGlobalLanguage(key), null);
+    assert.equal(globalLanguageForLocale(key), "zh-TW");
+  }
 });
 
 test("parses encoded cookie values without losing equals signs", () => {
@@ -80,6 +80,10 @@ test("detects whether a visitor already saved a language preference", () => {
   );
   assert.equal(
     hasSavedLanguagePreference(`hoshi_cookie_consent=${CONSENT_PREFERENCES}; hoshi_lang=fr`),
+    false,
+  );
+  assert.equal(
+    hasSavedLanguagePreference(`hoshi_cookie_consent=${CONSENT_PREFERENCES}; hoshi_lang=constructor`),
     false,
   );
 });
