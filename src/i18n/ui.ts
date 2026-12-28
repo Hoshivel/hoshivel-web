@@ -12,9 +12,11 @@
 
   -- Copy rules (site-wide; read before editing any string) ------------------
   - **A period depends on the sentence count**: one sentence takes none, two or
-    more take them. Headings, labels and buttons never take one. The official
-    English tagline keeps the period from the finalized brand copy, and is the
-    only exception.
+    more take them. Headings, labels and buttons never take one. Two deliberate
+    exceptions apply: the official English tagline keeps the period from the
+    finalized brand copy, and in the numbered multi-paragraph essays
+    (about.v1..v5) every paragraph and pull-quote block carries a terminal
+    period.
     A hard line break (`\n`) does not affect the count: a sentence set over
     three lines is still one sentence, so it takes none.
     Semicolons, colons and dashes do not end a sentence. `astro check` cannot
@@ -198,9 +200,9 @@ const zhHant = {
   // Work: Shattered Realms
   "p.sr.name": "碎界",
   "p.sr.latin": "Shattered Realms",
-  "p.sr.kind": "架空世界觀 · 2D 回合制策略遊戲",
+  "p.sr.kind": "架空世界觀 · 回合制策略遊戲",
   "p.sr.status": "開發中 · 瀏覽器可玩",
-  "p.sr.short": "在六角棋盤上調度角色，探索隨篇章展開的架空世界",
+  "p.sr.short": "調度手牌與角色走位，改寫地形並探索隨篇章展開的架空世界",
   // The first sentence deliberately brings all three names together (碎界 /
   // Shattered Realms / Hoshivel): it sits directly above the link out to
   // sr.hoshivel.com and is this site's fullest statement about that work.
@@ -223,46 +225,52 @@ const zhHant = {
   // About page
   "about.eyebrow": "關於",
   "about.title": "關於 Hoshivel",
-  "about.lead": "我們相信，值得長久存在的世界，需要時間、專注與清楚的選擇",
+  "about.lead":
+    "打開就是改寫戰場的真對決，關掉沒有催你打卡的紅點與體力條——我們不搞留人套路，只做真正有意思的玩法與長久生長的世界",
   "about.who.title": "我們是誰",
   "about.who.body1":
-    "Hoshivel（星帆）是一支獨立遊戲與世界創作團隊。我們從《碎界 Shattered Realms》開始，也用 Hoshi ID 讓玩家以一個帳號往返旗下世界。",
+    "Hoshivel（星帆）是一支專注原創玩法與世界構建的獨立遊戲團隊。我們從回合制策略遊戲《碎界 Shattered Realms》出發——在這裡，一發火矢能把林草燒成焦土，一道冰霜能讓河面結冰成路，就地築牆能截斷退路，手牌調度與走位在每一回合即時改寫戰場。",
   "about.who.body2":
-    "我們關心的是世界是否值得探索、玩法是否經得起反覆遊玩，以及多年後回來時，作品是否依然成立",
+    "我們唾棄靠來回重刷同一道關卡、反覆農素材來拖長時數的做法，只把心力花在真正有意思的玩法上。單局戰術較量之外，還有角色成長、單人闖關，以及隨篇章持續推進的長線劇情；未來這片星空也會不斷長出更多新玩法與新世界，讓你用一個 Hoshi ID 帳號就能免密碼自在往返。",
 
   "about.now.title": "現在正在做的事",
   "about.now.body":
-    "目前我們正集中完成《碎界》的章節、玩法與美術，並持續改善 Hoshi ID 與相關服務",
-  "about.values.title": "我們相信",
-  "about.v1.name": "遊戲首先應該是遊戲",
-  "about.v1.p1": "我們做遊戲，是因為遊戲本身值得被做得有趣。",
-  "about.v1.p2": "營收、每日活躍人數、留存率與遊玩時間可以衡量一款遊戲，卻不應決定它要成為什麼。",
-  "about.v1.quote": "不要設計玩家。設計遊戲。",
+    "《碎界 Shattered Realms》目前已開放瀏覽器免下載直接遊玩。我們正持續推進主線新篇章、戰場地形機制、角色成長與更多新玩法模式，同時完善 Hoshi ID 跨站體驗。",
+  "about.values.title": "我們怎麼做遊戲",
+  "about.v1.name": "把套路拿掉，做一款真正的遊戲",
+  "about.v1.p1":
+    "滑開手機，你大概早就看膩了這條流水線：先用像情趣內衣一樣的擦邊立繪或貨不對版的假小遊戲把人騙進來，進場後再靠本質就是賭博的抽卡池刺激多巴胺、推「人權角」逼你買單。最後還得用滿屏紅點、彈窗逼課的限時倒數與「一天不登就血虧」的損失厭惡心理把你鎖在裡面，每天像坐牢一樣重刷同一關農素材。",
+  "about.v1.p2":
+    "這些算計人的套路，我們一樣都不做。身為玩家，我們自己也早就受夠了這些披著遊戲外皮的收割機器——所以我們決定按照自己期望的方式做遊戲，把心思全放回作品本身，做一款理想中的遊戲，做一款不欺騙、不綁架玩家的真正遊戲。",
+  "about.v1.quote": "它未必會是一部成功的商業作品，但一定會是一款真正好玩的遊戲。",
   "about.v2.name": "遊戲不是第二份工作",
-  "about.v2.p1": "我們不靠每日任務、簽到、體力與錯過焦慮維持活躍，也不希望進度上限替玩家決定今天該玩多久。",
-  "about.v2.p2": "你可以幾天不登入，也可以在真正有時間、有興致的時候一直玩下去。",
-  "about.v2.p3": "遊戲應該讓人因為想玩而打開，而不是因為義務而登入。",
-  "about.v3.name": "PVP 就應該是 PVP",
-  "about.v3.p1": "玩家選擇配對，期待遇見的就應該是另一個玩家。",
-  "about.v3.p2": "我們不會為了控制勝率、挫敗感或留存率，在 PVP 中悄悄加入 AI 對手；也不會根據近期勝負、付費傾向或其他隱藏狀態，安排你下一場應該贏還是輸。",
-  "about.v3.quote": "配對服務於競技，而不是服務於操控玩家。",
-  "about.v4.name": "我們不賣「人權」",
-  "about.v4.p1": "角色可以強，可以有特色，也可以改變玩法。",
-  "about.v4.p2": "但我們不會刻意推出強度明顯超標的「必抽角色」，等完成銷售後再削弱，然後重複出售下一個「人權」。",
-  "about.v4.p3": "平衡會調整，設計也可能犯錯。",
-  "about.v4.quote_prefix": "但",
-  "about.v4.quote": "「不抽就落後」不會成為我們的商業模式。",
-  "about.v4.p4": "我們希望你選擇一個角色，是因為喜歡它、理解它，或者覺得它有趣，而不是因為沒有它就不能玩。",
-  "about.v5.name": "做值得留下的遊戲",
-  "about.v5.p1": "獲利讓作品得以存在，但獲利不是作品存在的理由。",
-  "about.v5.p3": "我們想研究的是，如何讓下一局更有趣，讓一個角色值得喜歡，讓一個世界值得回來。",
-  "about.v5.quote1": "因為留下玩家最好的方式，不是把玩家綁住。",
-  "about.v5.quote2": "而是讓遊戲值得留下。",
+  "about.v2.p1":
+    "白天已經夠忙了，打開遊戲不該像打卡上第二份班。我們直接拿掉每日任務、連續簽到、體力上限與過期作廢的懲罰，不拿「今天沒登入就虧了」綁架你的生活節奏。",
+  "about.v2.p2":
+    "在這裡，你想玩多久就玩多久，玩多久都有意思——有整晚空閒，可以一口氣推進故事篇章、深入闖關、鑽研不同陣容的地形連攜；忙起來幾天甚至幾週不開，回來也不會發現自己掉隊。登入後的單人劇情與單人對局更能隨時暫停，打到一半臨時有事直接關掉網頁也無妨，七天內回來，就能從停下的那一手接著玩。",
+  "about.v2.quote": "忙完正事再回來，手裡的牌還在，棋盤上的火與冰也停在離開那刻等你破局。",
+  "about.v3.name": "PVP 不塞官方假 AI，不暗箱操控勝率",
+  "about.v3.p1":
+    "想打電腦，我們有標示清楚的故事模式與不同難度的 AI 試煉。但很多競技遊戲嘴上談公平，背地裡卻把 PVP 配對當成操弄情緒的劇本——看你連勝打得太順就刻意排硬仗壓勝率，怕你連敗退坑又偷偷塞個披著假玩家名字的官方 AI 放水輸給你，演一場假勝利哄你留下。",
+  "about.v3.p2":
+    "這種把玩家當猴耍的操作，我們官方不做。我們不會為了湊人數或墊勝率，主動往 PVP 配對裡偷塞假 AI 陪打；也不會在後臺搞暗箱控勝率——不在你連勝後刻意排硬仗制裁，更不在你連敗後塞一場假勝場挽留。",
+  "about.v3.quote": "官方不塞假人陪演，系統不暗箱控局——PVP 的牌桌，本來就該乾乾淨淨。",
+  "about.v4.name": "新角色帶來新解法，不賣「人權角」",
+  "about.v4.p1":
+    "玩家最心寒的瞬間，莫過於辛苦摸透、真心喜歡的角色一夕淪為時代眼淚——只因官方為了衝高盈利，刻意推出一張沒有就玩不下去的「人權角」或「神角」。等大家抽完買單一波，再動刀削弱或做球針對，轉頭換下一張新神角繼續賣。",
+  "about.v4.quote": "每個新角色都該帶來新的打法與地形解法，而不是把舊角色數值踩進土裡。",
+  "about.v4.p2":
+    "我們不會為了短期盈利去毀掉策略樂趣。數值平衡會持續微調，但讓你帶一位角色上場的理由，永遠該是喜歡他的故事、用起他的控場機制很順手，或是想試試冰封、焦土與毒藤的新搭配——而不是因為沒這張卡就寸步難行。",
+  "about.v5.name": "盈利是為了把世界做深，不能反過來綁架玩法",
+  "about.v5.p1":
+    "我們坦白談盈利：團隊需要合理的盈利才能活下去，也才有底氣把作品長久做下去。但盈利是為了支撐我們把遊戲做深做好，不能反過來綁架玩法設計，更不會先在體驗裡故意設卡製造痛苦，再反手向你兜售解藥。",
+  "about.v5.p2":
+    "拿掉無意義的重複消耗後，我們把心力全放在真正讓你期待的內容上：更有變化的戰場機制、有實感的角色成長、一章接一章展開的長線劇情與闖關探索，以及在 Hoshi ID 串聯下持續擴展的更多新玩法與新世界。",
+  "about.v5.quote": "每次打開，都有沒試過的新解法在棋盤上等你；每次回來，都有下一段新故事與新玩法在往前生長。",
   "about.values.closing": "始於星帆，盛於繁星",
   "about.contact.title": "聯絡我們",
-  "about.contact.body":
-    "合作、媒體或其他事宜，歡迎寄信聯絡我們",
-  "about.contact.social": "或在這些地方找到我們",
+  "about.contact.body": "合作洽談、媒體聯繫，或想聊聊我們的作品，都歡迎寄信給我們",
+  "about.contact.social": "或在這些地方看最新實機畫面與開發進展",
 
   // Join
   "join.eyebrow": "合作",
@@ -387,9 +395,9 @@ const zhCN: Record<UIKey, string> = {
 
   "p.sr.name": "碎界",
   "p.sr.latin": "Shattered Realms",
-  "p.sr.kind": "架空世界观 · 2D 回合制策略游戏",
+  "p.sr.kind": "架空世界观 · 回合制策略游戏",
   "p.sr.status": "开发中 · 浏览器可玩",
-  "p.sr.short": "在六角棋盘上调度角色，探索随篇章展开的架空世界",
+  "p.sr.short": "调度手牌与角色走位，改写地形并探索随篇章展开的架空世界",
   "p.sr.desc":
     "《碎界》（Shattered Realms）是 Hoshivel 旗下的回合制策略游戏。踏上漂浮于虚空的碎片大地，探索随篇章展开的架空世界。",
   "p.sr.f1": "行动点、地形高低与战争迷雾，构成每一步选择",
@@ -407,45 +415,52 @@ const zhCN: Record<UIKey, string> = {
 
   "about.eyebrow": "关于",
   "about.title": "关于 Hoshivel",
-  "about.lead": "我们相信，值得长久存在的世界，需要时间、专注与清楚的选择",
+  "about.lead":
+    "打开就是改写战场的真对决，关掉没有催你打卡的红点与体力条——我们不搞留人套路，只做真正有意思的玩法与长久生长的世界",
   "about.who.title": "我们是谁",
   "about.who.body1":
-    "Hoshivel（星帆）是一支独立游戏与世界创作团队。我们从《碎界 Shattered Realms》开始，也用 Hoshi ID 让玩家以一个账号往返旗下世界。",
+    "Hoshivel（星帆）是一支专注原创玩法与世界构建的独立游戏团队。我们从回合制策略游戏《碎界 Shattered Realms》出发——在这里，一发火矢能把林草烧成焦土，一道冰霜能让河面结冰成路，就地筑墙能截断退路，手牌调度与走位在每一回合即时改写战场。",
   "about.who.body2":
-    "我们关心的是世界是否值得探索、玩法是否经得起反复游玩，以及多年后回来时，作品是否依然成立",
+    "我们唾弃靠来回重刷同一道关卡、反复刷材料来拉长游戏时间的做法，只把心力花在真正有意思的玩法上。单局战术较量之外，还有角色成长、单人闯关，以及随篇章持续推进的长线剧情；未来这片星空也会不断长出更多新玩法与新世界，让你用一个 Hoshi ID 账号就能免密码自在往返。",
 
   "about.now.title": "现在正在做的事",
   "about.now.body":
-    "目前我们正集中完成《碎界》的章节、玩法与美术，并持续改善 Hoshi ID 与相关服务",
-  "about.values.title": "我们相信",
-  "about.v1.name": "游戏首先应当是游戏",
-  "about.v1.p1": "我们做游戏，是因为游戏本身值得被做得有趣。",
-  "about.v1.p2": "营收、日活、留存与游玩时长可以衡量一款游戏，却不应决定它要成为什么。",
-  "about.v1.quote": "不要设计玩家。设计游戏。",
+    "《碎界 Shattered Realms》目前已开放浏览器免下载直接游玩。我们正持续推进主线新篇章、战场地形机制、角色成长与更多新玩法模式，同时完善 Hoshi ID 跨站体验。",
+  "about.values.title": "我们怎么做游戏",
+  "about.v1.name": "把套路拿掉，做一款真正的游戏",
+  "about.v1.p1":
+    "划开手机，你大概早就看腻了这条流水线：先用像情趣内衣一样的擦边立绘或货不对版的假小游戏把人骗进来，进场后再靠本质就是赌博的抽卡池刺激多巴胺、推「人权卡」逼你买单。最后还得用满屏红点、弹窗逼氪的限时倒计时与「一天不登就血亏」的损失厌恶心理把你锁在里面，每天像坐牢一样重刷同一关攒材料。",
+  "about.v1.p2":
+    "这些算计人的套路，我们一样都不做。身为玩家，我们自己也早就受够了这些披着游戏外皮的收割机器——所以我们决定按照自己期望的方式做游戏，把心思全放回作品本身，做一款理想中的游戏，做一款不欺骗、不绑架玩家的真正游戏。",
+  "about.v1.quote": "它未必会是一部成功的商业作品，但一定会是一款真正好玩的游戏。",
   "about.v2.name": "游戏不是第二份工作",
-  "about.v2.p1": "我们不靠每日任务、签到、体力与错过焦虑维持活跃，也不希望进度上限替玩家决定今天该玩多久。",
-  "about.v2.p2": "你可以几天不登录，也可以在真正有时间、有兴致的时候一直玩下去。",
-  "about.v2.p3": "游戏应该让人因为想玩而打开，而不是因为义务而登录。",
-  "about.v3.name": "PVP 就应该是 PVP",
-  "about.v3.p1": "玩家选择匹配，期待遇见的就应该是另一个玩家。",
-  "about.v3.p2": "我们不会为了控制胜率、挫败感或留存，在 PVP 中悄悄加入人机；也不会根据近期胜负、付费倾向或其他隐藏状态，安排你下一场应该赢还是输。",
-  "about.v3.quote": "匹配服务于竞技，而不是服务于操控玩家。",
-  "about.v4.name": "我们不卖「人权」",
-  "about.v4.p1": "角色可以强，可以有特色，也可以改变玩法。",
-  "about.v4.p2": "但我们不会刻意制造明显超模的「必抽角色」，等完成销售后再削弱，然后重复出售下一个「人权」。",
-  "about.v4.p3": "平衡会调整，设计也可能犯错。",
-  "about.v4.quote_prefix": "但",
-  "about.v4.quote": "「不抽就落后」不会成为我们的商业模式。",
-  "about.v4.p4": "我们希望你选择一个角色，是因为喜欢它、理解它，或者觉得它有趣，而不是因为没有它就不能玩。",
-  "about.v5.name": "做值得留下的游戏",
-  "about.v5.p1": "盈利让作品得以存在，但盈利不是作品存在的理由。",
-  "about.v5.p3": "我们想研究的是，怎样让下一局更有趣，让一个角色值得喜欢，让一个世界值得回来。",
-  "about.v5.quote1": "因为留下玩家最好的方式，不是把玩家绑住。",
-  "about.v5.quote2": "而是让游戏值得留下。",
+  "about.v2.p1":
+    "白天已经够忙了，打开游戏不该像打卡上第二份班。我们直接拿掉每日任务、连续签到、体力上限与过期作废的惩罚，不拿「今天没登录就亏了」绑架你的生活节奏。",
+  "about.v2.p2":
+    "在这里，你想玩多久就玩多久，玩多久都有意思——有整晚空闲，可以一口气推进故事篇章、深入闯关、钻研不同阵容的地形连携；忙起来几天甚至几周不开，回来也不会发现自己掉队。登录后的单人剧情与单人对局更能随时暂停，打到一半临时有事直接关掉网页也无妨，七天内回来，就能从停下的那一手接着玩。",
+  "about.v2.quote": "忙完正事再回来，手里的牌还在，棋盘上的火与冰也停在离开那刻等你破局。",
+  "about.v3.name": "PVP 不塞官方假人机，不暗箱操控胜率",
+  "about.v3.p1":
+    "想打人机，我们有标示清楚的故事模式与不同难度的 AI 试炼。但很多竞技游戏嘴上谈公平，背地里却把 PVP 匹配当成操控情绪的剧本——看你连胜打得太顺就刻意排硬仗压胜率，怕你连败退坑又偷偷塞个披着玩家名字的官方假人机放水输给你，演一场假胜利哄你留下。",
+  "about.v3.p2":
+    "这种把玩家当猴耍的操作，我们官方不做。我们不会为了凑人数或垫胜率，主动往 PVP 匹配里偷塞假人机陪打；也不会在后台搞暗箱控胜率——不在你连胜后刻意排硬仗制裁，更不在你连败后塞一场假胜场挽留。",
+  "about.v3.quote": "官方不塞假人陪演，系统不暗箱控局——PVP 的牌桌，本来就该干干净净。",
+  "about.v4.name": "新角色带来新解法，不卖「人权卡」",
+  "about.v4.p1":
+    "玩家最心寒的瞬间，莫过于辛苦摸透、真心喜欢的角色一夜之间沦为时代眼泪——只因官方为了冲高盈利，刻意推出一张没有就玩不下去的「人权卡」或超模强卡。等大家抽完买单一波，再动刀削弱或专门做环境针对，转头换下一张新强卡继续卖。",
+  "about.v4.quote": "每个新角色都该带来新的打法与地形解法，而不是把旧角色数值踩进土里。",
+  "about.v4.p2":
+    "我们不会为了短期盈利去毁掉策略乐趣。数值平衡会持续微调，但让你带一位角色上场的理由，永远该是喜欢他的故事、用起他的控场机制很顺手，或是想试试冰封、焦土与毒藤的新搭配——而不是因为没这张卡就寸步难行。",
+  "about.v5.name": "盈利是为了把世界做深，不能反过来绑架玩法",
+  "about.v5.p1":
+    "我们坦白谈盈利：团队需要合理的盈利才能活下去，也才有底气把作品长久做下去。但盈利是为了支撑我们把游戏做深做好，不能反过来绑架玩法设计，更不会先在体验里故意设卡制造痛苦，再反手向你兜售解药。",
+  "about.v5.p2":
+    "拿掉无意义的重复消耗后，我们把心力全放在真正让你期待的内容上：更有变化的战场机制、有实感的角色成长、一章接一章展开的长线剧情与闯关探索，以及在 Hoshi ID 串联下持续扩展的更多新玩法与新世界。",
+  "about.v5.quote": "每次打开，都有没试过的新解法在棋盘上等你；每次回来，都有下一段新故事与新玩法在往前生长。",
   "about.values.closing": "始于星帆，盛于繁星",
   "about.contact.title": "联系我们",
-  "about.contact.body": "合作、媒体或其他事宜，欢迎发送邮件与我们联系",
-  "about.contact.social": "或在这些地方找到我们",
+  "about.contact.body": "合作洽谈、媒体联系，或想聊聊我们的作品，都欢迎发邮件给我们",
+  "about.contact.social": "或在这些地方看最新实机画面与开发进展",
 
   "join.eyebrow": "合作",
   "join.title": "与我们合作",
@@ -579,9 +594,9 @@ const ja: Record<UIKey, string> = {
 
   "p.sr.name": "砕界",
   "p.sr.latin": "Shattered Realms",
-  "p.sr.kind": "架空世界 · 2D ターン制ストラテジー",
+  "p.sr.kind": "架空世界 · ターン制ストラテジー",
   "p.sr.status": "開発中 · ブラウザでプレイ可能",
-  "p.sr.short": "ヘクスボードで仲間を動かし、章ごとに広がる架空世界を探索します",
+  "p.sr.short": "手札と立ち回りで地形を書き換え、章ごとに広がる架空世界を探索します",
   "p.sr.desc":
     "『砕界』（Shattered Realms）は Hoshivel が手がけるターン制ストラテジーです。虚空に浮かぶ砕けた大地を舞台に、章ごとに広がる世界を探索します。",
   "p.sr.f1": "行動ポイント、地形の高低、戦場の霧が一手ごとの判断を形づくります",
@@ -600,46 +615,57 @@ const ja: Record<UIKey, string> = {
   "about.eyebrow": "私たちについて",
   "about.title": "Hoshivel について",
   "about.lead":
-    "長く残る世界には、時間と集中、そして明確な選択が必要だと考えています",
+    "開けば戦場を書き換える真剣勝負、閉じれば日課を急かす赤バッジもスタミナもない——引き留めの仕掛けに頼らず、本当に面白い遊びと長く育つ世界だけを作ります",
   "about.who.title": "私たちは何者か",
   "about.who.body1":
-    "Hoshivel は、ゲームと世界観をつくるインディーチームです。『砕界 Shattered Realms』から始め、Hoshi ID でひとつのアカウントから各世界へ行き来できるようにしています。",
+    "Hoshivel は、独自の遊びと世界観をつくるインディーゲームチームです。私たちが最初に手がけるターン制ストラテジー『砕界 Shattered Realms』では、一本の火矢が森や草地を焦土に変え、氷霜が河を凍らせて道を拓き、築いた壁が退路を断ち、手札と立ち回りが毎ターン戦場を塗り替えます。",
   "about.who.body2":
-    "世界を探索する価値があるか、何度遊んでも面白いか、そして何年後に戻っても作品として成り立つかを大切にしています",
+    "同じステージを何度も周回させてプレイ時間を水増しするような作りを、私たちは嫌います。一局ごとの頭脳戦だけでなく、キャラクターの成長、シングルプレイの攻略、章を追って広がる長編物語を軸に据え、今後はさらなる新モードや新しい世界も Hoshi ID の共通アカウントひとつでパスワードなしに行き来できるよう広げていきます。",
 
   "about.now.title": "いま取り組んでいること",
   "about.now.body":
-    "現在は『砕界』の章、ゲーム性、アートを形にしながら、Hoshi ID と関連サービスを改善しています",
-  "about.values.title": "私たちが信じていること",
-  "about.v1.name": "ゲームは、まずゲームであるべき",
-  "about.v1.p1": "私たちがゲームを作るのは、ゲームそのものが面白く作られる価値を持つからです。",
-  "about.v1.p2": "売上、DAU、継続率、プレイ時間はゲームを測ることはできても、そのゲームが何になるべきかを決めるものではありません。",
-  "about.v1.quote": "プレイヤーを設計しない。ゲームを設計する。",
+    "『砕界 Shattered Realms』は現在、ダウンロード不要でブラウザから直接プレイできます。本編の新章や地形ギミック、キャラクター成長、新たな遊び方を広げるとともに、Hoshi ID の体験も磨き続けています。",
+  "about.values.title": "私たちのゲームづくり",
+  "about.v1.name": "仕掛けを捨てて、本物のゲームを作る",
+  "about.v1.p1":
+    "スマホを開けば、こんな量産ラインにはもううんざりしているはずです——過激な露出頼みの立ち絵や中身と別物の釣り広告で人を集め、入れば実質ギャンブルのガチャで脳を刺激し、「人権キャラ」で課金を迫る。さらに画面いっぱいの赤バッジや課金を煽る時限ポップアップ、「一日休めば損をする」という損失回避の心理で縛りつけ、毎日同じ周回作業に閉じ込めるやり方です。",
+  "about.v1.p2":
+    "人を計算ずくで縛るこうした仕掛けを、私たちは何ひとつやりません。いちプレイヤーとして私たち自身がゲームの皮をかぶった集金装置に飽き飽きしているからこそ、自分たちが本当に望むやり方で作品そのものに向き合い、理想のゲーム——プレイヤーを騙さず縛らない、本物のゲームを作ると決めました。",
+  "about.v1.quote":
+    "商業的に成功する作品になるとは限りません。けれど、心から面白いと言えるゲームには必ずします。",
   "about.v2.name": "ゲームは第二の仕事ではない",
-  "about.v2.p1": "デイリー任務、ログインボーナス、スタミナ、取り逃す不安でアクティブ率を保たず、進行上限に今日のプレイ時間を決めさせることもしません。",
-  "about.v2.p2": "数日ログインしなくてもいいし、本当に時間と遊びたい気持ちがある日には、好きなだけ遊べます。",
-  "about.v2.p3": "ゲームは義務だから開くのではなく、遊びたいから開くものであるべきです。",
-  "about.v3.name": "PVP は PVP であるべき",
-  "about.v3.p1": "マッチングを選んだプレイヤーが出会うべき相手は、別のプレイヤーです。",
-  "about.v3.p2": "勝率、挫折感、継続率を操作するために PVP へ密かに BOT を混ぜることはありません。直近の勝敗、課金傾向、その他の隠れた状態から、次の一戦で勝つべきか負けるべきかを決めることもしません。",
-  "about.v3.quote": "マッチングは競技のためにある。プレイヤーを操作するためではない。",
-  "about.v4.name": "私たちは「人権キャラ」を売らない",
-  "about.v4.p1": "キャラクターは強くても、個性的でも、遊び方を変える存在でもかまいません。",
-  "about.v4.p2": "しかし、明らかに性能が突出した「必須キャラ」を意図的に作り、売り切った後で弱体化し、次の「人権キャラ」を繰り返し売ることはありません。",
-  "about.v4.p3": "バランスは調整され、設計を誤ることもあります。",
-  "about.v4.quote_prefix": "しかし、",
-  "about.v4.quote": "「引かなければ遅れる」を私たちのビジネスモデルにはしません。",
-  "about.v4.p4": "キャラクターを選ぶ理由は、好きだから、理解できたから、面白そうだからであって、そのキャラクターがいなければ遊べないからではないことを願っています。",
-  "about.v5.name": "残る価値のあるゲームを作る",
-  "about.v5.p1": "利益は作品を存続させますが、利益が作品の存在理由ではありません。",
-  "about.v5.p3": "次の一戦をもっと面白くする方法、好きになれるキャラクター、戻る価値のある世界を研究したいと考えています。",
-  "about.v5.quote1": "プレイヤーに残ってもらう最良の方法は、縛りつけることではありません。",
-  "about.v5.quote2": "ゲームそのものを、残る価値のあるものにすることです。",
+  "about.v2.p1":
+    "日中の仕事や生活だけで十分忙しいのに、ゲームを開いてまでタイムカードを押すような思いはしたくないはずです。私たちはデイリー任務、連続ログインボーナス、スタミナ上限、期限切れのペナルティを丸ごとなくし、「今日入らないと損をする」という焦りであなたの生活を縛りません。",
+  "about.v2.p2":
+    "ここでは、遊びたいときに好きなだけ遊べ、どれだけ遊んでも新鮮な面白さが続きます——時間がある夜は物語を一気に進めたり編成と地形の連携を突き詰めたりでき、忙しくて数日や数週間離れても置いていかれません。ログイン中のソロ物語やソロ対戦はいつでも一時停止でき、途中でブラウザを閉じても、7 日以内に戻れば止めた一手からそのまま再開できます。",
+  "about.v2.quote":
+    "用事を済ませて戻れば、手札はそのまま、盤上の炎と氷も離れた瞬間であなたの次の一手を待っています。",
+  "about.v3.name": "PVP に公式の偽 BOT を混ぜず、勝率も裏で操作しない",
+  "about.v3.p1":
+    "AI と戦いたいときのために、明示された物語モードと難易度別の AI 試練を用意しています。しかし世の対戦ゲームには、公平を謳いながら PVP マッチングを感情操作の台本に変えるものが少なくありません——連勝すれば無理な相手をぶつけて勝率を抑え、連敗して離れそうになるとプレイヤー名を装った公式 BOT にわざと負けさせて引き留めるやり方です。",
+  "about.v3.p2":
+    "プレイヤーを欺くそんな演出を、私たち公式は一切行いません。人数合わせや勝率調整のために PVP マッチングへ密かにプレイヤーを装った BOT を紛れ込ませることはせず、裏で勝率を操作することもありません——連勝後に不利な相手を当てたり、連敗後に作られた勝ち星をあてがったりもしません。",
+  "about.v3.quote":
+    "公式が偽プレイヤーを演じず、システムが裏で勝敗を操らない——PVP の盤面は、最初から澄み切っているべきです。",
+  "about.v4.name": "新キャラで解法を広げ、「人権キャラ」は売らない",
+  "about.v4.p1":
+    "せっかく使い込み、心から気に入っていたキャラクターが一夜にして過去の遺物になる——目先の収益を跳ね上げるために、持っていないと勝負にならない「人権キャラ」を意図的に出し、売り切ったあとで弱体化や対策ギミックを入れて次の壊れキャラを売るサイクルほど、プレイヤーを冷めさせるものはありません。",
+  "about.v4.quote":
+    "新しいキャラクターは新しい戦術や地形の解法をもたらすべきで、過去のキャラクターを数値で踏み潰すための存在ではありません。",
+  "about.v4.p2":
+    "短期的な収益のために戦略の面白さを壊すことはしません。バランス調整は続けますが、あるキャラクターを連れていく理由は、その物語が好きだから、盤面コントロールの手触りが合うから、あるいは氷結・焦土・毒蔓の新しい組み合わせを試したいからであるべきで、「持っていないと詰むから」であってはなりません。",
+  "about.v5.name": "収益は世界を深める支えであり、遊びを縛らない",
+  "about.v5.p1":
+    "収益についても率直に話します。チームが生き残り、作品を長く育て続けるには健全な収益が必要です。けれど収益はゲームをより深く面白くするための支えであって、遊びの設計を逆に乗っ取っていいものではなく、体験の中にわざと苦痛や足止めを作ってからその解消法を売りつけるような真似もしません。",
+  "about.v5.p2":
+    "無意味な反復作業を削ぎ落としたぶん、私たちは本当に楽しみにしてもらえる中身に全力を注ぎます。変化に富んだ戦場ギミック、手応えのあるキャラクター成長、章ごとに広がる長編物語と攻略、そして Hoshi ID でつながり広がっていく新しい遊び方と世界です。",
+  "about.v5.quote":
+    "開くたびにまだ試していない解法が盤上で待っていて、戻るたびに次の物語と新しい遊びが育っている——そんな場所を作っていきます。",
   "about.values.closing": "星の帆から始まり、星々の海へ",
   "about.contact.title": "お問い合わせ",
   "about.contact.body":
-    "協業、取材、その他のご相談はメールでご連絡ください",
-  "about.contact.social": "こちらでも見つけられます",
+    "協業や取材のご相談、作品についてのメッセージなど、お気軽にメールでご連絡ください",
+  "about.contact.social": "最新のプレイ映像や開発の進捗はこちらでも発信しています",
 
   "join.eyebrow": "参加方法",
   "join.title": "一緒に作る",
@@ -754,9 +780,9 @@ const en: Record<UIKey, string> = {
 
   "p.sr.name": "Shattered Realms",
   "p.sr.latin": "Shattered Realms",
-  "p.sr.kind": "2D turn-based strategy in an original world",
+  "p.sr.kind": "Turn-based strategy in an original world",
   "p.sr.status": "In development · playable in browser",
-  "p.sr.short": "Position your cast on a hex board and explore an original world that unfolds chapter by chapter",
+  "p.sr.short": "Play your hand, reshape the terrain and explore an original world unfolding chapter by chapter",
   "p.sr.desc":
     "Shattered Realms (碎界) is a turn-based strategy game by Hoshivel. Cross fragmented lands adrift in the void and explore an original world that unfolds chapter by chapter.",
   "p.sr.f1": "Action points, elevation and fog of war make every move a choice",
@@ -775,46 +801,57 @@ const en: Record<UIKey, string> = {
   "about.eyebrow": "About",
   "about.title": "About Hoshivel",
   "about.lead":
-    "Worlds built to last need time, focus and clear choices",
+    "Open a match for real battlefield tactics, close it with zero FOMO red dots or stamina timers—we build worlds worth playing, not retention traps",
   "about.who.title": "Who we are",
   "about.who.body1":
-    "Hoshivel is an independent team creating games and original worlds. We began with Shattered Realms, while Hoshi ID lets players move between our worlds with one account.",
+    "Hoshivel is an independent studio focused on original gameplay and world-building. We began with the turn-based strategy game Shattered Realms—where a fire arrow burns woods to scorched earth, frost bridges rivers with ice, field-built walls cut off retreat, and every card and move reshapes the battlefield.",
   "about.who.body2":
-    "We care whether a world rewards exploration, whether its systems stay interesting, and whether the game still holds together when players return years later",
+    "We despise padding playtime by forcing you to grind the same stage over and over for materials, pouring our craft instead into gameplay that stays genuinely engaging. Beyond single-match tactics, that means character growth, solo challenges and a long-form story unfolding chapter by chapter—with new modes and future worlds linked password-free through one Hoshi ID account.",
 
   "about.now.title": "What we're working on",
   "about.now.body":
-    "We're focused on the chapters, systems and art of Shattered Realms while continuing to improve Hoshi ID and related services",
-  "about.values.title": "What we believe",
-  "about.v1.name": "Games should be games first",
-  "about.v1.p1": "We make games because games themselves are worth making fun.",
-  "about.v1.p2": "Revenue, daily active users, retention and playtime can measure a game, but they should not decide what it becomes.",
-  "about.v1.quote": "Don't design players. Design games.",
+    "Shattered Realms is playable right now in your browser with zero downloads. We are expanding new story chapters, terrain interactions, character progression and fresh game modes while continuing to refine Hoshi ID across our sites.",
+  "about.values.title": "How we make games",
+  "about.v1.name": "Strip out the schemes and build a real game",
+  "about.v1.p1":
+    "Open any app store and you already know the assembly line: lure clicks with lingerie-bait character art or fake mini-game ads that look nothing like the actual product, then hook players on gacha slot machines and must-pull meta units. Once you're in, walls of red notification dots, pop-up FOMO bundle timers and loss-aversion traps lock you into grinding the same stage every day like a prison sentence.",
+  "about.v1.p2":
+    "We refuse every single one of those manipulative tricks. As players ourselves, we got sick of monetization machines wearing the skin of a game—so we chose to build the way we wish games were made, putting all our focus back into the craft to make our ideal game: a genuine game that never deceives or traps its players.",
+  "about.v1.quote":
+    "It may not be a commercial success, but it will definitely be a genuinely fun game.",
   "about.v2.name": "A game is not a second job",
-  "about.v2.p1": "We do not rely on daily quests, check-ins, energy systems or fear of missing out to sustain activity, nor do we want progression caps deciding how long someone should play today.",
-  "about.v2.p2": "You can stay away for days, or keep playing when you genuinely have the time and desire.",
-  "about.v2.p3": "A game should be opened because someone wants to play, not because they feel obliged to log in.",
-  "about.v3.name": "PVP should be PVP",
-  "about.v3.p1": "When players choose matchmaking, they should expect to meet another player.",
-  "about.v3.p2": "We will not quietly add bots to PVP to control win rates, frustration or retention. Nor will recent results, spending tendencies or other hidden states decide whether you should win or lose your next match.",
-  "about.v3.quote": "Matchmaking serves competition, not the manipulation of players.",
-  "about.v4.name": "We don't sell “must-pulls”",
-  "about.v4.p1": "Characters can be powerful, distinctive and capable of changing how the game is played.",
-  "about.v4.p2": "But we will not deliberately create an obviously overpowered must-pull, weaken it after the sale is made, then repeat the cycle with the next one.",
-  "about.v4.p3": "Balance will change, and design can be wrong.",
-  "about.v4.quote_prefix": "But ",
-  "about.v4.quote": "“pull or fall behind” will not be our business model.",
-  "about.v4.p4": "We want you to choose a character because you like them, understand them or find them interesting—not because the game is unplayable without them.",
-  "about.v5.name": "Make games worth staying for",
-  "about.v5.p1": "Profit allows a work to exist, but profit is not the reason it exists.",
-  "about.v5.p3": "What we want to study is how to make the next match more interesting, a character worth caring about and a world worth returning to.",
-  "about.v5.quote1": "The best way to keep players is not to hold them captive.",
-  "about.v5.quote2": "It is to make a game worth staying for.",
+  "about.v2.p1":
+    "Life is busy enough without clocking into a second shift when you launch a game. We stripped out daily quests, login streaks, stamina caps and expiring-reward penalties—no guilt-tripping you into logging in today just so you don't fall behind.",
+  "about.v2.p2":
+    "Here, you play as long as you want, and every hour stays rewarding: binge story chapters, solo challenges and terrain combos all night, or step away for weeks without losing ground. Signed-in solo story and solo matches can be paused anytime—close the tab mid-turn when life calls, return within seven days, and pick up right from that exact move.",
+  "about.v2.quote":
+    "Handle real life first and come back; your hand is still there, and the fire and ice on the board wait at the exact turn you left.",
+  "about.v3.name": "No hidden official bots in PVP, no rigged win rates",
+  "about.v3.p1":
+    "When you want to fight the computer, we offer clearly labeled Story chapters and AI Trials across multiple difficulties. Too many competitive games preach fairness while turning PVP matchmaking into emotional theater—stacking unwinnable matches to crush a win streak, then quietly feeding you a fake-named official bot after a losing streak to stage a pity win and keep you from quitting.",
+  "about.v3.p2":
+    "We don't play games with our players like that. We never slip bots posing as players into PVP queues to pad populations or prop up win rates, and we don't run hidden engagement matchmaking behind the scenes—no punishment queues after a hot streak, and no staged pity wins after a rough night.",
+  "about.v3.quote":
+    "No official bots pretending to be human, no hidden hands rigging the odds—the PVP table should be clean to begin with.",
+  "about.v4.name": "New characters bring new tactics, not must-pull paywalls",
+  "about.v4.p1":
+    "Nothing kills a player's enthusiasm faster than watching a favorite character you spent weeks mastering get buried overnight—just because a studio chasing short-term profit released a wildly overtuned “must-pull” unit. Once everyone pays up, the nerfs and hard-counter stages roll in so the next broken unit can be sold all over again.",
+  "about.v4.quote":
+    "Every new character should open new tactics and terrain solutions, not trample older characters into the dirt with raw numbers.",
+  "about.v4.p2":
+    "We won't wreck strategic depth for a quick profit spike. Balance will keep evolving, but the reason to bring a character into battle should always be loving their story, clicking with their kit, or testing a new combo of frost, scorched earth and venom vines—never because the game becomes unplayable without them.",
+  "about.v5.name": "Profit exists to deepen the world—it cannot hijack the gameplay",
+  "about.v5.p1":
+    "Let's be candid about profit: a team needs healthy profit to survive and keep building for the long haul. Profit is there to support making the game deeper and better—it cannot turn around and hijack game design, and we won't manufacture friction or pain points in your experience just to sell you the cure.",
+  "about.v5.p2":
+    "With mindless filler stripped away, every ounce of our energy goes into things worth looking forward to: richer battlefield interactions, meaningful character progression, chapter-by-chapter story campaigns and challenges, and new modes and worlds connected through Hoshi ID.",
+  "about.v5.quote":
+    "Every time you open the game, untested tactics are waiting on the board; every time you return, the next chapter and new ways to play have grown further.",
   "about.values.closing": "From a Star-Sail to a Sea of Stars.",
   "about.contact.title": "Contact",
   "about.contact.body":
-    "For partnerships, press or anything else, reach us by email",
-  "about.contact.social": "Or find us here",
+    "For partnerships, press inquiries, or simply to talk about our games, drop us an email",
+  "about.contact.social": "Or follow the latest gameplay footage and development updates here",
 
   "join.eyebrow": "Work with us",
   "join.title": "Work with us",

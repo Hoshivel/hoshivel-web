@@ -19,8 +19,8 @@ interface Props {
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 
-const paragraph = (text: string) => ({ text, strong: false, prefix: "" });
-const emphasis = (text: string, prefix = "") => ({ text, strong: true, prefix });
+const paragraph = (text: string) => ({ text, strong: false });
+const emphasis = (text: string) => ({ text, strong: true });
 const values = [
   {
     name: t("about.v1.name"),
@@ -35,7 +35,7 @@ const values = [
     blocks: [
       paragraph(t("about.v2.p1")),
       paragraph(t("about.v2.p2")),
-      paragraph(t("about.v2.p3")),
+      emphasis(t("about.v2.quote")),
     ],
   },
   {
@@ -50,19 +50,16 @@ const values = [
     name: t("about.v4.name"),
     blocks: [
       paragraph(t("about.v4.p1")),
+      emphasis(t("about.v4.quote")),
       paragraph(t("about.v4.p2")),
-      paragraph(t("about.v4.p3")),
-      emphasis(t("about.v4.quote"), t("about.v4.quote_prefix")),
-      paragraph(t("about.v4.p4")),
     ],
   },
   {
     name: t("about.v5.name"),
     blocks: [
       paragraph(t("about.v5.p1")),
-      paragraph(t("about.v5.p3")),
-      emphasis(t("about.v5.quote1")),
-      emphasis(t("about.v5.quote2")),
+      paragraph(t("about.v5.p2")),
+      emphasis(t("about.v5.quote")),
     ],
   },
 ];
@@ -123,7 +120,6 @@ const values = [
                   <div class="hv-about-values__body">
                     {v.blocks.map((block) => (
                       <p class={`hv-about-values__block${block.strong ? " is-emphasis" : ""}`}>
-                        {block.prefix}
                         {block.strong ? <strong>{block.text}</strong> : block.text}
                       </p>
                     ))}
