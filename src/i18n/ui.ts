@@ -226,12 +226,12 @@ const zhHant = {
   "about.eyebrow": "關於",
   "about.title": "關於 Hoshivel",
   "about.lead":
-    "打開就是改寫戰場的真對決，關掉沒有催你打卡的紅點與體力條——我們不搞留人套路，只做真正有意思的玩法與長久生長的世界",
+    "懷揣做遊戲的純粹理想，打造我們心中真正嚮往的作品。這裡沒有催你打卡的紅點與體力條——我們不搞套路，只做真正有意思的玩法與長久生長的世界",
   "about.who.title": "我們是誰",
   "about.who.body1":
-    "Hoshivel（星帆）是一支專注原創玩法與世界構建的獨立遊戲團隊。我們從回合制策略遊戲《碎界 Shattered Realms》出發——在這裡，一發火矢能把林草燒成焦土，一道冰霜能讓河面結冰成路，就地築牆能截斷退路，手牌調度與走位在每一回合即時改寫戰場。",
+    "Hoshivel（星帆）是一支專注原創玩法與世界構建的獨立遊戲團隊。我們從首部回合制策略遊戲《碎界 Shattered Realms》揚帆出發，一步步點亮屬於自己的滿天繁星——希望這片星空裡的每一顆星，都是一部不靠套路、有血有肉、真正好玩的作品。",
   "about.who.body2":
-    "我們唾棄靠來回重刷同一道關卡、反覆農素材來拖長時數的做法，只把心力花在真正有意思的玩法上。單局戰術較量之外，還有角色成長、單人闖關，以及隨篇章持續推進的長線劇情；未來這片星空也會不斷長出更多新玩法與新世界，讓你用一個 Hoshi ID 帳號就能免密碼自在往返。",
+    "我們唾棄靠來回重刷同一道關卡、反覆農素材來拖長時數的做法，只把心力花在真正有意思的玩法上。無論是講究策略變化的對局、有實感的角色成長，還是隨篇章持續展開的長線劇情與新玩法，你都能用一個 Hoshi ID 帳號，免密碼在我們打造的各個世界之間自在往返。",
 
   "about.now.title": "現在正在做的事",
   "about.now.body":
@@ -242,19 +242,19 @@ const zhHant = {
     "滑開手機，你大概早就看膩了這條流水線：先用像情趣內衣一樣的擦邊立繪或貨不對版的假小遊戲把人騙進來，進場後再靠本質就是賭博的抽卡池刺激多巴胺、推「人權角」逼你買單。最後還得用滿屏紅點、彈窗逼課的限時倒數與「一天不登就血虧」的損失厭惡心理把你鎖在裡面，每天像坐牢一樣重刷同一關農素材。",
   "about.v1.p2":
     "這些算計人的套路，我們一樣都不做。身為玩家，我們自己也早就受夠了這些披著遊戲外皮的收割機器——所以我們決定按照自己期望的方式做遊戲，把心思全放回作品本身，做一款理想中的遊戲，做一款不欺騙、不綁架玩家的真正遊戲。",
-  "about.v1.quote": "它未必會是一部成功的商業作品，但一定會是一款真正好玩的遊戲。",
+  "about.v1.quote": "它未必會是一部成功的商業作品，但一定會是一款身為玩家的我們也真心滿意、真正好玩的遊戲。",
   "about.v2.name": "遊戲不是第二份工作",
   "about.v2.p1":
     "白天已經夠忙了，打開遊戲不該像打卡上第二份班。我們直接拿掉每日任務、連續簽到、體力上限與過期作廢的懲罰，不拿「今天沒登入就虧了」綁架你的生活節奏。",
   "about.v2.p2":
-    "在這裡，你想玩多久就玩多久，玩多久都有意思——有整晚空閒，可以一口氣推進故事篇章、深入闖關、鑽研不同陣容的地形連攜；忙起來幾天甚至幾週不開，回來也不會發現自己掉隊。登入後的單人劇情與單人對局更能隨時暫停，打到一半臨時有事直接關掉網頁也無妨，七天內回來，就能從停下的那一手接著玩。",
-  "about.v2.quote": "忙完正事再回來，手裡的牌還在，棋盤上的火與冰也停在離開那刻等你破局。",
-  "about.v3.name": "PVP 不塞官方假 AI，不暗箱操控勝率",
+    "在這裡，你想玩多久就玩多久，玩多久都有意思——有整晚空閒，可以一口氣推進故事篇章、深入闖關、鑽研不同的策略搭配；忙起來幾天甚至幾個月不開，回來也不會發現自己掉隊。登入後的單人劇情與單人對局更能隨時暫停並為你長期保留進度，打到一半臨時有事直接關掉也無妨——它不會催你回來，只會安靜停在那裡等你，隨時回來都能接著繼續。",
+  "about.v2.quote": "先去過好你的生活；無論隔了多久回來，進度與世界都安靜停在離開那刻等你。",
+  "about.v3.name": "PVP 不塞假 AI，不暗箱操控勝率",
   "about.v3.p1":
-    "想打電腦，我們有標示清楚的故事模式與不同難度的 AI 試煉。但很多競技遊戲嘴上談公平，背地裡卻把 PVP 配對當成操弄情緒的劇本——看你連勝打得太順就刻意排硬仗壓勝率，怕你連敗退坑又偷偷塞個披著假玩家名字的官方 AI 放水輸給你，演一場假勝利哄你留下。",
+    "想輕鬆一點，我們有引人入勝的故事模式與不同難度的 AI 試煉。但很多競技遊戲嘴上說著公平競技，背地裡卻用 ELO 與演算法把 PVP 配對當成操弄情緒的劇本——看你連勝打得太順，就刻意安排硬仗壓勝率以拉長日活時長；怕你連敗退坑，又偷偷塞個披著假玩家名字的 AI 放水輸給你，演一場假勝利哄你留下。",
   "about.v3.p2":
-    "這種把玩家當猴耍的操作，我們官方不做。我們不會為了湊人數或墊勝率，主動往 PVP 配對裡偷塞假 AI 陪打；也不會在後臺搞暗箱控勝率——不在你連勝後刻意排硬仗制裁，更不在你連敗後塞一場假勝場挽留。",
-  "about.v3.quote": "官方不塞假人陪演，系統不暗箱控局——PVP 的牌桌，本來就該乾乾淨淨。",
+    "這種把玩家當猴耍的操作，我們不做。我們也不會為了湊人數或墊勝率，主動往 PVP 配對裡偷塞假 AI 陪打；更不會在後臺搞暗箱操作、用 ELO 控勝率——你的遊戲，和你的人生，都不該被人操控在股掌間。",
+  "about.v3.quote": "我們不塞假人陪演，系統不暗箱控局——PVP 的牌桌，本來就該乾乾淨淨。",
   "about.v4.name": "新角色帶來新解法，不賣「人權角」",
   "about.v4.p1":
     "玩家最心寒的瞬間，莫過於辛苦摸透、真心喜歡的角色一夕淪為時代眼淚——只因官方為了衝高盈利，刻意推出一張沒有就玩不下去的「人權角」或「神角」。等大家抽完買單一波，再動刀削弱或做球針對，轉頭換下一張新神角繼續賣。",
@@ -416,12 +416,12 @@ const zhCN: Record<UIKey, string> = {
   "about.eyebrow": "关于",
   "about.title": "关于 Hoshivel",
   "about.lead":
-    "打开就是改写战场的真对决，关掉没有催你打卡的红点与体力条——我们不搞留人套路，只做真正有意思的玩法与长久生长的世界",
+    "怀揣做游戏的纯粹理想，打造我们心中真正向往的作品。这里没有催你打卡的红点与体力条——我们不搞套路，只做真正有意思的玩法与长久生长的世界",
   "about.who.title": "我们是谁",
   "about.who.body1":
-    "Hoshivel（星帆）是一支专注原创玩法与世界构建的独立游戏团队。我们从回合制策略游戏《碎界 Shattered Realms》出发——在这里，一发火矢能把林草烧成焦土，一道冰霜能让河面结冰成路，就地筑墙能截断退路，手牌调度与走位在每一回合即时改写战场。",
+    "Hoshivel（星帆）是一支专注原创玩法与世界构建的独立游戏团队。我们从首部回合制策略游戏《碎界 Shattered Realms》扬帆出发，一步步点亮属于自己的满天繁星——希望这片星空里的每一颗星，都是一部不靠套路、有血有肉、真正好玩的作品。",
   "about.who.body2":
-    "我们唾弃靠来回重刷同一道关卡、反复刷材料来拉长游戏时间的做法，只把心力花在真正有意思的玩法上。单局战术较量之外，还有角色成长、单人闯关，以及随篇章持续推进的长线剧情；未来这片星空也会不断长出更多新玩法与新世界，让你用一个 Hoshi ID 账号就能免密码自在往返。",
+    "我们唾弃靠来回重刷同一道关卡、反复刷材料来拖长游戏时长的做法，只把心力花在真正有意思的玩法上。无论是讲究策略变化的对局、有实感的角色成长，还是随篇章持续展开的长线剧情与新玩法，你都能用一个 Hoshi ID 账号，免密码在我们打造的各个世界之间自在往返。",
 
   "about.now.title": "现在正在做的事",
   "about.now.body":
@@ -432,19 +432,19 @@ const zhCN: Record<UIKey, string> = {
     "划开手机，你大概早就看腻了这条流水线：先用像情趣内衣一样的擦边立绘或货不对版的假小游戏把人骗进来，进场后再靠本质就是赌博的抽卡池刺激多巴胺、推「人权卡」逼你买单。最后还得用满屏红点、弹窗逼氪的限时倒计时与「一天不登就血亏」的损失厌恶心理把你锁在里面，每天像坐牢一样重刷同一关攒材料。",
   "about.v1.p2":
     "这些算计人的套路，我们一样都不做。身为玩家，我们自己也早就受够了这些披着游戏外皮的收割机器——所以我们决定按照自己期望的方式做游戏，把心思全放回作品本身，做一款理想中的游戏，做一款不欺骗、不绑架玩家的真正游戏。",
-  "about.v1.quote": "它未必会是一部成功的商业作品，但一定会是一款真正好玩的游戏。",
+  "about.v1.quote": "它未必会是一部成功的商业作品，但一定会是一款身为玩家的我们也真心满意、真正好玩的游戏。",
   "about.v2.name": "游戏不是第二份工作",
   "about.v2.p1":
     "白天已经够忙了，打开游戏不该像打卡上第二份班。我们直接拿掉每日任务、连续签到、体力上限与过期作废的惩罚，不拿「今天没登录就亏了」绑架你的生活节奏。",
   "about.v2.p2":
-    "在这里，你想玩多久就玩多久，玩多久都有意思——有整晚空闲，可以一口气推进故事篇章、深入闯关、钻研不同阵容的地形连携；忙起来几天甚至几周不开，回来也不会发现自己掉队。登录后的单人剧情与单人对局更能随时暂停，打到一半临时有事直接关掉网页也无妨，七天内回来，就能从停下的那一手接着玩。",
-  "about.v2.quote": "忙完正事再回来，手里的牌还在，棋盘上的火与冰也停在离开那刻等你破局。",
-  "about.v3.name": "PVP 不塞官方假人机，不暗箱操控胜率",
+    "在这里，你想玩多久就玩多久，玩多久都有意思——有整晚空闲，可以一口气推进故事篇章、深入闯关、钻研不同的策略搭配；忙起来几天甚至几个月不开，回来也不会发现自己掉队。登录后的单人剧情与单人对局更能随时暂停并为你长期保留进度，打到一半临时有事直接关掉也无妨——它不会催你回来，只会安静停在那里等你，随时回来都能接着继续。",
+  "about.v2.quote": "先去过好你的生活；无论隔了多久回来，进度与世界都安静停在离开那刻等你。",
+  "about.v3.name": "PVP 不塞假人机，不暗箱操控胜率",
   "about.v3.p1":
-    "想打人机，我们有标示清楚的故事模式与不同难度的 AI 试炼。但很多竞技游戏嘴上谈公平，背地里却把 PVP 匹配当成操控情绪的剧本——看你连胜打得太顺就刻意排硬仗压胜率，怕你连败退坑又偷偷塞个披着玩家名字的官方假人机放水输给你，演一场假胜利哄你留下。",
+    "想轻松一点，我们有引人入胜的故事模式与不同难度的 AI 试炼。但很多竞技游戏嘴上说着公平竞技，背地里却用 ELO 与算法把 PVP 匹配当成操控情绪的剧本——看你连胜打得太顺，就刻意安排硬仗压胜率以拉长日活时长；怕你连败退坑，又偷偷塞个披着假玩家名字的人机放水输给你，演一场假胜利哄你留下。",
   "about.v3.p2":
-    "这种把玩家当猴耍的操作，我们官方不做。我们不会为了凑人数或垫胜率，主动往 PVP 匹配里偷塞假人机陪打；也不会在后台搞暗箱控胜率——不在你连胜后刻意排硬仗制裁，更不在你连败后塞一场假胜场挽留。",
-  "about.v3.quote": "官方不塞假人陪演，系统不暗箱控局——PVP 的牌桌，本来就该干干净净。",
+    "这种把玩家当猴耍的操作，我们不做。我们也不会为了凑人数或垫胜率，主动往 PVP 匹配里偷塞假人机陪打；更不会在后台搞暗箱操作、用 ELO 控胜率——你的游戏，和你的人生，都不该被人操控在股掌间。",
+  "about.v3.quote": "我们不塞假人陪演，系统不暗箱控局——PVP 的牌桌，本来就该干干净净。",
   "about.v4.name": "新角色带来新解法，不卖「人权卡」",
   "about.v4.p1":
     "玩家最心寒的瞬间，莫过于辛苦摸透、真心喜欢的角色一夜之间沦为时代眼泪——只因官方为了冲高盈利，刻意推出一张没有就玩不下去的「人权卡」或超模强卡。等大家抽完买单一波，再动刀削弱或专门做环境针对，转头换下一张新强卡继续卖。",
@@ -615,12 +615,12 @@ const ja: Record<UIKey, string> = {
   "about.eyebrow": "私たちについて",
   "about.title": "Hoshivel について",
   "about.lead":
-    "開けば戦場を書き換える真剣勝負、閉じれば日課を急かす赤バッジもスタミナもない——引き留めの仕掛けに頼らず、本当に面白い遊びと長く育つ世界だけを作ります",
+    "ゲームづくりへの純粋な理想を胸に、自分たちが心から憧れる作品を形にする——日課を急かす赤バッジもスタミナバーも置かず、小手先の仕掛けに頼らない本当に面白い遊びと、長く育ち続ける世界だけを作ります",
   "about.who.title": "私たちは何者か",
   "about.who.body1":
-    "Hoshivel は、独自の遊びと世界観をつくるインディーゲームチームです。私たちが最初に手がけるターン制ストラテジー『砕界 Shattered Realms』では、一本の火矢が森や草地を焦土に変え、氷霜が河を凍らせて道を拓き、築いた壁が退路を断ち、手札と立ち回りが毎ターン戦場を塗り替えます。",
+    "Hoshivel は、独自の遊びと世界観の構築に挑むインディーゲームチームです。第一作となるターン制ストラテジー『砕界 Shattered Realms』から帆を上げ、自分たちの星空をひとつずつ灯していきます——その夜空に浮かぶどの星も、小手先の仕掛けに頼らない、血の通った本当に面白い作品でありたいと願っています。",
   "about.who.body2":
-    "同じステージを何度も周回させてプレイ時間を水増しするような作りを、私たちは嫌います。一局ごとの頭脳戦だけでなく、キャラクターの成長、シングルプレイの攻略、章を追って広がる長編物語を軸に据え、今後はさらなる新モードや新しい世界も Hoshi ID の共通アカウントひとつでパスワードなしに行き来できるよう広げていきます。",
+    "同じステージを何度も周回させ、素材集めの反復でプレイ時間を水増しするような作りを、私たちは嫌います。力を注ぐのは、本当に面白い遊びそのものだけです。戦略の変化を味わう対戦も、手応えのあるキャラクター成長も、章を追って広がる長編物語や新しい遊び方も、ひとつの Hoshi ID アカウントでパスワードなしに、私たちが作る世界の間を自由に行き来できます。",
 
   "about.now.title": "いま取り組んでいること",
   "about.now.body":
@@ -632,21 +632,21 @@ const ja: Record<UIKey, string> = {
   "about.v1.p2":
     "人を計算ずくで縛るこうした仕掛けを、私たちは何ひとつやりません。いちプレイヤーとして私たち自身がゲームの皮をかぶった集金装置に飽き飽きしているからこそ、自分たちが本当に望むやり方で作品そのものに向き合い、理想のゲーム——プレイヤーを騙さず縛らない、本物のゲームを作ると決めました。",
   "about.v1.quote":
-    "商業的に成功する作品になるとは限りません。けれど、心から面白いと言えるゲームには必ずします。",
+    "商業的に成功する作品になるとは限りません。けれど、いちプレイヤーである私たち自身が心から満足できる、本当に面白いゲームには必ずします。",
   "about.v2.name": "ゲームは第二の仕事ではない",
   "about.v2.p1":
     "日中の仕事や生活だけで十分忙しいのに、ゲームを開いてまでタイムカードを押すような思いはしたくないはずです。私たちはデイリー任務、連続ログインボーナス、スタミナ上限、期限切れのペナルティを丸ごとなくし、「今日入らないと損をする」という焦りであなたの生活を縛りません。",
   "about.v2.p2":
-    "ここでは、遊びたいときに好きなだけ遊べ、どれだけ遊んでも新鮮な面白さが続きます——時間がある夜は物語を一気に進めたり編成と地形の連携を突き詰めたりでき、忙しくて数日や数週間離れても置いていかれません。ログイン中のソロ物語やソロ対戦はいつでも一時停止でき、途中でブラウザを閉じても、7 日以内に戻れば止めた一手からそのまま再開できます。",
+    "ここでは、遊びたいときに好きなだけ遊べ、どれだけ遊んでも新鮮な面白さが続きます——時間がある夜は物語を一気に進めたり、ステージ攻略や多彩な戦略の組み合わせを突き詰めたりでき、忙しくて数日や数か月離れても置いていかれません。ログイン中のソロ物語やソロ対戦はいつでも一時停止でき、進行状況も長期にわたって保持されます。途中で急用ができてそのまま閉じても大丈夫——戻るよう急かすこともなく、ただ静かにそこで待っているので、いつでも戻って続きから再開できます。",
   "about.v2.quote":
-    "用事を済ませて戻れば、手札はそのまま、盤上の炎と氷も離れた瞬間であなたの次の一手を待っています。",
-  "about.v3.name": "PVP に公式の偽 BOT を混ぜず、勝率も裏で操作しない",
+    "まずはあなたの暮らしを大切に。どれほど時が空いて戻っても、進行状況と世界は離れた瞬間のまま、静かにあなたを待っています。",
+  "about.v3.name": "PVP に偽 BOT を混ぜず、勝率も裏で操作しない",
   "about.v3.p1":
-    "AI と戦いたいときのために、明示された物語モードと難易度別の AI 試練を用意しています。しかし世の対戦ゲームには、公平を謳いながら PVP マッチングを感情操作の台本に変えるものが少なくありません——連勝すれば無理な相手をぶつけて勝率を抑え、連敗して離れそうになるとプレイヤー名を装った公式 BOT にわざと負けさせて引き留めるやり方です。",
+    "肩の力を抜いて遊びたいときは、引き込まれる物語モードや難易度別の AI 試練を用意しています。けれど多くの対戦ゲームは、口では公平な競技を謳いながら、裏では ELO やアルゴリズムで PVP マッチングを感情操作の台本に変えてしまいます——連勝して順調すぎると見れば、わざと厳しい相手を当てて勝率を抑え、日々のプレイ時間を引き延ばす。連敗して離れそうになると、今度はプレイヤー名を装った AI をこっそり差し込んでわざと負けさせ、偽りの勝利で引き留めようとするのです。",
   "about.v3.p2":
-    "プレイヤーを欺くそんな演出を、私たち公式は一切行いません。人数合わせや勝率調整のために PVP マッチングへ密かにプレイヤーを装った BOT を紛れ込ませることはせず、裏で勝率を操作することもありません——連勝後に不利な相手を当てたり、連敗後に作られた勝ち星をあてがったりもしません。",
+    "プレイヤーを馬鹿にするそんな真似を、私たちはやりません。人数合わせや勝率調整のために PVP マッチングへ偽の BOT をこっそり紛れ込ませることもなければ、裏で密かに ELO を使って勝率をコントロールすることもありません——あなたのゲームも、あなたの人生も、誰かの掌の上で操られるべきではないからです。",
   "about.v3.quote":
-    "公式が偽プレイヤーを演じず、システムが裏で勝敗を操らない——PVP の盤面は、最初から澄み切っているべきです。",
+    "私たちは偽の相手を仕込まず、システムも裏で勝敗を操らない——PVP の舞台は、最初から一点の曇りもなくフェアであるべきです。",
   "about.v4.name": "新キャラで解法を広げ、「人権キャラ」は売らない",
   "about.v4.p1":
     "せっかく使い込み、心から気に入っていたキャラクターが一夜にして過去の遺物になる——目先の収益を跳ね上げるために、持っていないと勝負にならない「人権キャラ」を意図的に出し、売り切ったあとで弱体化や対策ギミックを入れて次の壊れキャラを売るサイクルほど、プレイヤーを冷めさせるものはありません。",
@@ -801,12 +801,12 @@ const en: Record<UIKey, string> = {
   "about.eyebrow": "About",
   "about.title": "About Hoshivel",
   "about.lead":
-    "Open a match for real battlefield tactics, close it with zero FOMO red dots or stamina timers—we build worlds worth playing, not retention traps",
+    "Driven by a pure ideal for making games, we build the works we truly dream of: no red dots nagging you to clock in, no stamina bars, and no dark patterns—just genuinely engaging gameplay and worlds built to grow",
   "about.who.title": "Who we are",
   "about.who.body1":
-    "Hoshivel is an independent studio focused on original gameplay and world-building. We began with the turn-based strategy game Shattered Realms—where a fire arrow burns woods to scorched earth, frost bridges rivers with ice, field-built walls cut off retreat, and every card and move reshapes the battlefield.",
+    "Hoshivel is an independent game studio dedicated to original gameplay and world-building. Setting sail with our debut turn-based strategy game Shattered Realms, we aim to light up a sky of stars step by step—hoping every star in that sky is a game with real heart and substance, free of gimmicks and genuinely fun to play.",
   "about.who.body2":
-    "We despise padding playtime by forcing you to grind the same stage over and over for materials, pouring our craft instead into gameplay that stays genuinely engaging. Beyond single-match tactics, that means character growth, solo challenges and a long-form story unfolding chapter by chapter—with new modes and future worlds linked password-free through one Hoshi ID account.",
+    "We despise padding playtime by making you grind the same stage over and over for materials; we put all our craft into gameplay that stays genuinely engaging. Whether it's tactical matches full of strategic variety, character growth you can actually feel, or long-form stories and fresh modes unfolding chapter by chapter, a single Hoshi ID account lets you travel freely—and password-free—across every world we build.",
 
   "about.now.title": "What we're working on",
   "about.now.body":
@@ -818,21 +818,21 @@ const en: Record<UIKey, string> = {
   "about.v1.p2":
     "We refuse every single one of those manipulative tricks. As players ourselves, we got sick of monetization machines wearing the skin of a game—so we chose to build the way we wish games were made, putting all our focus back into the craft to make our ideal game: a genuine game that never deceives or traps its players.",
   "about.v1.quote":
-    "It may not be a commercial success, but it will definitely be a genuinely fun game.",
+    "It may not be a commercial success, but it will definitely be a genuinely fun game—one that truly satisfies us as players ourselves.",
   "about.v2.name": "A game is not a second job",
   "about.v2.p1":
     "Life is busy enough without clocking into a second shift when you launch a game. We stripped out daily quests, login streaks, stamina caps and expiring-reward penalties—no guilt-tripping you into logging in today just so you don't fall behind.",
   "about.v2.p2":
-    "Here, you play as long as you want, and every hour stays rewarding: binge story chapters, solo challenges and terrain combos all night, or step away for weeks without losing ground. Signed-in solo story and solo matches can be paused anytime—close the tab mid-turn when life calls, return within seven days, and pick up right from that exact move.",
+    "Here, you play for as long as you feel like, and it stays rewarding the whole time: spend a free evening pushing through story chapters, diving into challenges and experimenting with new strategic builds, or step away for days—even months—without coming back behind. Signed-in solo stories and solo matches can also be paused anytime with your progress kept for the long haul, so if something comes up mid-match, just close the game—it won't nag you to come back, it simply waits quietly right where you left it, ready whenever you return.",
   "about.v2.quote":
-    "Handle real life first and come back; your hand is still there, and the fire and ice on the board wait at the exact turn you left.",
-  "about.v3.name": "No hidden official bots in PVP, no rigged win rates",
+    "Go live your life first; no matter how long you're away, your progress and the world wait quietly at the exact moment you left.",
+  "about.v3.name": "No fake AI bots in PVP, no rigged win rates",
   "about.v3.p1":
-    "When you want to fight the computer, we offer clearly labeled Story chapters and AI Trials across multiple difficulties. Too many competitive games preach fairness while turning PVP matchmaking into emotional theater—stacking unwinnable matches to crush a win streak, then quietly feeding you a fake-named official bot after a losing streak to stage a pity win and keep you from quitting.",
+    "When you want something more relaxed, we have an absorbing Story mode and AI Trials across multiple difficulties. Yet plenty of competitive games preach fair competition while quietly using ELO and algorithms behind the scenes to turn PVP matchmaking into an emotional script—stacking brutal matchups to hold down your win rate and stretch daily playtime when you're on a hot streak, then secretly slipping in an AI under a fake player name to throw the game when you're losing, staging a phony win just to coax you into staying.",
   "about.v3.p2":
-    "We don't play games with our players like that. We never slip bots posing as players into PVP queues to pad populations or prop up win rates, and we don't run hidden engagement matchmaking behind the scenes—no punishment queues after a hot streak, and no staged pity wins after a rough night.",
+    "We refuse to play players for fools like that. We won't slip fake AI bots into PVP queues to pad player counts or prop up win rates, and we certainly won't run backroom tricks to rig win rates with ELO—your games, and your life, should never be manipulated in the palm of someone else's hand.",
   "about.v3.quote":
-    "No official bots pretending to be human, no hidden hands rigging the odds—the PVP table should be clean to begin with.",
+    "We don't plant fake players to put on an act, and the system doesn't rig matches behind closed doors—the PVP table should be clean from the start.",
   "about.v4.name": "New characters bring new tactics, not must-pull paywalls",
   "about.v4.p1":
     "Nothing kills a player's enthusiasm faster than watching a favorite character you spent weeks mastering get buried overnight—just because a studio chasing short-term profit released a wildly overtuned “must-pull” unit. Once everyone pays up, the nerfs and hard-counter stages roll in so the next broken unit can be sold all over again.",
