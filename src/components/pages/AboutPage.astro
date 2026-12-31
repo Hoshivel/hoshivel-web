@@ -273,6 +273,8 @@ const values = [
   }
   .hv-about-contact .hv-lead {
     margin-top: var(--hv-space-4);
+    /* Progressive enhancement: browsers without text-wrap: pretty keep standard wrapping. */
+    text-wrap: pretty;
   }
   .hv-about-contact__cta {
     display: flex;
