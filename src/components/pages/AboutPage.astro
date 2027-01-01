@@ -182,7 +182,7 @@ const values = [
     color: var(--hv-text-soft);
     font-size: var(--hv-text-base);
     max-width: 62ch;
-    /* Progressive enhancement: browsers without text-wrap: pretty keep standard wrapping. */
+    /* Keeps the last line from holding a single character (Chinese, Japanese) or word. */
     text-wrap: pretty;
   }
 
@@ -273,7 +273,6 @@ const values = [
   }
   .hv-about-contact .hv-lead {
     margin-top: var(--hv-space-4);
-    /* Progressive enhancement: browsers without text-wrap: pretty keep standard wrapping. */
     text-wrap: pretty;
   }
   .hv-about-contact__cta {
