@@ -24,3 +24,8 @@ for (const [locale, dictionary] of Object.entries(dictionaries)) {
     }
   });
 }
+
+test("about.v3.p2 states an unconditional PVP promise in Chinese locales", () => {
+  assert.doesNotMatch(dictionaries["zh-Hant"]["about.v3.p2"], /主動/);
+  assert.doesNotMatch(dictionaries["zh-CN"]["about.v3.p2"], /主动/);
+});
